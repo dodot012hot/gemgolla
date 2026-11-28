@@ -21791,7 +21791,7 @@
   "name": "NosTale - Anime MMORPG",
   "url": "https://store.steampowered.com/app/550470/",
   "found": "2026-11-01",
-  "tried": "2026-11-22",
+  "tried": "2026-11-29",
   "why": "정리 대기",
   "info": {
    "short": "NosTale is a free-to-play anime action MMORPG which takes you on an exciting journey through a world full of mystery with your friends. More than 30 specialist classes and tons of loyal pets provide plenty of excitement and variety in PvP, PvE and raids",
@@ -21827,7 +21827,7 @@
   "name": "Bottle Cracks",
   "url": "https://store.steampowered.com/app/3982830/",
   "found": "2026-11-01",
-  "tried": "2026-11-22",
+  "tried": "2026-11-29",
   "why": "정리 대기",
   "info": {
    "short": "Bottle Cracks는 모두가 병이 되어 플레이하는 파티 게임입니다. 혼란스러운 스테이지를 점프하며 깨지지 않고 살아남으세요! 혼자 플레이하거나 최대 12명까지 온라인으로 함께 플레이하거나, 로컬에서는 무제한으로 플레이할 수 있습니다.",
@@ -21874,7 +21874,7 @@
   "name": "Nidhogg 2",
   "url": "https://store.steampowered.com/app/535520/",
   "found": "2026-11-01",
-  "tried": "2026-11-22",
+  "tried": "2026-11-29",
   "why": "정리 대기",
   "info": {
    "short": "규칙은 간단하다. 반대편에 도달하고 네 길을 가로막는 자를 모두 죽여라. 능숙하게 패리하며 그들의 목을 베고, 화살로 내장을 관통시키거나, 발가락 사이로 그들의 뇌를 으깨라. 워름은 기사도를 전혀 생각하지 않는다.",
@@ -21907,12 +21907,14 @@
     "무료 플레이"
    ],
    "price": 16500,
+   "finalPrice": 8250,
+   "discount": 50,
    "release": "2017-08-15",
    "header": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/535520/header.jpg",
    "ko": "none",
    "publisher": "Messhof",
    "major": false,
-   "reviews": 1035
+   "reviews": 1038
   }
  },
  {
@@ -21920,7 +21922,7 @@
   "name": "도카폰! 분노의 철검",
   "url": "https://store.steampowered.com/app/3077020/",
   "found": "2026-11-01",
-  "tried": "2026-11-22",
+  "tried": "2026-11-29",
   "why": "정리 대기",
   "info": {
    "short": "가장 많은 자산을 모은 사람이 승리! 그렇다면 어떻게 돈을 벌까? 몬스터와 싸우고, 아이템을 빼앗고, 상점을 습격하고… 친구를 쓰러뜨리는 것도?! 무엇이든 가능한 완전 자유의 보드게임! 동맹 시스템과 천하제일 최강 무투회 같은 독특한 이벤트를 잘 활용해 부자가 되자!",
@@ -21960,7 +21962,7 @@
   "name": "Arcade & Motel Simulator Together",
   "url": "https://store.steampowered.com/app/4742920/",
   "found": "2026-11-01",
-  "tried": "2026-11-22",
+  "tried": "2026-11-29",
   "why": "정리 대기",
   "info": {
    "short": "네온이 빛나는 길가 모텔과 바로 옆 오락실을 운영하세요. 투숙객과 흥정하고, 실제로 플레이할 수 있는 아케이드 게임 13종을 즐기고, 볼링장을 열고, 버거를 굽고, 직원을 고용하며, 이 모든 것을 레트로 태블릿으로 관리하세요. 혼자서도, 음성 채팅을 지원하는 최대 4인 온라인 협동으로도 즐길 수 있습니다.",
@@ -21998,7 +22000,7 @@
   "name": "Wild Draw",
   "url": "https://store.steampowered.com/app/5328190/",
   "found": "2026-11-01",
-  "tried": "2026-11-22",
+  "tried": "2026-11-29",
   "why": "정리 대기",
   "info": {
    "short": "카드를 내라. 친구들을 엿먹여라. 그리고 총을 뽑아라. WILD DRAW는 3~6명이 즐기는 1인칭 파티 게임으로, 매 라운드는 살롱 테이블에서 시작해 혼돈으로 끝납니다.",
@@ -22030,11 +22032,11 @@
   "name": "Stream Hearts",
   "url": "https://store.steampowered.com/app/5386970/",
   "found": "2026-11-01",
-  "tried": "2026-11-22",
+  "tried": "2026-11-29",
   "why": "정리 대기",
   "info": {
    "short": "1인 버튜버를 위한 올인원 방송 소프트웨어. 모델 연결과 방송 준비부터 라이브 스테이션 송출, 후원 알림·리액션, 채팅으로 함께하는 무대 놀이, 방송 뒤 정리까지 혼자서도 앱 하나로 해내는 Windows 방송 앱입니다.",
-   "text": "1인 버튜버를 위한 올인원 방송 소프트웨어 모델 연결과 방송 준비, 송출, 시청자와 노는 무대, 방송 뒤 정리까지. 혼자 방송하는 버튜버가 여러 프로그램을 오가지 않고 스트림 하츠 하나로 방송을 꾸릴 수 있게 만들었습니다.\n 방송 준비 2D 스튜디오 : 켜 둔 모델 프로그램(VTube Studio·VSeeFace·Warudo 등)을 찾아 한 번에 연결하고, 배경 맞춤과 메뉴 띠 자르기를 알아서 합니다. 배경·카메라·화면 효과도 여기서 정합니다.\n 3D 스튜디오 : VRM 모델을 불러와 웹캠으로 얼굴·손·몸을 따라 움직입니다. VMC·iFacialMocap 값을 받거나, VMC로 다른 프로그램에 자세를 보낼 수 있습니다.\n SD모델 : 머리·옷·얼굴 파츠를 골라 내 도트 모델을 만듭니다.\n 방송 무대 : 배경지·조명·날씨를 깔고 설치물을 놓아 방송 화면을 꾸밉니다. 음악 박자에 맞춰 움직이는 클럽 조명도 있습니다.\n 방송 연결 : CHZZK·YouTube·Twitch·SOOP 채팅을 연결합니다.\n 오디오 이펙트·마이크 꺼짐 경고 : 마이크 소리에 잡음 제거와 목소리 효과를 더하고, 마이크가 꺼진 채 말하면 알려 줍니다.\n 방송 준비 점검 : 방송 전 체크리스트를 확인하고, 방송 종류별 설정을 저장해 두었다가 불러옵니다.\n 시작 가이드 : 처음 켜면 실제 메뉴 순서대로 따라 하는 가이드가 열립니다. 라이브 스테이션으로 송출 라이브 스테이션 : 다른 방송 프로그램 없이 앱 안에서 장면을 만들고 CHZZK·YouTube·Twitch·SOOP로 방송하고 녹화합니다.\n 장면과 소스 : 방송 무대·채팅창 같은 기능 화면을 주소 없이 바로 넣고, 게임·화면·창·Spout2 캡처와 이미지·영상도 함께 배치합니다.\n 보낼 곳 : 여러 플랫폼에 함께 보내거나 가로·세로 방송을 동시에 송출할 수 있습니다.\n 마이크 음성 패널 : 저챗·게임·노래·ASMR 같은 상황 프리셋을 고르고, 필요하면 직접 맞춥니다.\n 녹화·리플레이 : 방송과 따로 녹화하고, 방금 지나간 장면을 리플레이로 저장합니다.\n 방송인 전용 창 : 방송 리모컨·라이브 스테이션 같은 창은 화면 캡처에 찍히지 않습니다.\n 쓰던 방송 프로그램이 있다면 기능별 송출 주소를 브라우저 소스(1920×1080)로 넣어 써도 됩니다. 후원과 리액션 리액션 설정 : 리액션을 미리 보고 카트리지에 담아 두면 후원 알림·후원 가챠·동작·음성 리액션·커스텀 보드에서 같은 리액션을 꺼내 씁니다. 카트리지마다 채팅 단어를 정해 채팅으로도 발동합니다.\n 후원 알림 : 금액 구간마다 그림·소리·글자·리액션을 정하고, 알림 카드 디자인과 화면 전체 리액션을 고릅니다.\n 후원 가챠 : 방송인이 할 미션을 등급·확률과 함께 정해 두면, 후원 금액에 따라 1회·10연차로 뽑습니다.\n 동작·음성 리액션 : 웹캠으로 읽은 손 모양·표정과 목소리 단어로 리액션을 냅니다. 팬 캐릭터 무대 팬 캐릭터 : 채팅을 치면 팬 캐릭터가 무대에 나와 이름표와 말풍선을 띄웁니다. 시청자마다 캐릭터를 고정할 수 있습니다.\n 무대 놀이판 : 핀볼판·OX",
+   "text": "1인 버튜버를 위한 올인원 방송 소프트웨어 모델 연결과 방송 준비, 송출, 시청자와 노는 무대, 방송 뒤 정리까지. 혼자 방송하는 버튜버가 여러 프로그램을 오가지 않고 스트림 하츠 하나로 방송을 꾸릴 수 있게 만들었습니다.\n 방송 준비 2D 스튜디오 : 켜 둔 모델 프로그램(VTube Studio·VSeeFace·Warudo 등)을 찾아 한 번에 연결하고, 배경 맞춤과 메뉴 띠 자르기를 알아서 합니다. 배경·카메라·화면 효과도 여기서 정합니다.\n 3D 스튜디오 : VRM 모델을 불러와 웹캠으로 얼굴·손·몸을 따라 움직입니다. VMC·iFacialMocap 값을 받거나, VMC로 다른 프로그램에 자세를 보낼 수 있습니다.\n SD모델 : 머리·옷·얼굴 파츠를 골라 내 도트 모델을 만듭니다.\n 방송 무대 : 배경지·조명·날씨를 깔고 설치물을 놓아 방송 화면을 꾸밉니다. 음악 박자에 맞춰 움직이는 클럽 조명도 있습니다.\n 방송 연결 : CHZZK·YouTube·Twitch·SOOP 채팅을 연결합니다.\n 마이크 꺼짐 경고 : 마이크가 꺼진 채 말하면 알려 줍니다.\n 방송 준비 점검 : 방송 전 체크리스트를 확인하고, 방송 종류별 설정을 저장해 두었다가 불러옵니다.\n 시작 가이드 : 처음 켜면 실제 메뉴 순서대로 따라 하는 가이드가 열립니다. 라이브 스테이션으로 송출 라이브 스테이션 : 다른 방송 프로그램 없이 앱 안에서 장면을 만들고 CHZZK·YouTube·Twitch·SOOP로 방송하고 녹화합니다.\n 장면과 소스 : 방송 무대·채팅창 같은 기능 화면을 주소 없이 바로 넣고, 게임·화면·창·Spout2 캡처와 이미지·영상도 함께 배치합니다.\n 보낼 곳 : 여러 플랫폼에 함께 보내거나 가로·세로 방송을 동시에 송출할 수 있습니다.\n 마이크 음성 패널 : 저챗·게임·노래·ASMR 같은 상황 프리셋을 고르고, 필요하면 직접 맞춥니다.\n 녹화·리플레이 : 방송과 따로 녹화하고, 방금 지나간 장면을 리플레이로 저장합니다.\n 방송인 전용 창 : 라이브 스테이션·대본 프롬프터 같은 창은 화면 캡처에 찍히지 않습니다.\n 쓰던 방송 프로그램이 있다면 기능별 송출 주소를 브라우저 소스(1920×1080)로 넣어 써도 됩니다. 후원과 리액션 리액션 설정 : 리액션을 미리 보고 카트리지에 담아 두면 후원 알림·후원 가챠·동작·음성 리액션·커스텀 보드에서 같은 리액션을 꺼내 씁니다. 카트리지마다 채팅 단어를 정해 채팅으로도 발동합니다.\n 후원 알림 : 금액 구간마다 그림·소리·글자·리액션을 정하고, 알림 카드 디자인과 화면 전체 리액션을 고릅니다.\n 후원 가챠 : 방송인이 할 미션을 등급·확률과 함께 정해 두면, 후원 금액에 따라 1회·10연차로 뽑습니다.\n 동작·음성 리액션 : 웹캠으로 읽은 손 모양·표정과 목소리 단어로 리액션을 냅니다. 팬 캐릭터 무대 팬 캐릭터 : 채팅을 치면 팬 캐릭터가 무대에 나와 이름표와 말풍선을 띄웁니다. 시청자마다 캐릭터를 고정할 수 있습니다.\n 무대 놀이판 : 핀볼판·OX 판·사다리판·숫자야구판·투표기·틱택토·오목·인형뽑기·불꽃놀이를",
    "cats": [
     "싱글 플레이어",
     "멀티플레이어",
@@ -22062,7 +22064,7 @@
   "name": "Kiln",
   "url": "https://store.steampowered.com/app/1165990/",
   "found": "2026-11-01",
-  "tried": "2026-11-22",
+  "tried": "2026-11-29",
   "why": "정리 대기",
   "info": {
    "short": "Double Fine Productions에서 선보이는 온라인 멀티플레이 도자기 파티 난투 게임이 여러분을 기다립니다. 친구들과 함께 알록달록한 정령들로 이루어진 팀을 꾸려, 물레 위에서 도자기로 된 전투 갑옷을 빚어 보세요. 도자기의 크기와 모양에 따라 플레이 스타일과 능력이 결정됩니다. 힘을 합쳐 상대측 가마의 불을 꺼뜨리세요!",
@@ -22102,7 +22104,7 @@
    "ko": "text",
    "publisher": "Double Fine Productions",
    "major": false,
-   "reviews": 161
+   "reviews": 165
   }
  },
  {
@@ -22110,7 +22112,7 @@
   "name": "Golf Gang",
   "url": "https://store.steampowered.com/app/1151050/",
   "found": "2026-11-01",
-  "tried": "2026-11-22",
+  "tried": "2026-11-29",
   "why": "정리 대기",
   "info": {
    "short": "Golf Gang은 레이싱 게임이자 파티 게임이며, 역대 미니골프 게임 중에 가장 빠른 게임일 것입니다! 정교함과 속도를 모두 갖춰 8인 온라인 아수라장에서 승리를 쟁취하거나 개인 스피드 경기를 진행하세요.",
@@ -22150,7 +22152,7 @@
   "name": "BAPBAP",
   "url": "https://store.steampowered.com/app/2226280/",
   "found": "2026-11-01",
-  "tried": "2026-11-22",
+  "tried": "2026-11-29",
   "why": "정리 대기",
   "info": {
    "short": "BAPBAP에 참여하세요, 매번 다른 PvP 로그라이크! 친구들 소집하고, 캐릭터를 선택한 후, 적들이 미워할 만큼 최강 빌드를 만들어보세요 - 그다음엔 또 다른 게임을 시작하세요!",
@@ -22182,7 +22184,7 @@
   "name": "없던 일로",
   "url": "https://store.steampowered.com/app/4960800/",
   "found": "2026-11-01",
-  "tried": "2026-11-22",
+  "tried": "2026-11-29",
   "why": "정리 대기",
   "info": {
    "short": "‘들키지 않으면, 그게 미술사다.’ — 화가의 꿈은 접었고, 지금은 명화를 나르며 먹고산다. 회사의 규칙은 단 하나, 흠집 하나 내지 말 것. 하지만 손은 미끄러진다 — 그리고 이 회사에는 대대로 내려온 ‘관습’이 있다. 덧칠해서, 없었던 일로 만든다. 검수관이 오기까지 3분, 5가지 원색을 섞어 색을 직접 만들어 찢어진 곳을 덮어라. 스포이트는 없다. 수록된 명화는 100점 이상, 전부 진품.",
@@ -22222,7 +22224,7 @@
   "name": "UNI",
   "url": "https://store.steampowered.com/app/1011300/",
   "found": "2026-11-01",
-  "tried": "2026-11-22",
+  "tried": "2026-11-29",
   "why": "정리 대기",
   "info": {
    "short": "둘이서 즐길 수 있는 모든 장르의 게임이 하나로! 두 사람의, 두 사람에 의한, 두 사람을 위한 파티게임 UNI",
@@ -22242,6 +22244,8 @@
     "인디"
    ],
    "price": 5600,
+   "finalPrice": 2800,
+   "discount": 50,
    "release": "2019-03-31",
    "header": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1011300/header.jpg",
    "ko": "text",
@@ -22254,7 +22258,7 @@
   "name": "Wizard101",
   "url": "https://store.steampowered.com/app/799960/",
   "found": "2026-11-01",
-  "tried": "2026-11-22",
+  "tried": "2026-11-29",
   "why": "정리 대기",
   "info": {
    "short": "Unleash your inner magic and prepare to unravel the mysteries surrounding a death professor gone rogue. Darkness threatens to engulf the Spiral as you master powerful spells, explore over 22 whimsical worlds, and team-up with friends in this nostalgic wizard turn-based deckbuilding MMORPG.",
@@ -22294,7 +22298,7 @@
   "name": "Bus Bound",
   "url": "https://store.steampowered.com/app/2095420/",
   "found": "2026-11-01",
-  "tried": "2026-11-22",
+  "tried": "2026-11-29",
   "why": "정리 대기",
   "info": {
    "short": "Bus Simulator 21의 제작진이 선보이는 최신작 Bus Bound의 운전대를 잡아 보세요. 공식 라이선스를 받은 버스를 몰며 활기찬 도시를 둘러보고, 정류장 하나씩 차근차근 보행자를 위한 천국으로 만드세요.",
@@ -22315,12 +22319,14 @@
     "시뮬레이션"
    ],
    "price": 34900,
+   "finalPrice": 23030,
+   "discount": 34,
    "release": "2026-04-30",
    "header": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2095420/9803e0013dffba0e3e2577691ec09196046bce99/header.jpg",
    "ko": "none",
    "publisher": "Saber Interactive Inc.",
    "major": false,
-   "reviews": 949
+   "reviews": 997
   }
  },
  {
@@ -22328,7 +22334,7 @@
   "name": "SEGA FOOTBALL CLUB CHAMPIONS",
   "url": "https://store.steampowered.com/app/3271000/",
   "found": "2026-11-01",
-  "tried": "2026-11-22",
+  "tried": "2026-11-29",
   "why": "정리 대기",
   "info": {
    "short": "내 손안에 진짜 축구! SEGA FOOTBALL CLUB CHAMPIONS는 Football Manager ™ 및 FIFPRO의 데이터를 기반으로 한 축구 시뮬레이션 게임으로, 플레이어는 유럽의 주요 리그, K리그, J리그를 비롯한 다양한 리그에서 경쟁합니다. 직접 감독이 돼 응원하는 팀, 좋아하는 도시의 클럽을 세계적인 명문 클럽으로 이끌어 보세요.",
@@ -22353,7 +22359,7 @@
    ],
    "price": 0,
    "release": "2026-01-21",
-   "header": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3271000/f5e96f08a00de6beb33dac3765cc0814f13b8f10/header.jpg",
+   "header": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3271000/41c406ab72be47f3ffb00ba5fdf101a35a5184ef/header.jpg",
    "ko": "text",
    "publisher": "SEGA",
    "major": true
@@ -22364,7 +22370,7 @@
   "name": "Governor of Poker",
   "url": "https://store.steampowered.com/app/436150/",
   "found": "2026-11-01",
-  "tried": "2026-11-22",
+  "tried": "2026-11-29",
   "why": "정리 대기",
   "info": {
    "short": "Governor of Poker is the best multiplayer poker game with a great design. In this multi-player version of Governor of Poker you compete live with thousands of real poker players to prove you are the number 1 Texas Hold ’em poker star!",
@@ -22400,7 +22406,7 @@
   "name": "Koihime Enbu RyoRaiRai",
   "url": "https://store.steampowered.com/app/795510/",
   "found": "2026-11-01",
-  "tried": "2026-11-22",
+  "tried": "2026-11-29",
   "why": "정리 대기",
   "info": {
    "short": "Koihime Enbu RyoRaiRai is a comprehensive rebalance of the popular fighter Koihime Enbu, featuring 14 playable characters, with “Chōryō” and \"assist\" character “Kaku” joining their rivals on the battlefield for the first time!",
@@ -22435,7 +22441,7 @@
   "name": "Hot Lava",
   "url": "https://store.steampowered.com/app/382560/",
   "found": "2026-11-01",
-  "tried": "2026-11-22",
+  "tried": "2026-11-29",
   "why": "정리 대기",
   "info": {
    "short": "바닥이 용암이에요! 뜨거운 녹은 용암이 넘치고 향수가 가득한 환경에서 달리고, 점프하고, 등반하고, 서핑하세요. 혼자 탐험하거나 친구와 함께하세요. 바닥에 대지 마세요!",
@@ -22463,7 +22469,7 @@
    "ko": "text",
    "publisher": "Klei Entertainment",
    "major": false,
-   "reviews": 5354
+   "reviews": 5360
   }
  },
  {
@@ -22471,7 +22477,7 @@
   "name": "Super Mega Baseball™ 4",
   "url": "https://store.steampowered.com/app/1487210/",
   "found": "2026-11-01",
-  "tried": "2026-11-22",
+  "tried": "2026-11-29",
   "why": "정리 대기",
   "info": {
    "short": "Super Mega Baseball™ 4에서 레전드들과 플레이하세요. 200명 이상의 야구 레전드와 다양한 효과 업그레이드와 더불어 시리즈의 특징인 아케이드 스타일과 몰입도 높은 게임플레이의 조합이 돌아왔습니다.",
@@ -22512,7 +22518,7 @@
    "ko": "none",
    "publisher": "Electronic Arts",
    "major": true,
-   "reviews": 1364
+   "reviews": 1371
   }
  },
  {
@@ -22520,7 +22526,7 @@
   "name": "Everwind",
   "url": "https://store.steampowered.com/app/2253100/",
   "found": "2026-11-01",
-  "tried": "2026-11-22",
+  "tried": "2026-11-29",
   "why": "정리 대기",
   "info": {
    "short": "Everwind는 일인칭으로 진행되는 새로운 RPG 샌드박스 서바이벌 게임입니다. 친구와 함께 모험을 떠나세요. 하늘 위의 섬이자 비행선 위에 기지를 짓고, 자원을 모으고, 전리품을 확보하고, 싸우면서 구름 위로 올라 이 세상의 미스터리를 파헤치세요!",
@@ -22551,7 +22557,7 @@
    "ko": "text",
    "publisher": "Bohemia Interactive",
    "major": false,
-   "reviews": 3605
+   "reviews": 3894
   }
  },
  {
@@ -22559,7 +22565,7 @@
   "name": "Ticket to Ride®",
   "url": "https://store.steampowered.com/app/2477010/",
   "found": "2026-11-01",
-  "tried": "2026-11-22",
+  "tried": "2026-11-29",
   "why": "정리 대기",
   "info": {
    "short": "Discover a fresh adaptation of the iconic, multi-award-winning board game. Play against fellow fans around the world, or take on state-of-the-art AI opponents. Build a railway empire, claim routes and dominate your competitors on the leaderboards in this fan-favourite modern classic!",
@@ -22584,12 +22590,14 @@
     "전략"
    ],
    "price": 16000,
+   "finalPrice": 4800,
+   "discount": 70,
    "release": "2023-11-14",
    "header": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2477010/8f24fcf30fcad6777f0ce02e4d9c992aae932e91/header_alt_assets_11.jpg",
    "ko": "none",
    "publisher": "Marmalade Game Studio Ltd",
    "major": false,
-   "reviews": 1085
+   "reviews": 1091
   }
  },
  {
@@ -22597,7 +22605,7 @@
   "name": "Super Auto Pets",
   "url": "https://store.steampowered.com/app/1714040/",
   "found": "2026-11-01",
-  "tried": "2026-11-22",
+  "tried": "2026-11-29",
   "why": "정리 대기",
   "info": {
    "short": "가장 강력한 펫 팀을 만들어 친구들과 겨뤄보세요!",
@@ -22627,7 +22635,7 @@
   "name": "Tick Tock: A Tale for Two",
   "url": "https://store.steampowered.com/app/790740/",
   "found": "2026-11-01",
-  "tried": "2026-11-22",
+  "tried": "2026-11-29",
   "why": "정리 대기",
   "info": {
    "short": "당신과 당신의 친구는 신비로운 세상에 갇혔습니다. 점점 복잡해지는 퍼즐 세상에서, 시간이 다 되기 전에 탈출하세요. 각 플레이어는 혼자서 모든 걸 볼 수 없으므로, 협력해야만 합니다! 로컬 또는 원격으로 두 개 장치에서 플레이할 수 있습니다. 서로 목소리만 이어져있으면 됩니다.",
@@ -22650,7 +22658,7 @@
    "ko": "text",
    "publisher": "Other Tales Interactive",
    "major": false,
-   "reviews": 10294
+   "reviews": 10297
   }
  },
  {
@@ -22658,7 +22666,7 @@
   "name": "迷宮校舎 | School Labyrinth",
   "url": "https://store.steampowered.com/app/2423300/",
   "found": "2026-11-01",
-  "tried": "2026-11-22",
+  "tried": "2026-11-29",
   "why": "정리 대기",
   "info": {
    "short": "무작위로 생성되는 밤의 학교를 배경으로 한 1~4인 협동 호러 게임. 친구들과 협력하여 복잡한 미로로 변한 학교 건물에서 탈출을 목표로 하자!",
@@ -22682,7 +22690,7 @@
    "ko": "text",
    "publisher": "RainyDollGames",
    "major": false,
-   "reviews": 724
+   "reviews": 727
   }
  },
  {
@@ -22690,7 +22698,7 @@
   "name": "Survive the Nights",
   "url": "https://store.steampowered.com/app/541300/",
   "found": "2026-11-01",
-  "tried": "2026-11-22",
+  "tried": "2026-11-29",
   "why": "정리 대기",
   "info": {
    "short": "준비가 생존의 전부인 하드코어 오픈 월드 생존 게임. 낮에는 자원을 수집하고, 제작하며, 거점을 강화하세요. 밤이 되면 감염자들이 무리를 지어 사냥합니다. 혼자 또는 친구들과 함께 치열한 포스트 아포칼립스 샌드박스에서 현명한 선택으로 생존을 쟁취하세요. 당신은 몇 번의 Nights를 버틸 수 있을까요?",
@@ -22737,7 +22745,7 @@
    "ko": "text",
    "publisher": "a2z Interactive",
    "major": false,
-   "reviews": 4802
+   "reviews": 4869
   }
  },
  {
@@ -22745,7 +22753,7 @@
   "name": "LockYourDoor",
   "url": "https://store.steampowered.com/app/3004140/",
   "found": "2026-11-01",
-  "tried": "2026-11-22",
+  "tried": "2026-11-29",
   "why": "정리 대기",
   "info": {
    "short": "도전적인 협동 공포 게임 (1~4인). 실종된 친구 Darvin을 찾고 있습니다. 살아남기 위해서라면 무엇이든 하세요. 인내심 있고 영리한 자만이 살아남을 수 있습니다.",
@@ -22774,7 +22782,7 @@
    "ko": "text",
    "publisher": "Penguin's Autumn",
    "major": false,
-   "reviews": 153
+   "reviews": 152
   }
  },
  {
@@ -22782,7 +22790,7 @@
   "name": "Brave Escape",
   "url": "https://store.steampowered.com/app/1354260/",
   "found": "2026-11-01",
-  "tried": "2026-11-22",
+  "tried": "2026-11-29",
   "why": "정리 대기",
   "info": {
    "short": "브레이브 이스케이프에서 짜릿한 협동 모험을 시작하세요! 이 도전적인 플랫폼 게임에서는 팀워크가 필수이며, 위험한 함정과 험난한 지형을 함께 극복해야 합니다.",
@@ -22825,7 +22833,7 @@
   "name": "Avakin Life",
   "url": "https://store.steampowered.com/app/3165680/",
   "found": "2026-11-01",
-  "tried": "2026-11-22",
+  "tried": "2026-11-29",
   "why": "정리 대기",
   "info": {
    "short": "Avakin Life에서는 끝없는 소셜 세계가 여러분을 기다립니다. 오직 나만의 개성으로 커스터마이징 가능한 아바타부터 스타일리시한 패션 의상, 나만의 드림 하우스까지, 항상 꿈꿔왔던 바로 그 삶을 살아보세요. 좋은 친구들과 어울리며 파티를 즐기고, 모든 것을 내가 직접 정할 수 있는 세상으로 모험을 떠나보세요.",
@@ -22863,7 +22871,7 @@
   "name": "Ghostbusters: Spirits Unleashed Ecto Edition",
   "url": "https://store.steampowered.com/app/2383990/",
   "found": "2026-11-01",
-  "tried": "2026-11-22",
+  "tried": "2026-11-29",
   "why": "정리 대기",
   "info": {
    "short": "이 게임은 숨바꼭질의 비대칭 게임입니다. IllFonic의 이전 작품과 같은 형태로, 이 게임은 4대1로 편성된 게임으로, 플레이어들은 새로운 고스트버스터즈 팀의 일원으로 플레이하거나 고스트 한 마리로 플레이할 수 있습니다.",
@@ -22896,7 +22904,7 @@
    "ko": "text",
    "publisher": "Balor Games",
    "major": false,
-   "reviews": 1151
+   "reviews": 1152
   }
  },
  {
@@ -22904,7 +22912,7 @@
   "name": "4Wheel Challenge (휠체어 시뮬레이터)",
   "url": "https://store.steampowered.com/app/3504700/",
   "found": "2026-11-01",
-  "tried": "2026-11-22",
+  "tried": "2026-11-29",
   "why": "정리 대기",
   "info": {
    "short": "혼자서, 또는 친구들과 함께 혼돈의 모드를 즐기며 물리 법칙을 마스터하세요… 아니면 그냥 모두를 날려버리세요!",
@@ -22941,7 +22949,7 @@
    "ko": "text",
    "publisher": "LJ3D STUDIOS",
    "major": false,
-   "reviews": 466
+   "reviews": 468
   }
  },
  {
@@ -22949,7 +22957,7 @@
   "name": "기동전대 VS",
   "url": "https://store.steampowered.com/app/2463800/",
   "found": "2026-11-01",
-  "tried": "2026-11-22",
+  "tried": "2026-11-29",
   "why": "정리 대기",
   "info": {
    "short": "Game Duchy가 제작한 기동전대 시리즈 신작《기동전대 VS 》가 Steam 출시 예정입니다! 플레이어는 다양하고 멋진 로봇을 조작하여 다른 플레이어들과 경쟁할 수 있습니다. 오리지널 로봇 외에 유명 ip 《마징가Z》 등도 게임에 등장하니 많은 기대와 관심 부탁드립니다.",
@@ -22978,7 +22986,7 @@
    "ko": "none",
    "publisher": "Gameduchy",
    "major": false,
-   "reviews": 379
+   "reviews": 380
   }
  },
  {
@@ -22986,7 +22994,7 @@
   "name": "Gears of War: Reloaded",
   "url": "https://store.steampowered.com/app/2523720/",
   "found": "2026-11-01",
-  "tried": "2026-11-22",
+  "tried": "2026-11-29",
   "why": "정리 대기",
   "info": {
    "short": "상징적인 원작을 충실하게 리마스터링했습니다.",
@@ -23026,7 +23034,7 @@
    "ko": "text",
    "publisher": "Xbox Game Studios",
    "major": true,
-   "reviews": 4180
+   "reviews": 4225
   }
  },
  {
@@ -23034,7 +23042,7 @@
   "name": "Bravery and Greed",
   "url": "https://store.steampowered.com/app/943370/",
   "found": "2026-11-01",
-  "tried": "2026-11-22",
+  "tried": "2026-11-29",
   "why": "정리 대기",
   "info": {
    "short": "Bravery and Greed는 비뎀업, 로그라이트, 던전 브롤러 장르로 최대 4명까지 플레이할 수 있습니다. 4가지의 고전적인 판타지 클래스에서 선택하고, 심층적이고 강력한 전투 시스템에 참여하여 로컬과 온라인 또는 2가지 모두를 활용하며 친구들과 함께 협동과 경쟁을 넘나들고 다양한 게임 모드를 즐길 수 있습니다. 부가 없다면, 죽음뿐입니다!",
@@ -23077,7 +23085,7 @@
   "name": "Polygon Bit Battle Royale",
   "url": "https://store.steampowered.com/app/2790190/",
   "found": "2026-11-01",
-  "tried": "2026-11-22",
+  "tried": "2026-11-29",
   "why": "정리 대기",
   "info": {
    "short": "Polygon Bit Battle Royale은 최대 50명을 지원하는 로우폴리 멀티플레이 슈터입니다. 대형 맵에서 강렬한 총격전과 빠른 생존 액션을 즐기세요. 착지하고 루팅하며 살아남아 승리하세요.",
@@ -23118,7 +23126,7 @@
   "name": "Carrier Command 2",
   "url": "https://store.steampowered.com/app/1489630/",
   "found": "2026-11-01",
-  "tried": "2026-11-22",
+  "tried": "2026-11-29",
   "why": "정리 대기",
   "info": {
    "short": "Carrier Command 2 is the real-time strategy game that puts you in command of a futuristic carrier capable of deploying a vast array of aircraft and amphibious units. Compete against AI or human players and hop into every single vehicle to take matters into your own hands!",
@@ -23151,7 +23159,7 @@
    "ko": "none",
    "publisher": "MicroProse Software",
    "major": false,
-   "reviews": 3476
+   "reviews": 3480
   }
  },
  {
@@ -23159,7 +23167,7 @@
   "name": "GUILTY GEAR Xrd REV 2",
   "url": "https://store.steampowered.com/app/520440/",
   "found": "2026-11-01",
-  "tried": "2026-11-22",
+  "tried": "2026-11-29",
   "why": "정리 대기",
   "info": {
    "short": "압도적인 3D 셀 애니메이션과 충실한 게임 모드를 자랑하는 신세대 대전격투 게임 \"GUILTY GEAR Xrd REV 2\"가 만반의 준비를 마치고 Steam 참전! 총 25명의 캐릭터와 충실한 게임 모드로, 새로운 차원의 배틀을 경험하라! Let's Rock!",
@@ -23191,7 +23199,7 @@
    "ko": "text",
    "publisher": "Arc System Works",
    "major": false,
-   "reviews": 8048
+   "reviews": 8047
   }
  },
  {
@@ -23199,7 +23207,7 @@
   "name": "No Fair Play",
   "url": "https://store.steampowered.com/app/1771180/",
   "found": "2026-11-01",
-  "tried": "2026-11-22",
+  "tried": "2026-11-29",
   "why": "정리 대기",
   "info": {
    "short": "\"No Fair Play\"는 물리학 기반의 멀티플레이어 게임으로, 패쿠르, 싸움 및 축구 기술을 결합하여 플레이어에게 큰 자유도를 제공합니다.",
@@ -23237,7 +23245,7 @@
   "name": "Sclash",
   "url": "https://store.steampowered.com/app/1284130/",
   "found": "2026-11-01",
-  "tried": "2026-11-22",
+  "tried": "2026-11-29",
   "why": "정리 대기",
   "info": {
    "short": "Sclash는 긴장감 넘치는 플러그 앤 플레이 2D 사무라이 전투 게임으로, 한 번의 타격으로 죽을 수 있습니다. 아름답게 그려진 환경에서 손그림 사무라이로 플레이하며 각 움직임이 중요한 역사적인 격전을 치르세요. 스태미너를 잘 관리하고 숨을 고르며 치명적인 타격을 줄이세요.",
@@ -23265,14 +23273,12 @@
     "액션"
    ],
    "price": 9900,
-   "finalPrice": 1480,
-   "discount": 85,
    "release": "2023-08-04",
    "header": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1284130/header.jpg",
    "ko": "none",
    "publisher": "Maximum Entertainment",
    "major": false,
-   "reviews": 462
+   "reviews": 464
   }
  },
  {
@@ -23280,7 +23286,7 @@
   "name": "MARVEL vs. CAPCOM Fighting Collection: Arcade Classics",
   "url": "https://store.steampowered.com/app/2634890/",
   "found": "2026-11-01",
-  "tried": "2026-11-22",
+  "tried": "2026-11-29",
   "why": "정리 대기",
   "info": {
    "short": "전설의 히어로 배틀, 지금 다시 개막! 오락실을 석권했던 MARVEL과 CAPCOM의 크로스오버 작품 총 7작품을 한데 모아 즐길 수 있다! 「X-MEN VS. STREET FIGHTER」, 「MARVEL vs. CAPCOM 2: New Age of Heroes」와 같은 격투 타이틀에 더해 명작 벨트스크롤 액션인 「THE PUNISHER」도 수록! 그때 당시의 열광을 다시 맛볼 수 있는 라인업이 망라되어 수록되었습니다.",
@@ -23315,7 +23321,7 @@
    "ko": "text",
    "publisher": "CAPCOM Co., Ltd.",
    "major": true,
-   "reviews": 2020
+   "reviews": 2024
   }
  },
  {
@@ -23323,7 +23329,7 @@
   "name": "Parallel Experiment",
   "url": "https://store.steampowered.com/app/2012320/",
   "found": "2026-11-01",
-  "tried": "2026-11-22",
+  "tried": "2026-11-29",
   "why": "정리 대기",
   "info": {
    "short": "Two detectives, one deadly experiment, a race against time. Each player only has one half of the puzzle. In this 2-player co-op puzzle game you can survive the parallel experiment only by working together.",
@@ -23346,7 +23352,7 @@
    "ko": "none",
    "publisher": "Eleven Puzzles",
    "major": false,
-   "reviews": 749
+   "reviews": 758
   }
  },
  {
@@ -23354,7 +23360,7 @@
   "name": "GOD EATER 3",
   "url": "https://store.steampowered.com/app/899440/",
   "found": "2026-11-01",
-  "tried": "2026-11-22",
+  "tried": "2026-11-29",
   "why": "정리 대기",
   "info": {
    "short": "타격과 사격을 즉시 바꾸면서 펼치는 하이스피드 액션과 개성적인 캐릭터들과의 장대한 스토리가 매력적인 「갓 이터」 시리즈의 최신작이, 새로운 신기와 아라가미, 진화한 액션으로 무장하고 드디어 등장한다!",
@@ -23382,7 +23388,7 @@
    "ko": "text",
    "publisher": "BANDAI NAMCO Entertainment",
    "major": true,
-   "reviews": 7783
+   "reviews": 7789
   }
  },
  {
@@ -23390,7 +23396,7 @@
   "name": "Three Kingdoms Reimagined",
   "url": "https://store.steampowered.com/app/5112140/",
   "found": "2026-11-01",
-  "tried": "2026-11-22",
+  "tried": "2026-11-29",
   "why": "정리 대기",
   "info": {
    "short": "Rule a house in China in 196 AD, alone or with a friend. Expand across a pausable real-time map of the Han realm, command thousands of soldiers in field battles and sieges, then press C and fight on as your general, in duels where the blades lock and clash.",
@@ -23434,7 +23440,7 @@
   "name": "NAMAKORIUM (ナマコリウム)",
   "url": "https://store.steampowered.com/app/3866920/",
   "found": "2026-11-01",
-  "tried": "2026-11-22",
+  "tried": "2026-11-29",
   "why": "정리 대기",
   "info": {
    "short": "나마코(해삼)가 지구를 구한다! NAMAKORIUM은 최대 4명이 함께 즐기는 혼돈의 협동형 실시간 전략(RTS) 게임입니다. 인류가 버리고 간 ‘바다 청소부’ 나마코를 지휘해, 오염된 바다를 정화하세요!",
@@ -23481,7 +23487,7 @@
   "name": "The Bus",
   "url": "https://store.steampowered.com/app/491540/",
   "found": "2026-11-01",
-  "tried": "2026-11-22",
+  "tried": "2026-11-29",
   "why": "정리 대기",
   "info": {
    "short": "도시 버스 시뮬레이션 The Bus에서 베를린 1:1 스케일 노선을 달리며 승전기념탑, 브란덴부르크문, 알렉산더플라츠를 지나세요. Scania Citywide LF 등 라이선스 버스에서 티켓을 판매하고 교통을 뚫어 승객을 안전하게 목적지까지 데려가세요.",
@@ -23521,7 +23527,7 @@
    "ko": "none",
    "publisher": "Aerosoft GmbH",
    "major": false,
-   "reviews": 7964
+   "reviews": 8049
   }
  },
  {
@@ -23529,7 +23535,7 @@
   "name": "iRacing Arcade",
   "url": "https://store.steampowered.com/app/3226450/",
   "found": "2026-11-01",
-  "tried": "2026-11-22",
+  "tried": "2026-11-29",
   "why": "정리 대기",
   "info": {
    "short": "Race across global licensed series and build your own racing team to secure your motorsport legacy in this third person arcade racer.",
@@ -23558,7 +23564,7 @@
    "ko": "none",
    "publisher": "iRacing",
    "major": false,
-   "reviews": 1281
+   "reviews": 1360
   }
  },
  {
@@ -23566,7 +23572,7 @@
   "name": "SGS Korean War",
   "url": "https://store.steampowered.com/app/1933820/",
   "found": "2026-11-01",
-  "tried": "2026-11-22",
+  "tried": "2026-11-29",
   "why": "정리 대기",
   "info": {
    "short": "한국전쟁은 냉전 시기에 처음으로 벌어진 격렬한 충돌이었지만 사람들의 기억 속에서 잊혀졌습니다. 한반도 전역에서 벌어진 이 전쟁은 첫 해부터 매우 빠르고 역동적으로 전개되었지만, 수개월 동안 전선이 정체됨에 따라 서서히 기억 속에서 사라졌습니다. 당신은 이 전쟁이 잊혀지지 않도록 할 수 있겠습니까?",
@@ -23598,7 +23604,7 @@
   "name": "탑스핀 2K25",
   "url": "https://store.steampowered.com/app/1785650/",
   "found": "2026-11-01",
-  "tried": "2026-11-22",
+  "tried": "2026-11-29",
   "why": "정리 대기",
   "info": {
    "short": "탑스핀 2K25가 사실적인 코트 물리엔진과 도전적인 기술 중심의 게임 플레이를 제공하는 차세대 테니스 시뮬레이션으로 돌아왔습니다. 로컬 또는 온라인에서 싱글/멀티플레이를 플레이하세요. MyPLAYER를 생성하거나 실제 스타일을 반영한 커스텀 애니메이션이 적용된 Roger Federer, Serena Williams와 같은 테니스계의 아이콘으로 플레이하세요.",
@@ -23627,7 +23633,7 @@
    "ko": "text",
    "publisher": "2K Games",
    "major": true,
-   "reviews": 2078
+   "reviews": 2081
   }
  },
  {
@@ -23635,7 +23641,7 @@
   "name": "Warhammer Age of Sigmar: Storm Ground",
   "url": "https://store.steampowered.com/app/1233590/",
   "found": "2026-11-01",
-  "tried": "2026-11-22",
+  "tried": "2026-11-29",
   "why": "정리 대기",
   "info": {
    "short": "Conquer the Mortal Realms! The first strategy videogame adaptation of Age of Sigmar’s dark-fantasy universe. Lead your highly-customisable force in challenging roguelike campaigns, unlocking new units, equipment and skills in dynamic, turn-based warfare.",
@@ -23656,12 +23662,14 @@
     "전략"
    ],
    "price": 22800,
+   "finalPrice": 2280,
+   "discount": 90,
    "release": "2021-05-26",
    "header": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1233590/header.jpg",
    "ko": "none",
    "publisher": "Focus Entertainment",
    "major": false,
-   "reviews": 940
+   "reviews": 941
   }
  },
  {
@@ -23669,7 +23677,7 @@
   "name": "주사위의 신",
   "url": "https://store.steampowered.com/app/3872230/",
   "found": "2026-11-01",
-  "tried": "2026-11-22",
+  "tried": "2026-11-29",
   "why": "정리 대기",
   "info": {
    "short": "운명은 굴리는 자의 것! 긴장감 넘치는 실시간 보드 게임 대전!",
@@ -23707,7 +23715,7 @@
   "name": "MARVEL Puzzle Quest",
   "url": "https://store.steampowered.com/app/234330/",
   "found": "2026-11-01",
-  "tried": "2026-11-22",
+  "tried": "2026-11-29",
   "why": "정리 대기",
   "info": {
    "short": "Collect Marvel characters and upgrade your unstoppable squad in this epic Super Hero Puzzle RPG! Fight on the tactical Match-3 board where every move is crucial, and master head-to-head PvP tournaments alongside high-stakes events all year round!",
@@ -23740,7 +23748,7 @@
   "name": "Shieldwall",
   "url": "https://store.steampowered.com/app/1216320/",
   "found": "2026-11-01",
-  "tried": "2026-11-22",
+  "tried": "2026-11-29",
   "why": "정리 대기",
   "info": {
    "short": "Shieldwall은 전술적인 요소를 가미한 재미있는 삼인칭 전략 배틀 시뮬레이션 게임입니다. 전장에서 직접 공격대를 이끄는 대장이 된 기분을 느껴 보세요.",
@@ -23767,7 +23775,7 @@
    "ko": "text",
    "publisher": "Nezon Production",
    "major": false,
-   "reviews": 7246
+   "reviews": 7253
   }
  },
  {
@@ -23775,7 +23783,7 @@
   "name": "TerraScape",
   "url": "https://store.steampowered.com/app/2290000/",
   "found": "2026-11-01",
-  "tried": "2026-11-22",
+  "tried": "2026-11-29",
   "why": "정리 대기",
   "info": {
    "short": "이 아늑한 도시 퍼즐 게임에서 건물을 전략적으로 배치하여 떠다니는 섬에 멋진 왕국을 세워보세요. 다양한 싱글 및 멀티플레이 게임 모드에서 비밀 조합을 발견하고, 주간 챌린지에 도전하고, 무작위로 생성된 맵을 탐험해 보세요.",
@@ -23818,12 +23826,14 @@
     "전략"
    ],
    "price": 16500,
+   "finalPrice": 8250,
+   "discount": 50,
    "release": "2024-07-17",
    "header": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2290000/header.jpg",
    "ko": "text",
    "publisher": "Stray Fawn Publishing",
    "major": false,
-   "reviews": 2089
+   "reviews": 2092
   }
  },
  {
@@ -23831,7 +23841,7 @@
   "name": "Screw Drivers",
   "url": "https://store.steampowered.com/app/1279510/",
   "found": "2026-11-01",
-  "tried": "2026-11-22",
+  "tried": "2026-11-29",
   "why": "정리 대기",
   "info": {
    "short": "Crazy physics and high-speed races! Craft vehicles cleverly by combining building blocks and mechanical parts to create powerful drivetrains. Unlock new parts, race for the gold, and challenge your friends in multiplayer.",
@@ -23868,7 +23878,7 @@
   "name": "ZEPHON",
   "url": "https://store.steampowered.com/app/1481170/",
   "found": "2026-11-01",
-  "tried": "2026-11-22",
+  "tried": "2026-11-29",
   "why": "정리 대기",
   "info": {
    "short": "워해머 40,000: 글라디우스의 제작진들이 만든 ZEPHON은 Proxy의 독특한 전술적 전투 시스템에 기반한 포스트 아포칼립스 4X 전략 게임입니다. 험난한 미래 너머로 생존자들을 이끌어 예상치 못한 재앙과 이계의 공포, 사이버펑크 괴물들 사이로 나아가세요. 살아남기 위해 당신은 무엇을 하시겠습니까?",
@@ -23914,7 +23924,7 @@
    "ko": "text",
    "publisher": "Proxy Studios",
    "major": false,
-   "reviews": 1912
+   "reviews": 1921
   }
  },
  {
@@ -23922,7 +23932,7 @@
   "name": "카지노 룰렛: Roulettist",
   "url": "https://store.steampowered.com/app/3601420/",
   "found": "2026-11-01",
-  "tried": "2026-11-22",
+  "tried": "2026-11-29",
   "why": "정리 대기",
   "info": {
    "short": "행운을 시험해 보세요! 놀랍고 사실적인 3D 그래픽의 카지노 룰렛입니다! 카지노 분위기에 빠져 위험을 만끽하고, 행운을 잡으세요!",
@@ -23958,7 +23968,7 @@
   "name": "Karting Superstars",
   "url": "https://store.steampowered.com/app/2503220/",
   "found": "2026-11-01",
-  "tried": "2026-11-22",
+  "tried": "2026-11-29",
   "why": "정리 대기",
   "info": {
    "short": "A kart racing game without weapons! This is a pure motorsport arcade racer. Compete vs very challenging AI, get on the global leaderboards and play with others online.",
@@ -23988,7 +23998,7 @@
    "ko": "none",
    "publisher": "Original Fire Games",
    "major": false,
-   "reviews": 339
+   "reviews": 341
   }
  },
  {
@@ -23996,7 +24006,7 @@
   "name": "Lunchbreak Tactics",
   "url": "https://store.steampowered.com/app/3002240/",
   "found": "2026-11-01",
-  "tried": "2026-11-22",
+  "tried": "2026-11-29",
   "why": "정리 대기",
   "info": {
    "short": "Lunchbreak Tactics 는 정신없는 마트 창고를 배경으로 펼쳐지는 전략 오토 배틀러 카드 게임입니다. 카드를 드래프트하고, 분대를 효율적으로 구성하고, 기상천외한 시너지를 구축해 다른 플레이어와 비동기 방식으로 대결하세요. 타이머 없이 빠른 플레이, 무한 콤보 및 리플레이를 즐기면서 나만의 방식으로 랭크를 올려보세요!",
@@ -24021,14 +24031,12 @@
     "전략"
    ],
    "price": 16000,
-   "finalPrice": 11200,
-   "discount": 30,
    "release": "2026-04-28",
    "header": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3002240/e699756dfd52e7ce6feba3fffb738882236941a2/header.jpg",
    "ko": "text",
    "publisher": "Borealys Games",
    "major": false,
-   "reviews": 132
+   "reviews": 139
   }
  },
  {
@@ -24036,7 +24044,7 @@
   "name": "KIZUNA ENCOUNTER: SUPER TAG BATTLE",
   "url": "https://store.steampowered.com/app/3359910/",
   "found": "2026-11-01",
-  "tried": "2026-11-22",
+  "tried": "2026-11-29",
   "why": "정리 대기",
   "info": {
    "short": "1996년 아케이드로 등장한 개성파 격투 게임 『풍운 슈퍼 태그 배틀』이 업그레이드되어 Steam으로 이식되었습니다! 쾌적한 온라인 대전과 4인 동시 플레이가 새롭게 추가되었습니다. 주크박스, 갤러리 모드 등 싱글 플레이로도 즐길 수 있는 새로운 요소들도 풍성하게 담겨 있습니다!",
@@ -24071,7 +24079,7 @@
   "name": "Come on Baby!",
   "url": "https://store.steampowered.com/app/1092260/",
   "found": "2026-11-01",
-  "tried": "2026-11-22",
+  "tried": "2026-11-29",
   "why": "정리 대기",
   "info": {
    "short": "엄청난 슈퍼베이비들의 코믹 스포츠 대축제! 여름&겨울의 30+ 종목의 익스트림 스포츠! 실시간 전세계 온라인 랭킹 탑재!!",
@@ -24107,7 +24115,7 @@
   "name": "Galaxy Life",
   "url": "https://store.steampowered.com/app/1927780/",
   "found": "2026-11-01",
-  "tried": "2026-11-22",
+  "tried": "2026-11-29",
   "why": "정리 대기",
   "info": {
    "short": "The universe is full of Starlings, tiny orange aliens that want to take over the galaxy. Create your own space colony, fight epic battles and discover new planets. Train your soldiers, develop your technology and create unimaginable gadgets. Enjoy this huge social game with friends!",
@@ -28205,7 +28213,7 @@
   "name": "우마무스메 프리티 더비 열혈 우당탕탕 대감사제!",
   "url": "https://store.steampowered.com/app/2313020/",
   "found": "2026-11-08",
-  "tried": "2026-11-22",
+  "tried": "2026-11-29",
   "why": "정리 대기",
   "info": {
    "short": "도트 캐릭터가 된 우마무스메들이 봄의 팬 대감사제 특별 이벤트 『우당탕탕 GP(그랑프리)』에 도전합니다. 우당탕탕 경기에 도전하는 우마무스메들. 과연 4가지 경기를 제패하고 우승하는 건 어느 팀일 것인가!",
@@ -28235,7 +28243,7 @@
    "ko": "text",
    "publisher": "Cygames, Inc.",
    "major": false,
-   "reviews": 1474
+   "reviews": 1476
   }
  },
  {
@@ -28243,7 +28251,7 @@
   "name": "The Jackbox Party Pack 2",
   "url": "https://store.steampowered.com/app/397460/",
   "found": "2026-11-08",
-  "tried": "2026-11-22",
+  "tried": "2026-11-29",
   "why": "정리 대기",
   "info": {
    "short": "The sequel to the party game phenomenon The Jackbox Party Pack, featuring FIVE fresh, rib-tickling party games! Your phones or tablets are your controllers – no big mess of controllers needed. For up to 8 players plus an Audience of up to 10,000! It’s a game-night riot in a box… without the box!",
@@ -28277,7 +28285,7 @@
    "ko": "none",
    "publisher": "Jackbox Games, Inc.",
    "major": false,
-   "reviews": 1457
+   "reviews": 1459
   }
  },
  {
@@ -28285,7 +28293,7 @@
   "name": "Hidden in Plain Sight",
   "url": "https://store.steampowered.com/app/303590/",
   "found": "2026-11-08",
-  "tried": "2026-11-22",
+  "tried": "2026-11-29",
   "why": "정리 대기",
   "info": {
    "short": "Hidden in Plain Sight is a local-multiplayer stealth party game. Blend into the crowd of AI characters and eliminate the other players before they eliminate you!",
@@ -28308,12 +28316,14 @@
     "인디"
    ],
    "price": 6700,
+   "finalPrice": 1670,
+   "discount": 75,
    "release": "2014-07-16",
    "header": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/303590/header.jpg",
    "ko": "none",
    "publisher": "Adam Spragg",
    "major": false,
-   "reviews": 948
+   "reviews": 952
   }
  },
  {
@@ -28321,7 +28331,7 @@
   "name": "토리다마2 -담력 시험-",
   "url": "https://store.steampowered.com/app/2850170/",
   "found": "2026-11-08",
-  "tried": "2026-11-22",
+  "tried": "2026-11-29",
   "why": "정리 대기",
   "info": {
    "short": "최강의 치킨 결정전, 다시 등장! 다양한 위기 상황에서 당신의 치킨 레벨을 시험한다",
@@ -28355,7 +28365,7 @@
   "name": "The Smurfs - Village Party",
   "url": "https://store.steampowered.com/app/2800630/",
   "found": "2026-11-08",
-  "tried": "2026-11-22",
+  "tried": "2026-11-29",
   "why": "정리 대기",
   "info": {
    "short": "파파 스머프가 특별한 파티를 준비했습니다! 스머프 마을에서 펼쳐지는 파티 게임과 모험 모드를 시작하세요",
@@ -28390,7 +28400,7 @@
   "name": "Age of Water",
   "url": "https://store.steampowered.com/app/2695490/",
   "found": "2026-11-08",
-  "tried": "2026-11-22",
+  "tried": "2026-11-29",
   "why": "정리 대기",
   "info": {
    "short": "Age of Water는 물로 완전히 뒤덮인 종말 이후의 지구를 배경으로 하는 새로운 온라인 어드벤처 게임입니다. 폭풍을 헤치며 항해하고, 싸우고 무역하고, 다른 사람의 배를 점령하거나 직접 배를 만들고, 바다 밑바닥에서 자원을 캐고, Age of Water 세계의 비밀을 밝혀내세요.",
@@ -28423,7 +28433,7 @@
    "ko": "none",
    "publisher": "Gaijin Network Ltd",
    "major": false,
-   "reviews": 2904
+   "reviews": 2908
   }
  },
  {
@@ -28431,7 +28441,7 @@
   "name": "SAMURAI SHODOWN",
   "url": "https://store.steampowered.com/app/1342260/",
   "found": "2026-11-08",
-  "tried": "2026-11-22",
+  "tried": "2026-11-29",
   "why": "출시 전 또는 가격 없음",
   "info": {
    "short": "SAMURAI REBOOT ! 완전 신작 ‘SAMURAI SHODOWN’ 등장!",
@@ -28458,7 +28468,7 @@
    "ko": "text",
    "publisher": "SNK CORPORATION",
    "major": false,
-   "reviews": 1714
+   "reviews": 1718
   }
  },
  {
@@ -28466,7 +28476,7 @@
   "name": "데메오 x 던전즈 & 드래곤즈: 배틀마크트 (Demeo x Dungeons & Dragons: Battlemarked)",
   "url": "https://store.steampowered.com/app/3124340/",
   "found": "2026-11-08",
-  "tried": "2026-11-22",
+  "tried": "2026-11-29",
   "why": "정리 대기",
   "info": {
    "short": "전략성과 협동 요소를 두루 갖춘 D&D 기반 RPG. 테이블 톱으로 펼쳐지는 판타지 모험을 떠나세요. 떠나고 싶을 때 떠나는 나만의 퀘스트입니다.",
@@ -28501,7 +28511,7 @@
    "ko": "text",
    "publisher": "Resolution Games",
    "major": false,
-   "reviews": 1361
+   "reviews": 1379
   }
  },
  {
@@ -28509,7 +28519,7 @@
   "name": "Force of Warships: 전함 게임",
   "url": "https://store.steampowered.com/app/1991860/",
   "found": "2026-11-08",
-  "tried": "2026-11-22",
+  "tried": "2026-11-29",
   "why": "정리 대기",
   "info": {
    "short": "전함을 영광스러운 승리로 인도하십시오! 당신의 리더십 아래 온라인 전투!",
@@ -28544,7 +28554,7 @@
   "name": "Wreckfest 2",
   "url": "https://store.steampowered.com/app/1203190/",
   "found": "2026-11-08",
-  "tried": "2026-11-22",
+  "tried": "2026-11-29",
   "why": "정리 대기",
   "info": {
    "short": "대혼란을 일으킬 준비가 되셨나요? 독보적인 파괴력으로 직접 접촉 레이스에서 절대적으로 최고의 성능을 제공하는 Wreckfest가 돌아왔습니다! 라이벌 차량을 갈가리 찢어 버리며 정면 대결을 목격하세요. Wreckfest와 FlatOut의 개발진이 개발한 향상된 물리 엔진으로 구동됩니다!",
@@ -28570,7 +28580,7 @@
    "ko": "none",
    "publisher": "THQ Nordic",
    "major": false,
-   "reviews": 5868
+   "reviews": 5907
   }
  },
  {
@@ -28578,7 +28588,7 @@
   "name": "生死狙击2",
   "url": "https://store.steampowered.com/app/1969870/",
   "found": "2026-11-08",
-  "tried": "2026-11-22",
+  "tried": "2026-11-29",
   "why": "정리 대기",
   "info": {
    "short": "Battle Teams 2 is a fast-paced multiplayer tactical shooter with Asian aesthetics. PvP offers action-packed game modes set in a rigorously balanced competitive gameplay environment. Cooperative PvE gameplay throws you and your friends into wave after wave of merciless adversaries.",
@@ -28614,7 +28624,7 @@
   "name": "Total War: PHARAOH",
   "url": "https://store.steampowered.com/app/1937780/",
   "found": "2026-11-08",
-  "tried": "2026-11-22",
+  "tried": "2026-11-29",
   "why": "정리 대기",
   "info": {
    "short": "수많은 수상 경력으로 빛나는 대전략 게임 시리즈의 최신작, Total War: PHARAOH를 통해 고대 이집트의 전성기에 빠져들어, 그 흥망성쇠를 가져왔던 극적인 사건들을 직접 경험해 보세요.",
@@ -28649,7 +28659,7 @@
    "ko": "text",
    "publisher": "SEGA",
    "major": true,
-   "reviews": 3644
+   "reviews": 3649
   }
  },
  {
@@ -28657,7 +28667,7 @@
   "name": "Hot Wheels Let's Race™: Ultimate Speed",
   "url": "https://store.steampowered.com/app/3040910/",
   "found": "2026-11-08",
-  "tried": "2026-11-22",
+  "tried": "2026-11-29",
   "why": "정리 대기",
   "info": {
    "short": "Hot Wheels Let’s Race™: Ultimate Speed에서 달리고, 드리프트하고, 건설할 준비를 하세요! 거친 트랙을 달리고, 엄청난 보스를 상대하며, 인기 Netflix 시리즈의 상징적인 차량을 해제하세요. Track Builder 모드에서 트랙을 건설하세요. 솔로 또는 로컬 4인 플레이어 분할 화면으로 플레이하세요!",
@@ -28691,7 +28701,7 @@
   "name": "Tower! Simulator 3",
   "url": "https://store.steampowered.com/app/2176130/",
   "found": "2026-11-08",
-  "tried": "2026-11-22",
+  "tried": "2026-11-29",
   "why": "정리 대기",
   "info": {
    "short": "The Gold Standard in Air Traffic Control Simulation Control aircraft at 11 included airports, issue voice commands, manage traffic, and work together in multiplayer in the most immersive air traffic control simulator available.",
@@ -28711,12 +28721,14 @@
     "전략"
    ],
    "price": 61000,
+   "finalPrice": 21350,
+   "discount": 65,
    "release": "2022-12-13",
    "header": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2176130/header.jpg",
    "ko": "none",
    "publisher": "FeelThere",
    "major": false,
-   "reviews": 1090
+   "reviews": 1102
   }
  },
  {
@@ -28724,7 +28736,7 @@
   "name": "Race Max Pro",
   "url": "https://store.steampowered.com/app/3042650/",
   "found": "2026-11-08",
-  "tried": "2026-11-22",
+  "tried": "2026-11-29",
   "why": "정리 대기",
   "info": {
    "short": "실제 라이선스 차량으로 Street, Drift, Drag 모드를 질주하세요. 모든 코너를 완벽하게 공략하고, 차량을 업그레이드해 솔로와 온라인에서 트랙을 지배하세요. 모바일에서 큰 성공을 거둔 레이싱 게임, 이제 PC에서 기본 무료 플레이.",
@@ -28759,7 +28771,7 @@
   "name": "Ships At Sea",
   "url": "https://store.steampowered.com/app/1266540/",
   "found": "2026-11-08",
-  "tried": "2026-11-22",
+  "tried": "2026-11-29",
   "why": "정리 대기",
   "info": {
    "short": "다양한 선박을 조종하는 스릴을 경험하세요. 싱글 및 멀티플레이어 모드에서, 노르웨이의 섬들과 그 아름다운 풍경을 탐험하면서 서비스, 화물 운송, 상업 어업과 같은 작업에 몰입하세요. 바다가 당신의 손에 닿을 거리에 있습니다!",
@@ -28778,12 +28790,14 @@
     "앞서 해보기"
    ],
    "price": 27000,
+   "finalPrice": 14850,
+   "discount": 45,
    "release": "2024-05-23",
-   "header": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1266540/86ef96514133dbc40bb39cc1cd5c97b9a1b763fb/header.jpg",
+   "header": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1266540/9cd442ddab6e4c2c65a854c032b252a466d5c684/header_alt_assets_13.jpg",
    "ko": "text",
    "publisher": "Misc Games",
    "major": false,
-   "reviews": 2540
+   "reviews": 2557
   }
  },
  {
@@ -28791,7 +28805,7 @@
   "name": "Goo Deer",
   "url": "https://store.steampowered.com/app/4349210/",
   "found": "2026-11-08",
-  "tried": "2026-11-22",
+  "tried": "2026-11-29",
   "why": "정리 대기",
   "info": {
    "short": "Goo Deer는 기묘한 음료에 중독된 안개 낀 세계를 배경으로 하는 1~4인용 어두운 1인칭 주유소 경영 게임입니다. 맛을 만들어 팔고, 선반을 채우고, 좀도둑을 잡고, 숲에서 사슴을 사냥하세요. 혼자서도, 온라인 협동으로도 즐길 수 있습니다. 안개 속에는 무언가가 도사리고 있습니다.",
@@ -28833,7 +28847,7 @@
   "name": "Huglings",
   "url": "https://store.steampowered.com/app/4305790/",
   "found": "2026-11-08",
-  "tried": "2026-11-22",
+  "tried": "2026-11-29",
   "why": "정리 대기",
   "info": {
    "short": "Huglings는 1~4인이 함께 즐길 수 있는 아늑한 모험 게임으로, 고블린으로 인해 손상된 마을을 복구하도록 허글링들을 돕게 됩니다. 농사를 짓고, 제작하고, 꿈의 집을 꾸미며 평화를 만들어 보세요. 부담 없이 탐험할 수 있는 평화로운 세계와 우정과 배려가 가득한 따뜻한 여정이 기다립니다!",
@@ -28877,7 +28891,7 @@
   "name": "Deceit 2",
   "url": "https://store.steampowered.com/app/2064870/",
   "found": "2026-11-08",
-  "tried": "2026-11-22",
+  "tried": "2026-11-29",
   "why": "정리 대기",
   "info": {
    "short": "Deceit 2는 온라인 소셜 추리 호러 게임입니다. 감염자가 되어 공포를 조장하거나, 비감염자가 되어 조사하거나, 저주받은 자로 대혼란을 일으키세요. 친구들과 낯선 사람들 사이에 갇혀 있습니다: 누가 탈출을 도와줄 것이라고 믿을 수 있을까요?",
@@ -28904,7 +28918,7 @@
    "ko": "text",
    "publisher": "World Makers",
    "major": false,
-   "reviews": 992
+   "reviews": 993
   }
  },
  {
@@ -28912,7 +28926,7 @@
   "name": "17.waves TD",
   "url": "https://store.steampowered.com/app/2369760/",
   "found": "2026-11-08",
-  "tried": "2026-11-22",
+  "tried": "2026-11-29",
   "why": "정리 대기",
   "info": {
    "short": "17.waves는 2명에서 4명까지 즐길 수 있는 온라인 협동 타워 디펜스 게임입니다. 팀원들과 전략을 구성해 타워를 만들고 업그레이드하고 유지해 몰려오는 적 몬스터들로부터 기지를 지키십시오.",
@@ -28952,7 +28966,7 @@
   "name": "Only Climb: Better Together",
   "url": "https://store.steampowered.com/app/2500750/",
   "found": "2026-11-08",
-  "tried": "2026-11-22",
+  "tried": "2026-11-29",
   "why": "정리 대기",
   "info": {
    "short": "땅에만 앉아 있지 마세요! 친구들과 함께 하늘을 향한 여정에 도전하세요. Only Climb: Better Together! 손으로 구름에 닿고 그 너머에 어떤 것이 숨겨져 있는지 발견해보세요. 하지만 쉬운 길은 없다는 것을 기억하세요…",
@@ -28981,7 +28995,7 @@
    "ko": "text",
    "publisher": "Exbyte Studios",
    "major": false,
-   "reviews": 2977
+   "reviews": 2983
   }
  },
  {
@@ -28989,7 +29003,7 @@
   "name": "Split Brain",
   "url": "https://store.steampowered.com/app/3156640/",
   "found": "2026-11-08",
-  "tried": "2026-11-22",
+  "tried": "2026-11-29",
   "why": "정리 대기",
   "info": {
    "short": "Split Brain에서 친구와 같은 육신을 공유하세요. 한 명은 조작을 맡고 다른 한 명은 관찰을 맡지만, 결정은 같이 내린답니다! 환각에 맞서서 진실을 밝히고 헥사처에서 탈출할 방법을 찾아보세요.",
@@ -29007,12 +29021,14 @@
     "어드벤처"
    ],
    "price": 6700,
+   "finalPrice": 1670,
+   "discount": 75,
    "release": "2024-12-05",
    "header": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3156640/header.jpg",
    "ko": "text",
    "publisher": "Kusa Games",
    "major": false,
-   "reviews": 168
+   "reviews": 175
   }
  },
  {
@@ -29020,7 +29036,7 @@
   "name": "건담 브레이커 4",
   "url": "https://store.steampowered.com/app/1672500/",
   "found": "2026-11-08",
-  "tried": "2026-11-22",
+  "tried": "2026-11-29",
   "why": "정리 대기",
   "info": {
    "short": "\"나만의 건프라\"로 싸우는 『건담 브레이커』 시리즈 최신작! 시리즈 최대의 11파츠를 커스터마이즈 가능, 게다가 시리즈 최초로 좌우 별도 무기 장비로 액션도 진화! 새로운 모드 「디오라마」에서는 배경과 이펙트 등을 설정하여 나만의 디오라마를 제작할 수 있다! 나만의 건프라는 보는 이들의 마음을 사로잡는 시대로 나아간다!",
@@ -29049,7 +29065,7 @@
    "ko": "text",
    "publisher": "Bandai Namco Entertainment Inc.",
    "major": true,
-   "reviews": 3516
+   "reviews": 3519
   }
  },
  {
@@ -29057,7 +29073,7 @@
   "name": "Puyo Puyo™Tetris®",
   "url": "https://store.steampowered.com/app/546050/",
   "found": "2026-11-08",
-  "tried": "2026-11-22",
+  "tried": "2026-11-29",
   "why": "정리 대기",
   "info": {
    "short": "세계적인 게임인 Tetris®와 SEGA의 뿌요뿌요™가 만나 경쟁적이고, 사랑스럽고, 중독성 있는 퍼즐 게임으로 합쳐졌습니다!",
@@ -29100,7 +29116,7 @@
   "name": "Dominions 6 - Rise of the Pantokrator",
   "url": "https://store.steampowered.com/app/2511500/",
   "found": "2026-11-08",
-  "tried": "2026-11-22",
+  "tried": "2026-11-29",
   "why": "정리 대기",
   "info": {
    "short": "In Dominions 6 you take control of a powerful being that rules a nation and aspires to godhood. The type of Pretender Gods can vary from magically powerful arch mages to old dragons or an enormous tree. Dominions is a deep 4x turn based strategy game with a very large variety of spells and units.",
@@ -29131,7 +29147,7 @@
    "ko": "none",
    "publisher": "Illwinter Game Design",
    "major": false,
-   "reviews": 1749
+   "reviews": 1761
   }
  },
  {
@@ -29139,7 +29155,7 @@
   "name": "RIDE 4",
   "url": "https://store.steampowered.com/app/1259980/",
   "found": "2026-11-08",
-  "tried": "2026-11-22",
+  "tried": "2026-11-29",
   "why": "정리 대기",
   "info": {
    "short": "오토바이를 진정 즐길 줄 아는 사람으로서 최고의 게임을 경험해 볼 준비 되셨습니까? RIDE 4는 수백 대의 오토바이와 수십 개의 트랙, 차원이 다른 현실적인 연출로 여러분의 승부욕에 불을 지펴줄 것입니다.",
@@ -29166,7 +29182,7 @@
    "ko": "none",
    "publisher": "Milestone S.r.l.",
    "major": false,
-   "reviews": 9951
+   "reviews": 9950
   }
  },
  {
@@ -29174,7 +29190,7 @@
   "name": "Axis & Allies 1942 Online",
   "url": "https://store.steampowered.com/app/898920/",
   "found": "2026-11-08",
-  "tried": "2026-11-22",
+  "tried": "2026-11-29",
   "why": "정리 대기",
   "info": {
    "short": "Play the classic board game, Axis & Allies 1942 2nd Edition! Act as WWII powers in a turn-based strategy game that fits your screen and schedule— get notified on your turn and command armies at your own pace! Team up with friends, challenge the world’s top players, or go solo vs. A.I.",
@@ -29202,7 +29218,7 @@
    "ko": "none",
    "publisher": "Beamdog",
    "major": false,
-   "reviews": 4849
+   "reviews": 4858
   }
  },
  {
@@ -29210,7 +29226,7 @@
   "name": "Over The Top: WWI",
   "url": "https://store.steampowered.com/app/2778610/",
   "found": "2026-11-08",
-  "tried": "2026-11-22",
+  "tried": "2026-11-29",
   "why": "정리 대기",
   "info": {
    "short": "거친 1차 세계대전을 무대로 펼쳐지는 강렬한 슈터, Over The Top: WWI에서 대규모 멀티플레이 전투에 뛰어드세요. 클래스를 선택하고, 소총, 대포, 비행기, 강력한 탱크 등이 있는 방대한 무기고에서 장비를 선택하고, 무엇이든 파괴 가능한 전장 속의 혼돈을 즐겨보세요.",
@@ -29250,12 +29266,14 @@
     "시뮬레이션"
    ],
    "price": 21290,
+   "finalPrice": 10640,
+   "discount": 50,
    "release": "2026-03-06",
    "header": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2778610/c58b8dade83dad4cf347b4cb5d87b756d5e32383/header.jpg",
    "ko": "text",
    "publisher": "GG Publishing",
    "major": false,
-   "reviews": 6862
+   "reviews": 6988
   }
  },
  {
@@ -29263,7 +29281,7 @@
   "name": "Grey Hack",
   "url": "https://store.steampowered.com/app/605230/",
   "found": "2026-11-08",
-  "tried": "2026-11-22",
+  "tried": "2026-11-29",
   "why": "정리 대기",
   "info": {
    "short": "Grey Hack is a massively multiplayer hacking simulator. You're a hacker with full freedom to act as you wish on a vast network of procedurally generated computers.",
@@ -29301,7 +29319,7 @@
    "ko": "none",
    "publisher": "Loading Home",
    "major": false,
-   "reviews": 1826
+   "reviews": 1829
   }
  },
  {
@@ -29309,7 +29327,7 @@
   "name": "MotoGP™26",
   "url": "https://store.steampowered.com/app/3875050/",
   "found": "2026-11-08",
-  "tried": "2026-11-22",
+  "tried": "2026-11-29",
   "why": "정리 대기",
   "info": {
    "short": "공식 2026 시즌의 전율을 담은 진정한 MotoGP™를 경험하세요. 새로운 라이더 기반 핸들링 시스템을 중심으로 개선된 물리, 더욱 완성도 높은 커리어, 역동적인 라이더 레이팅 등 다양한 콘텐츠가 기다립니다.",
@@ -29349,7 +29367,7 @@
    "ko": "none",
    "publisher": "Milestone S.r.l.",
    "major": false,
-   "reviews": 281
+   "reviews": 289
   }
  },
  {
@@ -29357,7 +29375,7 @@
   "name": "Hand Simulator: Survival",
   "url": "https://store.steampowered.com/app/924140/",
   "found": "2026-11-08",
-  "tried": "2026-11-22",
+  "tried": "2026-11-29",
   "why": "정리 대기",
   "info": {
    "short": "Wild island. Thirst and hunger. Dangerous animals and insects. The perfect place to test your survival skills, especially if you only have empty hands, especially if it is a hand simulator.",
@@ -29387,7 +29405,7 @@
    "ko": "none",
    "publisher": "HFM Games",
    "major": false,
-   "reviews": 7491
+   "reviews": 7488
   }
  },
  {
@@ -29395,7 +29413,7 @@
   "name": "Sins of a Solar Empire II",
   "url": "https://store.steampowered.com/app/1575940/",
   "found": "2026-11-08",
-  "tried": "2026-11-22",
+  "tried": "2026-11-29",
   "why": "정리 대기",
   "info": {
    "short": "이 실시간 4X 전략 게임에서 은하계 지배를 위한 전투에 참여하세요! 군사력, 외교, 무역, 문화, 영향력 및 기타 간교한 전술을 통해 탐험하고, 확장하고, 착취하고, 소멸시킬 것입니다.",
@@ -29426,12 +29444,14 @@
     "전략"
    ],
    "price": 51500,
+   "finalPrice": 25750,
+   "discount": 50,
    "release": "2024-08-15",
    "header": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1575940/header.jpg",
    "ko": "text",
    "publisher": "Stardock Entertainment",
    "major": false,
-   "reviews": 7276
+   "reviews": 7304
   }
  },
  {
@@ -29439,7 +29459,7 @@
   "name": "The Battle of Polytopia",
   "url": "https://store.steampowered.com/app/874390/",
   "found": "2026-11-08",
-  "tried": "2026-11-22",
+  "tried": "2026-11-29",
   "why": "정리 대기",
   "info": {
    "short": "기이하고 평평한 스퀘어의 세상에서 펼쳐지는 독특한 턴제 전략 게임에 오신 것을 환영해요. 당신의 제국을 확장하고, 기술을 연구하고, 궁극적으로 세계의 통치자가 되어 저마다 개성 넘치는 12가지 부족 중 하나를 승리로 이끄세요. 싱글플레이어 또는 최대 12명까지 함께 플레이할 수 있는 멀티플레이어 모드를 플레이하세요.",
@@ -29466,14 +29486,12 @@
     "전략"
    ],
    "price": 15500,
-   "finalPrice": 7750,
-   "discount": 50,
    "release": "2020-08-04",
-   "header": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/874390/header.jpg",
+   "header": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/874390/f6bd385c79541f1f883da49126546dfcbce05c2a/header.jpg",
    "ko": "text",
    "publisher": "Midjiwan AB",
    "major": false,
-   "reviews": 4823
+   "reviews": 4848
   }
  },
  {
@@ -29481,7 +29499,7 @@
   "name": "Sinister Night 2",
   "url": "https://store.steampowered.com/app/2761670/",
   "found": "2026-11-08",
-  "tried": "2026-11-22",
+  "tried": "2026-11-29",
   "why": "정리 대기",
   "info": {
    "short": "Nine Streamers enter an ancient Chinese mansion, hoping to attract a huge following and become famous through livestreaming. However, two of them are tragically possessed by evil spirits. These possessed will slaughter their companions, and complete a malevolent ritual of a ghostly wedding.",
@@ -29507,7 +29525,7 @@
    "ko": "none",
    "publisher": "Bug Inventors",
    "major": false,
-   "reviews": 1841
+   "reviews": 1840
   }
  },
  {
@@ -29515,7 +29533,7 @@
   "name": "Warhammer Age of Sigmar: Realms of Ruin",
   "url": "https://store.steampowered.com/app/1844380/",
   "found": "2026-11-08",
-  "tried": "2026-11-22",
+  "tried": "2026-11-29",
   "why": "정리 대기",
   "info": {
    "short": "영혼을 뒤흔들 Warhammer Age of Sigmar 세계관 배경의 실시간 전략 게임에서 격렬한 점령전을 벌이세요. 스토리 캠페인을 진행하며 특색 강한 4개의 진영을 지휘해 다이나믹한 전투를 즐기고 온라인 멀티플레이로 먼 곳에 있는 지휘관들과 실력을 겨루세요.",
@@ -29543,7 +29561,7 @@
    "ko": "text",
    "publisher": "Frontier Developments",
    "major": false,
-   "reviews": 1885
+   "reviews": 1887
   }
  },
  {
@@ -29551,7 +29569,7 @@
   "name": "STRAFTAT",
   "url": "https://store.steampowered.com/app/2386720/",
   "found": "2026-11-08",
-  "tried": "2026-11-22",
+  "tried": "2026-11-29",
   "why": "정리 대기",
   "info": {
    "short": "STRAFTAT은 1v1 / 2v2 온라인 1인칭 슈팅 게임으로, 350개 이상의 맵, 모든 무기, 근접 음성 채팅, 그리고 최대 4인 FFA 모드를 포함한 빠른 라운드 전투를 제공합니다.",
@@ -29582,7 +29600,7 @@
   "name": "Perfect Partner",
   "url": "https://store.steampowered.com/app/1859270/",
   "found": "2026-11-08",
-  "tried": "2026-11-22",
+  "tried": "2026-11-29",
   "why": "정리 대기",
   "info": {
    "short": "Perfect Partner is a party game where 2 players work closely to compete with other penguins! The road to the championship is full of mini-games, win them to collect furniture and decorate your own island! Sometimes your worst enemy is in the same boat!",
@@ -29624,7 +29642,7 @@
   "name": "Zero Caliber 2 Remastered",
   "url": "https://store.steampowered.com/app/2719740/",
   "found": "2026-11-08",
-  "tried": "2026-11-22",
+  "tried": "2026-11-29",
   "why": "정리 대기",
   "info": {
    "short": "Zero Caliber 2 Remastered brings the full VR shooter experience to PC - with intense, cinematic firefights, a full single player and Co-op campaign, PvP, a huge arsenal to unlock, and character customization to make you stand out. Jump in if you’re after a proper VR shooter. Out NOW!",
@@ -29655,7 +29673,7 @@
    "ko": "none",
    "publisher": "XREAL Games",
    "major": false,
-   "reviews": 468
+   "reviews": 470
   }
  },
  {
@@ -29663,7 +29681,7 @@
   "name": "三国杀",
   "url": "https://store.steampowered.com/app/1180320/",
   "found": "2026-11-08",
-  "tried": "2026-11-22",
+  "tried": "2026-11-29",
   "why": "정리 대기",
   "info": {
    "short": "《三国杀》是一款拥有沉浸体验感的以三国时代为背景的线上卡牌游戏。玩家可扮演三国时期人物，根据随机抽中的隐藏身份（主公、反贼、忠臣、内奸），通过使用独特的人物技能，合理打出各种类型的手牌，运筹帷幄、智取搏杀，获得自己所属身份的胜利！ 《三国杀》将三国历史与桌面游戏结合在一起。以桌面游戏独有的方式向玩家展示了一个个鲜活的三国人物，一段段精彩的三国故事。以身份、势力或阵营等为线索，以卡牌为形式，合纵连横，经过一轮一轮的谋略和动作获得最终的胜利。三国杀集合历史、文学、美术等元素于一身，在中国广受欢迎。",
@@ -29684,7 +29702,7 @@
    ],
    "price": 0,
    "release": "2021-12-17",
-   "header": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1180320/755fc1e2930bfe710310b1c3729be56e2b093ff6/header.jpg",
+   "header": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1180320/b1356c6d2d8ea3c5fc51da495730d3e912cccc49/header_alt_assets_21.jpg",
    "ko": "none",
    "publisher": "杭州游卡网络技术有限公司",
    "major": false
@@ -29695,7 +29713,7 @@
   "name": "TRANSFORMERS: Galactic Trials",
   "url": "https://store.steampowered.com/app/2324210/",
   "found": "2026-11-08",
-  "tried": "2026-11-22",
+  "tried": "2026-11-29",
   "why": "정리 대기",
   "info": {
    "short": "잃어버린 프라임 유물을 찾기 위한 전투에서 격렬한 아케이드 레이싱과 로봇 전투를 펼치세요. 사이버트론의 미래는 여러분에게 달려 있습니다!",
@@ -29729,7 +29747,7 @@
   "name": "Alien Hominid Invasion",
   "url": "https://store.steampowered.com/app/843200/",
   "found": "2026-11-08",
-  "tried": "2026-11-22",
+  "tried": "2026-11-29",
   "why": "정리 대기",
   "info": {
    "short": "막강한 전력의 모선을 앞세워 지구를 침공하는 여러분 앞에 옛 친구들과 악에 받친 적들이 기다립니다. 최대 3명의 호미니드 동료와 함께 다양한 무기, 변이, 곡예 동작을 활용해 전장을 휘저으세요. 터트리고, 쏘고, 물어뜯으며 벌떼 같은 적 군단을 돌파하세요.",
@@ -29758,12 +29776,14 @@
     "액션"
    ],
    "price": 21500,
+   "finalPrice": 15050,
+   "discount": 30,
    "release": "2023-11-01",
    "header": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/843200/header.jpg",
    "ko": "text",
    "publisher": "The Behemoth",
    "major": false,
-   "reviews": 1572
+   "reviews": 1573
   }
  },
  {
@@ -29771,7 +29791,7 @@
   "name": "둠스 헤어 살롱",
   "url": "https://store.steampowered.com/app/3398870/",
   "found": "2026-11-08",
-  "tried": "2026-11-22",
+  "tried": "2026-11-29",
   "why": "정리 대기",
   "info": {
    "short": "Dooms Hair Salon은 혼란한 마을에서 미용실을 운영하는 코미디 시뮬레이션 게임입니다. 혼자서, 혹은 친구와 같이 미용실을 운영하며 살아남으세요!",
@@ -29809,7 +29829,7 @@
   "name": "Sir Whoopass™: Immortal Death",
   "url": "https://store.steampowered.com/app/1240590/",
   "found": "2026-11-08",
-  "tried": "2026-11-22",
+  "tried": "2026-11-29",
   "why": "정리 대기",
   "info": {
    "short": "경고: 아재개그와 너무 진지한 양산형 RPG에 대한 풍자가 포함되어 있습니다.",
@@ -29843,7 +29863,7 @@
    "ko": "none",
    "publisher": "Atomic Elbow",
    "major": false,
-   "reviews": 1346
+   "reviews": 1348
   }
  },
  {
@@ -29851,7 +29871,7 @@
   "name": "리벤지 오브 더 새비지 플레닛 / Revenge of the Savage Planet",
   "url": "https://store.steampowered.com/app/2787320/",
   "found": "2026-11-08",
-  "tried": "2026-11-22",
+  "tried": "2026-11-29",
   "why": "정리 대기",
   "info": {
    "short": "리벤지 오브 더 새비지 플레닛 (Revenge of the Savage Planet)은 우스운 과학 판타지 어드벤처 게임입니다. 게임에서 점프, 사격, 다양한 아이템 수집, 다채로운 외계 세계 탐험을 통해 새로운 장비(gear)와 업그레이드 아이템(upgrade)을 해제하며 숨겨진 비밀을 밝혀냅니다.",
@@ -29881,7 +29901,7 @@
    "ko": "text",
    "publisher": "Raccoon Logic Studios Inc.",
    "major": false,
-   "reviews": 2901
+   "reviews": 2909
   }
  },
  {
@@ -29889,7 +29909,7 @@
   "name": "Wheel Make It",
   "url": "https://store.steampowered.com/app/4213320/",
   "found": "2026-11-08",
-  "tried": "2026-11-22",
+  "tried": "2026-11-29",
   "why": "정리 대기",
   "info": {
    "short": "휠체어 하나, 플레이어 둘, 그리고 끝 없는 대난장판. 팀워크와 엉망진창 플레이, 그리고 막을 수 없는 우정의 힘을 다룬 물리 기반 싱글 및 협동 게임입니다.",
@@ -29933,7 +29953,7 @@
   "name": "Torchlight III",
   "url": "https://store.steampowered.com/app/1030210/",
   "found": "2026-11-08",
-  "tried": "2026-11-22",
+  "tried": "2026-11-29",
   "why": "정리 대기",
   "info": {
    "short": "In Torchlight III, Novastraia is again under threat of invasion and it’s up to you to defend against the Netherim and its allies. Gather your wits and brave the frontier to find fame, glory, and new adventures!",
@@ -29959,7 +29979,7 @@
    "ko": "none",
    "publisher": "XD",
    "major": false,
-   "reviews": 10421
+   "reviews": 10423
   }
  },
  {
@@ -29967,7 +29987,7 @@
   "name": "Maze Creep!!",
   "url": "https://store.steampowered.com/app/4014040/",
   "found": "2026-11-08",
-  "tried": "2026-11-22",
+  "tried": "2026-11-29",
   "why": "정리 대기",
   "info": {
    "short": "A stealth-focused, satire co-op horror game where players must descend through an infinite series of mazes, evading the all-hearing Maze Creep and numerous other threats.",
@@ -29992,7 +30012,7 @@
    "ko": "none",
    "publisher": "Bosskiller Studios",
    "major": false,
-   "reviews": 127
+   "reviews": 135
   }
  },
  {
@@ -30000,7 +30020,7 @@
   "name": "스노우 브라더스 2 스페셜",
   "url": "https://store.steampowered.com/app/2340640/",
   "found": "2026-11-08",
-  "tried": "2026-11-22",
+  "tried": "2026-11-29",
   "why": "정리 대기",
   "info": {
    "short": "1994년 아케이드 인기 게임인 스노우 브라더스 2를 현대적으로 리메이크한 게임으로 남녀노소 누구나 쉽게 즐길 수 있는 것이 특징입니다. 또한 신규 스테이지, 신규 모드 등으로 다채로운 재미를 선사하며, 오리지널 게임도 즐길 수 있습니다.",
@@ -30031,7 +30051,7 @@
   "name": "토탈워 사가: 트로이",
   "url": "https://store.steampowered.com/app/1099410/",
   "found": "2026-11-08",
-  "tried": "2026-11-22",
+  "tried": "2026-11-29",
   "why": "정리 대기",
   "info": {
    "short": "수많은 수상 경력을 자랑하는 전략 게임 시리즈에서 일리아스를 바탕으로 제작한 이번 작품에서는 턴제로 진행되는 거대한 제국 운영과 함께 트로이 전쟁의 전장 속 박진감 넘치는 실시간 전투를 함께 조화시켜 제공합니다.",
@@ -30069,7 +30089,7 @@
    "ko": "text",
    "publisher": "SEGA",
    "major": true,
-   "reviews": 3381
+   "reviews": 3388
   }
  },
  {
@@ -30077,7 +30097,7 @@
   "name": "Sniper Elite: Resistance",
   "url": "https://store.steampowered.com/app/2169200/",
   "found": "2026-11-08",
-  "tried": "2026-11-22",
+  "tried": "2026-11-29",
   "why": "정리 대기",
   "info": {
    "short": "호평 일색인 Sniper Elite 시리즈가 임무를 이끄는 새로운 최고의 첩보원과 함께 돌아왔습니다. 점령된 프랑스에 침투하고 프랑스 저항군과 함께 싸워 나치가 전쟁의 판도를 바꿀 사악한 새 무기를 개발하지 못하도록 막으세요.",
@@ -30120,7 +30140,7 @@
    "ko": "text",
    "publisher": "Rebellion",
    "major": false,
-   "reviews": 5246
+   "reviews": 5284
   }
  },
  {
@@ -30128,7 +30148,7 @@
   "name": "Kingdoms Reborn",
   "url": "https://store.steampowered.com/app/1307890/",
   "found": "2026-11-08",
-  "tried": "2026-11-22",
+  "tried": "2026-11-29",
   "why": "정리 대기",
   "info": {
    "short": "A city builder with simulated citizens, set in a procedurally-generated world map. Grow your kingdom through the eras from a tiny medieval hamlet into a prosperous global empire! Cooperate or compete in real-time with your friends in multiplayer mode.",
@@ -30154,7 +30174,7 @@
    "ko": "none",
    "publisher": "Earthshine",
    "major": false,
-   "reviews": 8903
+   "reviews": 8907
   }
  },
  {
@@ -30162,7 +30182,7 @@
   "name": "Roll Player - The Board Game",
   "url": "https://store.steampowered.com/app/1939940/",
   "found": "2026-11-08",
-  "tried": "2026-11-22",
+  "tried": "2026-11-29",
   "why": "정리 대기",
   "info": {
    "short": "Create the ultimate Fantasy character by rolling dice, building attributes, purchasing weapons, gaining skills, and discovering character traits in Roll Player, a digital adaptation of a popular board game of dice manipulation and strategy!",
@@ -30191,7 +30211,7 @@
    "ko": "none",
    "publisher": "Mipmap Digital",
    "major": false,
-   "reviews": 185
+   "reviews": 186
   }
  },
  {
@@ -30199,7 +30219,7 @@
   "name": "Day of Dragons",
   "url": "https://store.steampowered.com/app/1088090/",
   "found": "2026-11-08",
-  "tried": "2026-11-22",
+  "tried": "2026-11-29",
   "why": "정리 대기",
   "info": {
    "short": "Day of Dragons is an online creature survival game set in a large, beautiful, sandbox open world with multiple biomes and distinct creatures. Rule the world as one of several dragon species, or play as an elemental.",
@@ -30226,7 +30246,7 @@
    "ko": "none",
    "publisher": "Beawesome Games",
    "major": false,
-   "reviews": 6307
+   "reviews": 6316
   }
  },
  {
@@ -30234,7 +30254,7 @@
   "name": "Tactical Assault VR",
   "url": "https://store.steampowered.com/app/2314160/",
   "found": "2026-11-08",
-  "tried": "2026-11-22",
+  "tried": "2026-11-29",
   "why": "정리 대기",
   "info": {
    "short": "Tactical Assault VR is an intense tactical shooter where you use real-world CQB (Close Quarters Battles) tactics to stack up, breach doors and eliminate threats. Play solo or join an online co-op special forces unit in missions around the world.",
@@ -30263,7 +30283,7 @@
    "ko": "none",
    "publisher": "HammerFire Interactive",
    "major": false,
-   "reviews": 3412
+   "reviews": 3416
   }
  },
  {
@@ -30271,7 +30291,7 @@
   "name": "히어로즈 아워",
   "url": "https://store.steampowered.com/app/1656780/",
   "found": "2026-11-08",
-  "tried": "2026-11-22",
+  "tried": "2026-11-29",
   "why": "정리 대기",
   "info": {
    "short": "히어로즈 아워는 실시간 전투가 포함된 빠른 턴제 전략 RPG입니다. 도시와 병력을 성장시키고, 영웅의 레벨을 올려 새롭고 강력한 주문과 기술을 얻고, 무작위로 생성되는 지도에서 경이롭고 또 위험한 장소들을 탐험하고, 적에게 정복당하기 전에 먼저 적을 정복하세요.",
@@ -30310,7 +30330,7 @@
   "name": "Looney Tunes: Wacky World of Sports",
   "url": "https://store.steampowered.com/app/2330430/",
   "found": "2026-11-08",
-  "tried": "2026-11-22",
+  "tried": "2026-11-29",
   "why": "정리 대기",
   "info": {
    "short": "Looney Tunes 스포츠 게임과 결합된 농구, 축구, 골프, 테니스를 준비하세요! 4인 플레이어 로컬 협동 대혼란 속에서 좋아하는 Looney Tunes 캐릭터를 조종하면서 파워업을 획득해서 친구와 가족을 상대로 혼란을 일으키세요! 하지만 떨어지는 모루를 조심해야 합니다!",
@@ -30349,7 +30369,7 @@
   "name": "쾅! 장난감 대결",
   "url": "https://store.steampowered.com/app/3573070/",
   "found": "2026-11-08",
-  "tried": "2026-11-22",
+  "tried": "2026-11-29",
   "why": "정리 대기",
   "info": {
    "short": "장난감 전쟁, 물리 충돌, 오토 체스, 공간 정리, 아이템 제작, 함정 설치, 수많은 전략——매번 새로운 조합이 신나는 모험!​",
@@ -30379,7 +30399,7 @@
    "ko": "text",
    "publisher": "Free Particle",
    "major": false,
-   "reviews": 559
+   "reviews": 583
   }
  },
  {
@@ -30387,7 +30407,7 @@
   "name": "Nickelodeon All-Star Brawl 2",
   "url": "https://store.steampowered.com/app/2017080/",
   "found": "2026-11-08",
-  "tried": "2026-11-22",
+  "tried": "2026-11-29",
   "why": "정리 대기",
   "info": {
    "short": "Nickelodeon All-Star Brawl 2에서 역대 가장 많고 강한 캐릭터들과 함께 끝까지 싸우세요! 좋아하는 브롤러를 선택하고, 고유한 동작 세트를 통달하며, 새 강력한 슈퍼를 사용해서 친구에게 또는 독특한 로그라이크 플레이어 캠페인에서 결정타를 날리세요!",
@@ -30413,7 +30433,7 @@
    "ko": "none",
    "publisher": "GameMill Entertainment",
    "major": false,
-   "reviews": 1027
+   "reviews": 1030
   }
  },
  {
@@ -30421,7 +30441,7 @@
   "name": "Level Devil",
   "url": "https://store.steampowered.com/app/3242750/",
   "found": "2026-11-08",
-  "tried": "2026-11-22",
+  "tried": "2026-11-29",
   "why": "정리 대기",
   "info": {
    "short": "“Troll” is such a strong word for this 2D platformer with nearly 240 uniquely inventive levels. Don’t let screaming YouTubers convince you that this game is unfair. It’s fair. Sure, there are buzzsaws but they’re NICE buzzsaws. You will curse the guy who made Level Devil (Me😈) then ask for more.",
@@ -30452,7 +30472,7 @@
    "ko": "none",
    "publisher": "Unept",
    "major": false,
-   "reviews": 1359
+   "reviews": 1364
   }
  },
  {
@@ -30460,7 +30480,7 @@
   "name": "TFC2: The Fertile Crescent 2 - Collapse of The Bronze Age",
   "url": "https://store.steampowered.com/app/4158610/",
   "found": "2026-11-08",
-  "tried": "2026-11-22",
+  "tried": "2026-11-29",
   "why": "정리 대기",
   "info": {
    "short": "Lead your small caravan on a great journey across the ancient world, in a story-driven base-building RTS where protecting your family and friends matters more than conquest.",
@@ -30497,7 +30517,7 @@
   "name": "Matchpoint - Tennis Championships",
   "url": "https://store.steampowered.com/app/1345760/",
   "found": "2026-11-08",
-  "tried": "2026-11-22",
+  "tried": "2026-11-29",
   "why": "정리 대기",
   "info": {
    "short": "The season starts now – grab your racket and become the world’s next tennis champion! Your opponent is on the court and the crowd waits for a promising challenger for the grand finale… Are you ready for Matchpoint?",
@@ -30522,6 +30542,8 @@
     "스포츠"
    ],
    "price": 47200,
+   "finalPrice": 11800,
+   "discount": 75,
    "release": "2022-07-07",
    "header": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1345760/header.jpg",
    "ko": "text",
@@ -30535,7 +30557,7 @@
   "name": "Supercar Collection Simulator",
   "url": "https://store.steampowered.com/app/3453600/",
   "found": "2026-11-08",
-  "tried": "2026-11-22",
+  "tried": "2026-11-29",
   "why": "정리 대기",
   "info": {
    "short": "나만의 다이캐스트 스토어를 만들어보세요! 서프라이즈 자동차 팩을 열고, 컬렉션을 확장하며, 고객들과 함께 트랙에서 흥미진진한 레이스에 참여하고, 온라인으로 카드 교환 게임을 즐기세요. 속도와 흥분으로 가득 찬 세상이 당신의 매장에서 기다리고 있습니다!",
@@ -30563,7 +30585,7 @@
    "ko": "text",
    "publisher": "Kiki Games",
    "major": false,
-   "reviews": 1554
+   "reviews": 1556
   }
  },
  {
@@ -30571,7 +30593,7 @@
   "name": "Malody V",
   "url": "https://store.steampowered.com/app/1512940/",
   "found": "2026-11-08",
-  "tried": "2026-11-22",
+  "tried": "2026-11-29",
   "why": "정리 대기",
   "info": {
    "short": "Ultimate music game simulator",
@@ -30595,7 +30617,7 @@
    "ko": "none",
    "publisher": "Mugzone",
    "major": false,
-   "reviews": 650
+   "reviews": 652
   }
  },
  {
@@ -30603,7 +30625,7 @@
   "name": "DON'T LOOK AWAY",
   "url": "https://store.steampowered.com/app/1557580/",
   "found": "2026-11-08",
-  "tried": "2026-11-22",
+  "tried": "2026-11-29",
   "why": "정리 대기",
   "info": {
    "short": "A frightening asymmetrical multiplayer experience! Survive as the Human or terrorize as the Entity that can only move when it isn't being watched.",
@@ -31606,7 +31628,7 @@
   "name": "SCP: Secret Laboratory",
   "url": "https://store.steampowered.com/app/700330/",
   "found": "2026-11-15",
-  "tried": "2026-11-22",
+  "tried": "2026-11-29",
   "why": "정리 대기",
   "info": {
    "short": "SCP 재단 속 깊은 곳에서의 격리 실패 사태 도중, 많은 변칙 개체들이 보안을 피해 그들의 격리실로부터 탈출했습니다. 재단을 지원해 시설을 다시 확보하거나, 반란을 도와 시설 점령을 돕거나, 탈출한 SCP가 되어 혼란을 일으키세요.",
@@ -31640,7 +31662,7 @@
   "name": "JDM: Japanese Drift Master",
   "url": "https://store.steampowered.com/app/1153410/",
   "found": "2026-11-15",
-  "tried": "2026-11-22",
+  "tried": "2026-11-29",
   "why": "정리 대기",
   "info": {
    "short": "일본의 자동차 문화를 경험하세요! 험난한 산길에 도전하고, JDM 차량으로 전설적인 드리프트 명소를 방문하며, 두 번째 기회에 대한 이야기에 빠져보세요. 모든 커브가 당신을 드리프트의 예술로 이끄는 오픈 월드를 탐험하세요.",
@@ -31665,14 +31687,12 @@
     "스포츠"
    ],
    "price": 37500,
-   "finalPrice": 13120,
-   "discount": 65,
    "release": "2025-05-21",
-   "header": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1153410/b6a27f79fd6d83e4644478946e9a9af92dc6e3b4/header_alt_assets_8.jpg",
+   "header": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1153410/ac9c8b45e84c99bef6b6d26dd1fc82624faadd47/header.jpg",
    "ko": "text",
    "publisher": "Gaming Factory",
    "major": false,
-   "reviews": 5379
+   "reviews": 5447
   }
  },
  {
@@ -31680,7 +31700,7 @@
   "name": "꼭꼭 숨어라",
   "url": "https://store.steampowered.com/app/4990840/",
   "found": "2026-11-15",
-  "tried": "2026-11-22",
+  "tried": "2026-11-29",
   "why": "정리 대기",
   "info": {
    "short": "꼭꼭 숨어라, 머리카락 보일라... 술래 코앞에서 가구로 위장하고 몇 바퀴나 맴도는지 지켜보세요. 친구들과 즐기는 왁자지껄 숨바꼭질! 물건을 골라 색칠하고, 직접 녹음한 괴상한 소리로 장난도 쳐 보세요. 이제 술래 차례라면? 방 안의 모든 물건을 의심하세요!",
@@ -31713,7 +31733,7 @@
   "name": "Hot Meals Fast Wheels",
   "url": "https://store.steampowered.com/app/3957770/",
   "found": "2026-11-15",
-  "tried": "2026-11-22",
+  "tried": "2026-11-29",
   "why": "정리 대기",
   "info": {
    "short": "작은 실수가 순식간에 혼돈으로 변하는 협동 요리 게임입니다. 쇼핑을 하고, 푸드 트럭에서 요리하고, 도시를 질주해 제시간에 주문을 배달하세요.",
@@ -31741,8 +31761,6 @@
     "앞서 해보기"
    ],
    "price": 11000,
-   "finalPrice": 9350,
-   "discount": 15,
    "release": "2026-11-13",
    "header": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3957770/9a2e6d620004d21cc94c7778f180a0b4885367d4/header.jpg",
    "ko": "text",
@@ -31755,7 +31773,7 @@
   "name": "Spirit of the Island",
   "url": "https://store.steampowered.com/app/1592110/",
   "found": "2026-11-15",
-  "tried": "2026-11-22",
+  "tried": "2026-11-29",
   "why": "정리 대기",
   "info": {
    "short": "Spirit of the Island는 열대 군도를 배경으로 펼쳐지는 다채로운 협동 라이프 시뮬레이터 RPG 게임입니다. 농장을 건설해 작물과 가축을 기르고, 다양한 아이템을 만들고, 우아한 요리를 만들고, 자원을 모아 상점과 박물관을 지어 관광객들을 끌어모으고, 황폐한 섬을 활기찬 관광 명소로 탈바꿈시키세요!",
@@ -31792,12 +31810,14 @@
     "시뮬레이션"
    ],
    "price": 15500,
+   "finalPrice": 1860,
+   "discount": 88,
    "release": "2022-08-17",
    "header": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1592110/06b6fc557b1b7ba36b610e93a6d59e220634e0a5/header.jpg",
    "ko": "text",
    "publisher": "META Publishing",
    "major": false,
-   "reviews": 1200
+   "reviews": 1201
   }
  },
  {
@@ -31805,7 +31825,7 @@
   "name": "牛马",
   "url": "https://store.steampowered.com/app/3444220/",
   "found": "2026-11-15",
-  "tried": "2026-11-22",
+  "tried": "2026-11-29",
   "why": "정리 대기",
   "info": {
    "short": "최대 8인 온라인 멀티플레이를 지원하는 파티 게임으로, 모드도 함께 만들 수 있습니다. 귀여운 동물들의 비대칭 대전과 즐거운 점프 게임을 즐길 수 있습니다.",
@@ -31845,7 +31865,7 @@
   "name": "더스티 더비",
   "url": "https://store.steampowered.com/app/2536600/",
   "found": "2026-11-15",
-  "tried": "2026-11-22",
+  "tried": "2026-11-29",
   "why": "정리 대기",
   "info": {
    "short": "더스티 더비는 32인 대규모 온라인 멀티플레이어 파티 로얄 게임입니다. 귀여운 먼지들끼리 집 안의 다양한 장소에서 먼지들의 왕이 되기 위해 경쟁하세요!",
@@ -31882,7 +31902,7 @@
   "name": "Robot Roller-Derby Disco Dodgeball",
   "url": "https://store.steampowered.com/app/270450/",
   "found": "2026-11-15",
-  "tried": "2026-11-22",
+  "tried": "2026-11-29",
   "why": "정리 대기",
   "info": {
    "short": "A futuresport FPS where you race around a skate park / dance club and nail each other with dodgeball trick shots",
@@ -31920,7 +31940,7 @@
    "ko": "none",
    "publisher": "Erik Asmussen",
    "major": false,
-   "reviews": 2281
+   "reviews": 2289
   }
  },
  {
@@ -31928,7 +31948,7 @@
   "name": "Villager's Hideout",
   "url": "https://store.steampowered.com/app/2189120/",
   "found": "2026-11-15",
-  "tried": "2026-11-22",
+  "tried": "2026-11-29",
   "why": "정리 대기",
   "info": {
    "short": "숨바꼭질, 타워 디펜스, 장르가 혼합된 파티 게임, 자원 수집, 기지 방어 또는 기지 공격, 다른 플레이어 사냥",
@@ -31959,7 +31979,7 @@
   "name": "DNF Duel",
   "url": "https://store.steampowered.com/app/1216060/",
   "found": "2026-11-15",
-  "tried": "2026-11-22",
+  "tried": "2026-11-29",
   "why": "정리 대기",
   "info": {
    "short": "던전앤파이터의 새로운 격투 게임에서 전투의 끝을 마주하라!",
@@ -31985,7 +32005,7 @@
    "ko": "audio",
    "publisher": "NEXON",
    "major": false,
-   "reviews": 3688
+   "reviews": 3686
   }
  },
  {
@@ -31993,7 +32013,7 @@
   "name": "HUNTED",
   "url": "https://store.steampowered.com/app/5406170/",
   "found": "2026-11-15",
-  "tried": "2026-11-22",
+  "tried": "2026-11-29",
   "why": "정리 대기",
   "info": {
    "short": "Survive with your friends. Or hunt them. HUNTED is a 1-5 player co-op and PvP horror game. Extract Black Matter, revive your team, and purge a haunted hospital as The Lady grows stronger. Play as her to stalk your prey and unleash your rage.",
@@ -32636,7 +32656,7 @@
   "name": "Nickelodeon Extreme Tennis: Next!",
   "url": "https://store.steampowered.com/app/4111390/",
   "found": "2026-11-22",
-  "tried": "2026-11-22",
+  "tried": "2026-11-29",
   "why": "정리 대기",
   "info": {
    "short": "Nickelodeon 올스타로 테니스 코트에 올라, 빠른 템포의 아케이드 액션을 즐겨보세요! 스폰지밥, 아앙, 가필드 등 유명 캐릭터를 마음대로 꾸미고, 온 가족이 함께 즐길 수 있는 협동 분할 화면 매치를 만끽하세요!",
@@ -32673,7 +32693,7 @@
   "name": "The Jackbox Party Pack 8",
   "url": "https://store.steampowered.com/app/1552350/",
   "found": "2026-11-22",
-  "tried": "2026-11-22",
+  "tried": "2026-11-29",
   "why": "정리 대기",
   "info": {
    "short": "Plan your next game night! Jackbox Games is back with 5 hilarious new party games including Drawful Animate, Job Job, The Poll Mine, Weapons Drawn, and The Wheel of Enormous Proportions.",
@@ -32703,7 +32723,7 @@
    "ko": "none",
    "publisher": "Jackbox Games, Inc.",
    "major": false,
-   "reviews": 1141
+   "reviews": 1143
   }
  },
  {
@@ -32711,7 +32731,7 @@
   "name": "The Jackbox Party Pack 6",
   "url": "https://store.steampowered.com/app/1005300/",
   "found": "2026-11-22",
-  "tried": "2026-11-22",
+  "tried": "2026-11-29",
   "why": "정리 대기",
   "info": {
    "short": "It’s the wildest Party Pack yet, with the absurd deathmatch Trivia Murder Party 2, the weird word circus Dictionarium, the hidden identity game Push The Button, the comedy contest Joke Boat and the offbeat personality test Role Models.",
@@ -32747,7 +32767,7 @@
    "ko": "none",
    "publisher": "Jackbox Games, Inc.",
    "major": false,
-   "reviews": 2355
+   "reviews": 2358
   }
  },
  {
@@ -32755,7 +32775,7 @@
   "name": "Cave Diving With Friends",
   "url": "https://store.steampowered.com/app/5093180/",
   "found": "2026-11-22",
-  "tried": "2026-11-22",
+  "tried": "2026-11-29",
   "why": "정리 대기",
   "info": {
    "short": "Cave Diving With Friends is a chaotic co-op adventure for up to six players (but still fun alone!). Pick your mission and difficulty, squeeze through cramped passages, explore unpredictable procedurally generated caves, survive against enemies, help your friends, and don't get lost in the dark.",
@@ -32781,8 +32801,6 @@
     "전략"
    ],
    "price": 7800,
-   "finalPrice": 6240,
-   "discount": 20,
    "release": "2026-11-20",
    "header": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5093180/c6ef6f269f8dd6a912f093fde4ecdf15488e064f/header.jpg",
    "ko": "none",
@@ -32795,7 +32813,7 @@
   "name": "Garfield Lasagna Party",
   "url": "https://store.steampowered.com/app/2008410/",
   "found": "2026-11-22",
-  "tried": "2026-11-22",
+  "tried": "2026-11-29",
   "why": "정리 대기",
   "info": {
    "short": "32 mini-games to discover across emblematic environments such as Garfield's house, the pizzeria, Liz’s veterinary clinic... Our friends Garfield, Odie, Arlene et Nermal have taken on an enormous challenge: to participate in a gigantic lasagna party!",
@@ -32816,14 +32834,12 @@
     "어드벤처"
    ],
    "price": 31000,
-   "finalPrice": 3100,
-   "discount": 90,
    "release": "2022-11-10",
    "header": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2008410/header.jpg",
    "ko": "text",
    "publisher": "Microids",
    "major": false,
-   "reviews": 153
+   "reviews": 156
   }
  },
  {
@@ -32831,7 +32847,7 @@
   "name": "Fibbage XL",
   "url": "https://store.steampowered.com/app/448080/",
   "found": "2026-11-22",
-  "tried": "2026-11-22",
+  "tried": "2026-11-29",
   "why": "정리 대기",
   "info": {
    "short": "NOTE: This game first appeared in The Jackbox Party Pack. It’s Fibbage XL – The Hilarious Bluffing Party Game in standalone form! Fool your friends with your lies, avoid theirs, and find the (usually outrageous) truth. “The mayor of Rabbit Hash, Kentucky is a ____.” Baby? Rabbit? Ham sandwich? Go!",
@@ -32870,7 +32886,7 @@
   "name": "STRANGER OF PARADISE FINAL FANTASY ORIGIN",
   "url": "https://store.steampowered.com/app/1358700/",
   "found": "2026-11-22",
-  "tried": "2026-11-22",
+  "tried": "2026-11-29",
   "why": "정리 대기",
   "info": {
    "short": "SQUARE ENIX와 Team NINJA(KOEI TECMO GAMES)가 공동 개발한, 「FINAL FANTASY」 시리즈의 새로운 방향성을 나타내는 본격 액션 RPG 『STRANGER OF PARADISE FINAL FANTASY ORIGIN』. 중후한 스토리와 고난도 액션을 즐기며, 더욱 강력한 무기를 모아 다양한 어빌리티를 구사해 싸워라 「FINAL FANTASY」 시리즈 사상 가장 잔혹하고 호쾌한 전투를 체험하라",
@@ -32907,7 +32923,7 @@
    "ko": "text",
    "publisher": "Square Enix",
    "major": true,
-   "reviews": 3858
+   "reviews": 3883
   }
  },
  {
@@ -32915,7 +32931,7 @@
   "name": "Defender Bros",
   "url": "https://store.steampowered.com/app/2526880/",
   "found": "2026-11-22",
-  "tried": "2026-11-22",
+  "tried": "2026-11-29",
   "why": "정리 대기",
   "info": {
    "short": "낮 동안 방어를 준비하고 새벽까지 살아남으세요. Defender Bros는 기지를 방어하는 병사가 되어 플레이하는 탑뷰 타워 디펜스 로그라이크 게임입니다. 레벨을 올리면서 여러 능력 중에서 선택하여 힘을 키우고, 매 시작할 때마다 특전을 구매하여 더 강해지세요.",
@@ -32953,7 +32969,7 @@
   "name": "Firehawk: FPV Drone Shooter",
   "url": "https://store.steampowered.com/app/3365170/",
   "found": "2026-11-22",
-  "tried": "2026-11-22",
+  "tried": "2026-11-29",
   "why": "정리 대기",
   "info": {
    "short": "Firehawk는 전술 FPV 드론 시뮬레이터입니다. 실제 드론 물리학과 조작법으로 무기 arsenal을 가지고 하늘로 날아올라 무한한 적들과 맞서세요. 막 시작하는 분이든 조종 실력을 시험하는 분이든, FPV 비행의 스릴을 경험하는 가장 재미있는 방법입니다",
@@ -32977,14 +32993,12 @@
     "시뮬레이션"
    ],
    "price": 21500,
-   "finalPrice": 10750,
-   "discount": 50,
    "release": "2025-08-22",
    "header": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3365170/2f146641e213a5bdecf2607164aafa2229faad70/header_alt_assets_1.jpg",
    "ko": "text",
    "publisher": "TruePlayers",
    "major": false,
-   "reviews": 543
+   "reviews": 568
   }
  },
  {
@@ -32992,7 +33006,7 @@
   "name": "LEGO® 호라이즌 어드벤처",
   "url": "https://store.steampowered.com/app/2428810/",
   "found": "2026-11-22",
-  "tried": "2026-11-22",
+  "tried": "2026-11-29",
   "why": "정리 대기",
   "info": {
    "short": "다채로운 영웅 일행을 이끄는 기계 사냥꾼 에일로이와 함께 세상을 구하고 그녀의 숨겨진 과거를 밝혀내기 위한 여정을 시작하세요. 끝없는 모험에 뛰어들고, 마음대로 커스터마이징하며 혼자 또는 친구와 함께 액션 가득한 전투에 빠져 보세요. 무한한 모험을 마음껏 즐기고, 원하는 만큼 꾸미고, 혼자 또는 친구와 함께 액션으로 가득한 전투에 도전하세요.",
@@ -33024,7 +33038,7 @@
    "ko": "text",
    "publisher": "PlayStation Publishing LLC",
    "major": true,
-   "reviews": 407
+   "reviews": 413
   }
  },
  {
@@ -33032,7 +33046,7 @@
   "name": "Lumines Arise",
   "url": "https://store.steampowered.com/app/2370000/",
   "found": "2026-11-22",
-  "tried": "2026-11-22",
+  "tried": "2026-11-29",
   "why": "정리 대기",
   "info": {
    "short": "Tetris® Effect: Connected의 크리에이터가 선보이는 클래식 Lumines가 짜릿하고 중독적인 형태로 다시 태어났습니다. 사운드가 몸과 마음을 통과하고, 블록을 놓을 때마다 아름다운 그래픽이 다양하고도 중독적인 비트에 동기화됩니다.",
@@ -33070,7 +33084,7 @@
    "ko": "text",
    "publisher": "Enhance",
    "major": false,
-   "reviews": 867
+   "reviews": 874
   }
  },
  {
@@ -33078,7 +33092,7 @@
   "name": "DAEMON X MACHINA",
   "url": "https://store.steampowered.com/app/1167450/",
   "found": "2026-11-22",
-  "tried": "2026-11-22",
+  "tried": "2026-11-29",
   "why": "정리 대기",
   "info": {
    "short": "Pilot your fully customizable Arsenal mech and join your fellow mercenaries in defending humanity from the corrupted machines and gigantic robots in this post-apocalyptic action game!",
@@ -33108,7 +33122,7 @@
    "ko": "none",
    "publisher": "XSEED Games",
    "major": false,
-   "reviews": 6191
+   "reviews": 6197
   }
  },
  {
@@ -33116,7 +33130,7 @@
   "name": "오투잼 : 더 비기닝",
   "url": "https://store.steampowered.com/app/4189880/",
   "found": "2026-11-22",
-  "tried": "2026-11-22",
+  "tried": "2026-11-29",
   "why": "정리 대기",
   "info": {
    "short": "O2Jam : The Beginning 은 모바일 게임 O2Jam - Music & Game 을 기반으로 하는, 오투잼 시리즈 전곡을 수록한 공식 PC 버젼입니다. 음악 게임만을 위한 전설적인 고퀄리티 오리지널 트랙과 압도적인 타격감, 그리고, 다양한 키와 난이도까지! 추억의 오투잼 명곡들과 신예 아티스트들의 신곡까지 정통 리듬 액션 게임의 재미를 오투잼을 통해 경험하세요.",
@@ -33145,7 +33159,7 @@
    "ko": "text",
    "publisher": "SuperTurbine Technology Inc.",
    "major": false,
-   "reviews": 138
+   "reviews": 143
   }
  },
  {
@@ -33153,7 +33167,7 @@
   "name": "NAVYFIELD : CROSSFIRE",
   "url": "https://store.steampowered.com/app/3939310/",
   "found": "2026-11-22",
-  "tried": "2026-11-22",
+  "tried": "2026-11-29",
   "why": "정리 대기",
   "info": {
    "short": "2차세계대전 전함들이 등장하는 실시간 PvP (12vs12) 해전게임 전세계 플레이어들과의 온라인 전투에서 전설적인 전함들을 지휘하세요!",
@@ -46124,6 +46138,1035 @@
    "ko": "audio",
    "publisher": "Zentium Studio",
    "major": false
+  }
+ },
+ {
+  "appid": 953880,
+  "name": "First Class Trouble",
+  "url": "https://store.steampowered.com/app/953880/",
+  "found": "2026-11-29",
+  "tried": "2026-11-29",
+  "why": "정리 대기",
+  "info": {
+   "short": "First Class Trouble은 플레이어들이 재앙에서 살아남기 위해 반드시 협력해야 하는 파티 게임입니다. 게임의 목표는 위협적인 AI를 끝내버리는 것입니다. 일부 플레이어들은 배신자로, 다른 플레이어들을 배신하기 위해 인간처럼 보이는 킬러 로봇으로서 비밀리에 플레이하고 있습니다.",
+   "text": "Discord & Roadmap \n 게임 정보 First Class Trouble은 얼리 액세스 단계에 있으며 열심히 현지화 작업 중입니다. 게임을 업데이트하면 새로운 영역의 현지화가 오래 걸리고 영어가 표시되는 경우가 있습니다. 언어가 누락된 부분이 있는 경우 알려주시면 최대한 빨리 게임을 업데이트하도록 하겠습니다.\nFirst Class Trouble은 플레이어들이 재앙에서 살아남기 위해 반드시 협력해야 하는 파티 게임입니다. 게임의 목표는 럭셔리 우주 크루즈선의 위협적인 AI를 끝내버리는 것입니다. 일부 플레이어들은 배신자로, 다른 플레이어들을 배신하기 위해 인간처럼 보이는 킬러 로봇으로서 비밀리에 플레이하고 있습니다.\nInvisible Walls가 제작한 이 멀티 플레이어 집단 기만 게임에서 플레이어들은 ISS Alithea의 승객 역할을 맡습니다. 크루즈선의 중앙 인공 지능 네트워크인 C.A.I.N.은 갑자기 비뚤어진 태도를 보이며 크루즈선의 모든 산소를 빨아들이고 있죠. 승객들은 근접 채팅을 통해 서로 목표에 대해 협력해야 C.A.I.N.에 접근하고 게임에서 승리를 거둘 수 있습니다.\n승객 중에는 우주선에서 일하는 로봇이지만 인간의 모습을 한 페르소노이드가 있습니다. 이들은 승객들에 대한 복수를 꿈꾸고 있답니다. 페르소노이드들은 승리를 거두는 그 순간까지 승객들을 배신하고, 모두 제거하거나 숨어 있어야 합니다.\n살아남으려면 친구를 배신하세요. 아니면... 배신당하든지요.\n 불량한 AI를 끝내버리려면 플레이어가 다양한 협력 작전에 대해 서로 소통하고 이를 조정하여 우주선의 새로운 영역에 도달해야 합니다.\n 승객으로서 플레이어는 단서를 찾고 페르소노이드의 신원을 밝히기 위해 항상 조심해야 합니다. 로봇을 끝내버릴 수만 있다면 필요한 모든 수단을 총동원하세요.\n 영역 사이에서 플레이어들은 페르소노이드의 신원에 대해 투표한 후 에어록 외부로 추방해 버려야 합니다.\n 인간 승객들 사이에 섞여 있는 페르소노이드로서 거짓말하고, 음모를 꾸미며 배신하세요.",
+   "cats": [
+    "멀티플레이어",
+    "PvP",
+    "온라인 PvP",
+    "협동",
+    "온라인 협동",
+    "크로스 플랫폼 멀티플레이어",
+    "Steam 도전 과제",
+    "컨트롤러 완벽 지원",
+    "Steam 트레이딩 카드"
+   ],
+   "genres": [
+    "인디"
+   ],
+   "price": 16500,
+   "release": "2021-11-01",
+   "header": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/953880/header.jpg",
+   "ko": "text",
+   "publisher": "Invisible Walls",
+   "major": false,
+   "reviews": 3123
+  }
+ },
+ {
+  "appid": 1661630,
+  "name": "KarmaZoo",
+  "url": "https://store.steampowered.com/app/1661630/",
+  "found": "2026-11-29",
+  "tried": "2026-11-29",
+  "why": "정리 대기",
+  "info": {
+   "short": "다른 플레이어와 힘을 합쳐 승리하세요! KarmaZoo는 최대 10명의 무작위 플레이어가 팀을 이루어 50명의 다양한 캐릭터의 능력을 조합하여 루프를 완료하고 카르마를 수집해야 하는 즐거운 협동 플랫포머 게임입니다!",
+   "text": "KarmaZoo는 사람들을 돕고, 함께 일하며, 일이 잘못되었을 때에도 협력 속에서 행복을 찾는 게임입니다. 독특한 순간을 공유하고 온라인에서 완전히 무작위인 플레이어들과 진정한 관계를 맺어 협력하고 가장 귀중한 자원인 카르마를 획득하세요.\n 끝없는 도전 루프 모드는 팀의 규모, 플레이하는 캐릭터, 함께 선택하는 특전에 따라 점점 더 어려워지는 일련의 스테이지를 제공합니다. 매 루트가 완전히 새롭습니다!\n 카르마의 힘 유용한 점수를 획득하세요! 함께 힘을 합쳐 팀원들이 목표를 달성할 수 있도록 도와야 하며, 때로는 자신을 희생해 팀원들이 강력한 장애물을 통과할 수 있도록 도와주는 좋은 친구가 돼야 합니다. 어떤 식으로든 착한 일을 하면 다음 루프에서 새로운 캐릭터나 능력을 해금하는 데 필요한 달콤한 카르마를 획득할 수 있습니다.\n 로컬 멀티플레이 집에서 친구나 가족을 맞이하시나요? 토템은 한 화면에서 공유하기에 완벽한 로컬 게임 모드입니다. 최대 8명의 플레이어가 정신없이 빠른 속도로 진행되는 미니 게임을 통해 토너먼트 대결을 펼칠 수 있습니다.\n 맞춤 설정 초보자부터 숙련된 게이머까지 누구나 다양한 방법으로 게임을 플레이하고 팀의 카르마 획득을 도울 수 있습니다. 여러분만의 방법을 찾아보세요! 22개 언어로 제공되며, PC와 콘솔 간 크로스 플랫폼 플레이가 가능하고, 친구와 함께 루프와 토템을 모두 즐길 수 있는 비공개 온라인 로비도 있습니다. 동물원에서 만나요!",
+   "cats": [
+    "멀티플레이어",
+    "PvP",
+    "온라인 PvP",
+    "스크린 공유 및 분할 PvP",
+    "협동",
+    "온라인 협동",
+    "스크린 공유 및 분할 협동",
+    "공유 및 분할 화면",
+    "크로스 플랫폼 멀티플레이어",
+    "Steam 도전 과제",
+    "컨트롤러 완벽 지원",
+    "게임패드 권장",
+    "DUALSHOCK 컨트롤러 지원",
+    "DualSense 컨트롤러 지원",
+    "DualSense 컨트롤러 지원",
+    "Remote Play Together",
+    "가족 공유"
+   ],
+   "genres": [
+    "액션",
+    "캐주얼"
+   ],
+   "price": 11000,
+   "finalPrice": 2750,
+   "discount": 75,
+   "release": "2023-11-14",
+   "header": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1661630/header.jpg",
+   "ko": "text",
+   "publisher": "Devolver Digital",
+   "major": false,
+   "reviews": 959
+  }
+ },
+ {
+  "appid": 774461,
+  "name": "The Jackbox Party Pack 5",
+  "url": "https://store.steampowered.com/app/774461/",
+  "found": "2026-11-29",
+  "tried": "2026-11-29",
+  "why": "정리 대기",
+  "info": {
+   "short": "It’s the biggest Party Pack yet, including the return of the classic pop culture trivia mash-up YOU DON’T KNOW JACK: Full Stream; the game of hilarious hypotheticals Split the Room; the lyric-writing, robot rap battle Mad Verse City; the inventive drawing game Patently Stupid; and the outer space fling-fest Zeeple Dome.",
+   "text": "It’s the biggest Party Pack yet with five party-saving new games! 1) The pop-culture trivia mash-up YOU DON’T KNOW JACK: Full Stream (1-8 players). The classic returns, full of wild new surprises. 2) The what-if game Split the Room (3-8 Players). Create strange and divisive hypothetical situations. 3) The lyric-writing game Mad Verse City (3-8 players). Channel your inner MC as a rap battling robot. 4) The competitive drawing game Patently Stupid (3-8 players). Create odd inventions to solve bizarre problems. 5) The deadliest game show in the Crab Nebula, Zeeple Dome (1-6 players)! Fling yourself at bloodthirsty aliens to win millions of Zubabucks! Play using your phones, tablets or computers. No extra controllers needed! NOTE: The Jackbox Party Pack 5 is in English only. NOTE: The game is local multiplayer but can be enjoyed over streams with remote players. How to Play Remotely Players use any web-enabled device (like a smartphone or tablet) to join the game and play along. When playing with remote players, you can use a video conferencing tool like Zoom, Steam Broadcast, Google Hangouts, Discord, and more to connect with others! Just share your screen while on a call and make sure you look for prompts to share audio.",
+   "cats": [
+    "싱글 플레이어",
+    "멀티플레이어",
+    "PvP",
+    "스크린 공유 및 분할 PvP",
+    "협동",
+    "스크린 공유 및 분할 협동",
+    "Steam 도전 과제",
+    "컨트롤러 완벽 지원",
+    "Steam 트레이딩 카드",
+    "Steam Cloud",
+    "Remote Play 휴대전화",
+    "Remote Play 태블릿",
+    "Remote Play TV",
+    "Remote Play Together",
+    "가족 공유"
+   ],
+   "genres": [
+    "캐주얼",
+    "인디",
+    "전략"
+   ],
+   "price": 32000,
+   "finalPrice": 14400,
+   "discount": 55,
+   "release": "2018-10-17",
+   "header": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/774461/header.jpg",
+   "ko": "none",
+   "publisher": "Jackbox Games, Inc.",
+   "major": false,
+   "reviews": 2190
+  }
+ },
+ {
+  "appid": 610180,
+  "name": "The Jackbox Party Pack 4",
+  "url": "https://store.steampowered.com/app/610180/",
+  "found": "2026-11-29",
+  "tried": "2026-11-29",
+  "why": "정리 대기",
+  "info": {
+   "short": "The fourth pack in this storied party game franchise features Fibbage 3 and its new game mode, Fibbage: Enough About You; the twisted web game Survive the Internet; the dating contest Monster Seeking Monster; the deranged debate match Bracketeering; and the one-up art game Civic Doodle.",
+   "text": "The biggest and fourthiest addition to this storied party game franchise features not five but FIVE AND A HALF crowd-slaying games! Fibbage 3 (2-8 players) The blanking fun sequel. Play all-new question types and the game mode Fibbage: Enough About You (3-8 players). Guess the weird facts about your friends. Survive the Internet (3-8 players) The web-based frame game. Twist your friends’ “online” comments in hilarious ways. Monster Seeking Monster (3-7 players) The spooky date-a-thon game. Message and date fellow monsters with special powers. Bracketeering (3-16 players) The deranged debate match game. Place smart bets on stupid arguments. Civic Doodle (3-8 players) The one-up art game. Compete to improve the town murals. Play using your phones, tablets or computers. No extra controllers needed! Plus EVEN MORE features just for streamers! NOTE: The Jackbox Party Pack 4 is in English only. NOTE: The game is local multiplayer but can be enjoyed over streams with remote players. How to Play Remotely Players use any web-enabled device (like a smartphone or tablet) to join the game and play along. When playing with remote players, you can use a video conferencing tool like Zoom, Steam Broadcast, Google Hangouts, Discord, and more to connect with others! Just share your screen while on a call and make sure you look for prompts to share audio.",
+   "cats": [
+    "멀티플레이어",
+    "PvP",
+    "스크린 공유 및 분할 PvP",
+    "협동",
+    "스크린 공유 및 분할 협동",
+    "Steam 도전 과제",
+    "컨트롤러 완벽 지원",
+    "Steam 트레이딩 카드",
+    "Steam Cloud",
+    "Remote Play 휴대전화",
+    "Remote Play 태블릿",
+    "Remote Play TV",
+    "Remote Play Together",
+    "가족 공유"
+   ],
+   "genres": [
+    "캐주얼",
+    "인디",
+    "전략"
+   ],
+   "price": 27000,
+   "finalPrice": 12150,
+   "discount": 55,
+   "release": "2017-10-18",
+   "header": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/610180/header.jpg",
+   "ko": "none",
+   "publisher": "Jackbox Games, Inc.",
+   "major": false,
+   "reviews": 2497
+  }
+ },
+ {
+  "appid": 419700,
+  "name": "AT SUNDOWN: Shots in the Dark",
+  "url": "https://store.steampowered.com/app/419700/",
+  "found": "2026-11-29",
+  "tried": "2026-11-29",
+  "why": "정리 대기",
+  "info": {
+   "short": "At Sundown은 최대 4명까지 온라인 및 로컬 데스매치에 참여할 수 있는 스텔스 기반, 톱다운 방식의 멀티플레이어 슈팅 게임입니다.",
+   "text": "AT SUNDOWN™은 최대 4명까지 온라인 및 로컬 데스매치에 참여할 수 있는 스텔스 기반, 톱다운 방식의 멀티플레이어 슈팅 게임입니다. 상대방을 공격할 수 있는 다양한 멋진 무기와 6개의 영역에 걸친 여러 맵을 사용하여 최고의 플레이어만이 각 라운드에서 승리하고 최후의 도전에서 살아남아 해 질 무렵에 최고의 자리에 우뚝 설 수 있습니다!\n 독창적인 스텔스 기반의 아레나 전투 - 빛은 당신의 적. 어둠으로 뒤덮인 맵에서 역동적인 반전이 펼쳐지는 독특한 스텔스 기반의 아레나 전투 게임. \n 온라인 및 로컬 멀티플레이어 - 친구 4명까지 참여할 수 있는 온라인 데스매치 또는 집에서 즐기는 로컬 데스매치에서 최후의 승자를 가려 보십시오!\n 도전 모드 또는 협동 AI - 인공지능 대전 모드 플레이 - AI - 인공지능 적에 대항하여 협력해서 싸우거나 라이브 대결을 준비하기 위한 특별한 도전을 플레이하십시오.\n 여러 맵이 있는 6개의 고유 영역 - 각각 다른 광원 매커니즘을 사용하는 다양한 맵에서 상대를 물리치십시오. 레벨이 높아지면 새로운 영역이 잠금 해제됩니다!",
+   "cats": [
+    "싱글 플레이어",
+    "멀티플레이어",
+    "PvP",
+    "온라인 PvP",
+    "스크린 공유 및 분할 PvP",
+    "협동",
+    "온라인 협동",
+    "스크린 공유 및 분할 협동",
+    "공유 및 분할 화면",
+    "Steam 도전 과제",
+    "컨트롤러 완벽 지원",
+    "Steam 트레이딩 카드",
+    "DUALSHOCK 컨트롤러 지원",
+    "DUALSHOCK 컨트롤러 지원",
+    "Steam Cloud",
+    "Remote Play TV",
+    "Remote Play Together",
+    "가족 공유"
+   ],
+   "genres": [
+    "액션",
+    "캐주얼",
+    "인디"
+   ],
+   "price": 11000,
+   "finalPrice": 2200,
+   "discount": 80,
+   "release": "2019-01-22",
+   "header": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/419700/header.jpg",
+   "ko": "text",
+   "publisher": "Mildbeast",
+   "major": false
+  }
+ },
+ {
+  "appid": 331670,
+  "name": "The Jackbox Party Pack",
+  "url": "https://store.steampowered.com/app/331670/",
+  "found": "2026-11-29",
+  "tried": "2026-11-29",
+  "why": "정리 대기",
+  "info": {
+   "short": "The team behind YOU DON’T KNOW JACK presents FIVE guffaw-inducing party games in one pack! You’re gonna need more than one party for this. Your phones or tablets are your controllers! For 1-100 players!",
+   "text": "NOTE: These games are same-room multiplayer party games. For 1-100 players! Your phones or tablets are your controllers! The team behind YOU DON’T KNOW JACK presents FIVE guffaw-inducing party games in one pack! Games include: The comedy trivia sensation YOU DON’T KNOW JACK 2015 (1-4 players) with hundreds of all-new questions. The hilarious bluffing game Fibbage XL (2-8 players), with over 50% more questions added to the original hit game Fibbage. The bizarre drawing game Drawful (3-8 players) - you draw right there on your phone or tablet (very little/no real skill required). The racy-as-you-want-to-be fill-in-the-blank word game Word Spud (2-8 players). The wacky-fact-filled Lie Swatter (1-100 players). Players play using their phones, tablets, or even computers as controllers – making it the perfect easy-in entertainment piece for your next game night or party. No big mess of controllers needed! Once a game is started from the in-pack menu, players simply connect to the “jackbox.tv” web address on their device and then enter the on-screen room code to enter a game You’re gonna need more than one party for this. Note: The games included in this pack are in English only. How to Play Remotely Players use any web-enabled device (like a smartphone or tablet) to join the game and play along. When playing with remote players, you can use a video conferencing tool like Zoom, Steam Broadcast, Google Hangouts, Discord, and more to connect with others! Just share your screen while o",
+   "cats": [
+    "싱글 플레이어",
+    "멀티플레이어",
+    "PvP",
+    "스크린 공유 및 분할 PvP",
+    "협동",
+    "스크린 공유 및 분할 협동",
+    "Steam 도전 과제",
+    "컨트롤러 일부 지원",
+    "Steam Cloud",
+    "Remote Play 휴대전화",
+    "Remote Play 태블릿",
+    "Remote Play Together",
+    "가족 공유"
+   ],
+   "genres": [
+    "캐주얼",
+    "인디",
+    "전략"
+   ],
+   "price": 27000,
+   "finalPrice": 10800,
+   "discount": 60,
+   "release": "2014-11-26",
+   "header": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/331670/header.jpg",
+   "ko": "none",
+   "publisher": "Jackbox Games, Inc.",
+   "major": false,
+   "reviews": 1470
+  }
+ },
+ {
+  "appid": 4563590,
+  "name": "Pig King",
+  "url": "https://store.steampowered.com/app/4563590/",
+  "found": "2026-11-29",
+  "tried": "2026-11-29",
+  "why": "정리 대기",
+  "info": {
+   "short": "돼지 왕좌를 차지하기 위한 전투가 시작되었습니다! 최대 4 인이 함께하는 아레나 파티 브롤러 게임에서 정상에 오르세요.",
+   "text": "절대 죽지 않는 아기 돼지 죽었다고 해서 돼지들끼리의 싸움을 멈출 필요는 없습니다. 사망한 플레이어는 좀비 돼지로 부활합니다. 무기는 사용할 수 없지만, 살아있는 돼지를 공격할 수 있으며... 심지어 날 수도 있습니다. 왕좌를 갖고 싶었던 아기 돼지 무기와 지혜, 그리고 돼지 코로 무장하고, 왕좌를 차지하기 위한 싸움에서 친구들과의 우정을 박살 내세요. 가장 가까운 라이벌 3명과 맞서 싸워 왕좌의 주인이 되세요. 장난감을 발견한 아기 돼지 상자를 부숴 아이템과 무기를 획득하거나, 아레나 지형 자체를 유리하게 활용하세요. 수단과 방법을 가리지 말고 치사하게 싸우세요! 자신만의 스타일을 찾은 아기 돼지 진흙탕 속에서 친구들에게 무자비한 만행을 저지를 생각인가요? 이왕 하는 거 멋지게 해보세요. 세상에서 가장 훌륭하고 황당무계한 의상들로 당신의 돼지를 마음껏 꾸며보세요. 집으로 달려간 아기 돼지 친구들이 왕실 여물통을 차지하기 전에 먼저 찜 목록에 추가하고 진흙탕 속으로 뛰어드세요.",
+   "cats": [
+    "멀티플레이어",
+    "PvP",
+    "온라인 PvP",
+    "스크린 공유 및 분할 PvP",
+    "협동",
+    "온라인 협동",
+    "스크린 공유 및 분할 협동",
+    "공유 및 분할 화면",
+    "Steam 도전 과제",
+    "컨트롤러 완벽 지원",
+    "음량 개별 조절",
+    "게임패드 권장",
+    "퀵타임 이벤트 없이 플레이 가능",
+    "DUALSHOCK 컨트롤러 지원",
+    "DUALSHOCK 컨트롤러 지원",
+    "DualSense 컨트롤러 지원",
+    "DualSense 컨트롤러 지원",
+    "스테레오 사운드",
+    "서라운드 사운드",
+    "Steam Cloud",
+    "Remote Play Together",
+    "가족 공유"
+   ],
+   "genres": [
+    "액션",
+    "캐주얼",
+    "앞서 해보기"
+   ],
+   "price": 6000,
+   "release": "2026-11-12",
+   "header": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4563590/d543f15f4597e111c9a0c89c1c6e0e0bf151207f/header.jpg",
+   "ko": "text",
+   "publisher": "TwoPeaks",
+   "major": false
+  }
+ },
+ {
+  "appid": 442070,
+  "name": "Drawful 2",
+  "url": "https://store.steampowered.com/app/442070/",
+  "found": "2026-11-29",
+  "tried": "2026-11-29",
+  "why": "정리 대기",
+  "info": {
+   "short": "For 3-8 players and an audience of thousands! Your phones or tablets are your controllers! The game of terrible drawings and hilariously wrong answers.",
+   "text": "Updated with awesome new features:\nNow playable in English, French, Italian, German and Spanish.\nA content filtering tool that helps block offensive answers from players.\nA new moderation tool that allows player answers to be reviewed before they appear on the game screen.\nThe team behind the hit party games Fibbage, Quiplash, and YOU DON’T KNOW JACK presents Drawful 2 the game of terrible drawings and hilariously wrong answers! Use your phone or tablet to draw funny and challenging things like “creepy tiger” or “two moms having a great day.”\nPlayers type in what they think the (probably terrible) drawing really is and then everyone - even an audience of potentially thousands of players – votes on what they think is the correct answer.\nDrawful 2 is a go-to party game that everyone can play and enjoy!\nDrawful 2 improves on the original Drawful with the ability to add your own user-generated prompts to make even weirder games full of in-jokes with your friends, as well as expanded tools for streaming.\nNote: This game is local multiplayer, but can be enjoyed over streams with remote players.\n How to Play Remotely \nPlayers use any web-enabled device (like a smartphone or tablet) to join the game and play along. When playing with remote players, you can use a video conferencing tool like Zoom, Steam Broadcast, Google Hangouts, Discord, and more to connect with others! Just share your screen while on a call and make sure you look for prompts to share audio. Visit our Remote Play pa",
+   "cats": [
+    "멀티플레이어",
+    "PvP",
+    "스크린 공유 및 분할 PvP",
+    "Steam 도전 과제",
+    "컨트롤러 완벽 지원",
+    "Steam Cloud",
+    "Remote Play 휴대전화",
+    "Remote Play 태블릿",
+    "Remote Play TV",
+    "Remote Play Together",
+    "가족 공유"
+   ],
+   "genres": [
+    "캐주얼",
+    "인디",
+    "전략"
+   ],
+   "price": 11000,
+   "finalPrice": 4400,
+   "discount": 60,
+   "release": "2016-06-20",
+   "header": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/442070/header.jpg",
+   "ko": "none",
+   "publisher": "Jackbox Games, Inc.",
+   "major": false,
+   "reviews": 826
+  }
+ },
+ {
+  "appid": 420560,
+  "name": "Firefighting Simulator - The Squad",
+  "url": "https://store.steampowered.com/app/420560/",
+  "found": "2026-11-29",
+  "tried": "2026-11-29",
+  "why": "정리 대기",
+  "info": {
+   "short": "Firefighting Simulator는 미국 대도시의 소방대원으로서 화재를 근거리에서 직접 진압하는 일을 경험해볼 수 있는 게임입니다. 협력 멀티플레이어를 통해 최대 3명의 친구와 함께하거나, 싱글플레이어 모드로도 즐길 수 있습니다.",
+   "text": "Firefighting Simulator는 미국 대도시의 소방대원으로서 화재를 근거리에서 직접 진압하는 일을 경험해볼 수 있는 게임입니다. 40개 이상의 다양한 배치 위치를 탐험하고, 북미 서부 해안 지역에서 영감을 받은 약 15,000에이커 크기 땅에 걸친 흥미진진한 미션을 완료해보세요. 실제와 똑같이 재현된 Rosenbauer America 소방차를 몰고, 화재를 진압하며, 위험에 처한 시민을 구조하게 됩니다. 협력 멀티플레이어를 통해 최대 3명의 친구와 함께하거나, 싱글플레이어 모드에서 AI 대원들의 도움을 받을 수도 있죠. \n그 외에도 유명 소방 장비 제조 회사에서 만든 헬멧, 소방 장화, 호흡 보조기기 등 실제와 유사한 소방 장비도 사용할 수 있답니다. \n화재경보기가 울립니다! 망설일 시간이 없어요! 1분 1초가 소중합니다! 장화를 신고 소방차에 시동을 건 다음, 경보등과 사이렌을 울리며 화재를 진압하기 위한 배치 위치로 이동해 인명을 구조하세요. \n산업단지든, 교외 지역이든, 시내든, 이 지역의 모든 사람이 당신을 필요로 합니다!\n 멀티플레이어 협력 모드를 통해 최대 세 명의 친구들과 함께 인명을 구조하고, 화재를 진압할 수 있습니다. 팀 내에서는 자신에게 제일 적합한 역할을 자유롭게 선택할 수 있죠.\n 싱글플레이어 모드에서는 숙련된 소방 팀의 리더로서 미국의 대도시에서 화재를 진압하는 살에 와닿는 경험을 해볼 수 있습니다. 직관적인 명령 UI 덕분에 AI 동료들에게 작업을 지시하고 화재 현장에 직접 뛰어드는 것을 수월하게 할 수 있죠. \n 물, 연기, 열기, 백드래프트, 플래시오버, 인화성 액체로 인한 화재, 전자기기, 화학물, 폭발 등 기타 원인으로 인한 화재 등 마치 실제처럼 느껴지는 화재 시뮬레이션.\n 복합적인 물리 시스템이 역동적으로 퍼지는 화재로 인한 현장 파괴를 현실적으로 구성합니다.\n TP3® Pumper, T-Rex® 수압 승강단 등 다섯 대의 라이선스를 확인받은 Rosenbauer America 소방차로 미국의 대도시를 활보하세요. \n Cairns®, MSA G1® SCBA, HAIX® 등 유명 미국 소방 산업 브랜드에서 실제로 제작하는 장비를 사용할 수 있습니다. \n 40개의 배치 위치로 밤낮없이 다양한 화재 진압 방법을 활용할 수 있어 여러 번 플레이해도 재미있죠.\n 종합적인 튜토리얼, 무선 통신, 영어로 된 캐릭터 목소리와 여러 언어로 제공되는 자막, 실제 그대로 재현된 엔진 소리가 더욱 실감 나는 분위기를 연출해줍니다.\n 약 15,000에이커에 달하며 산업지구, 교외 지역, 시내 등 다양한 구역이 있는 세밀한 미국 대도시의 모습을 만나볼 수 있습니다.\n 표준 핸들 및 게임 패드 지원\n 종합적인 튜토리얼로 화재 진압 등 소방대원으로서의 기본기를 배우게 됩니다.",
+   "cats": [
+    "싱글 플레이어",
+    "멀티플레이어",
+    "협동",
+    "온라인 협동",
+    "Steam 도전 과제",
+    "컨트롤러 완벽 지원",
+    "가족 공유"
+   ],
+   "genres": [
+    "액션",
+    "시뮬레이션"
+   ],
+   "price": 30000,
+   "finalPrice": 10500,
+   "discount": 65,
+   "release": "2020-11-17",
+   "header": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/420560/header.jpg",
+   "ko": "text",
+   "publisher": "astragon Entertainment",
+   "major": false,
+   "reviews": 4300
+  }
+ },
+ {
+  "appid": 5211290,
+  "name": "GroundInFlames",
+  "url": "https://store.steampowered.com/app/5211290/",
+  "found": "2026-11-29",
+  "tried": "2026-11-29",
+  "why": "정리 대기",
+  "info": {
+   "short": "GroundInFlames is real-time tactics about modern combined-arms warfare. Trenches, suppression and squad morale, FPV drones and electronic warfare, honest armor penetration and vehicle modules. Manpower is scarce, supply runs out, and the enemy only knows what it has seen.",
+   "text": "The War Where Everything Counts GroundInFlames — real-time tactics about modern combined-arms warfare, top-down view. There is no base to build up, and no army that appears out of thin air. There is a sector of the front, trenches, treelines, villages, and resources you can use, of which you have a limited amount A Trench, Not a Map Squads, not units. Soldiers take cover on their own, go prone under fire, get suppressed and break morally. A suppressed squad will not carry out an order — you have to pull it out and let it recover. The terrain works. Trees, bushes, walls, smoke and folds in the ground cut visibility. The canopy is treated as a separate layer: shelling strips the foliage, and a treeline whose forest has been shot away stops providing cover. Fortification. Trenches get dug, dugouts get built, communication trenches connect positions. All of it wears down under fire and collapses. Building assaults. You don't have to spend valuable infantry on a pointless assault of a fortified building — it's enough to blow the wall apart with a tank and enter through the breach you've made. The Drone War FPV . Drone mechanics are among the most important in the game, and we managed to build them so that they don't cause discomfort when playing the technical side, while being just as effective as in reality. Recon drones . The same kind of UAV as FPV, differing only in field of view; carries no armament EW and signal. Every operator has their own frequency on which they launch th",
+   "cats": [
+    "싱글 플레이어",
+    "멀티플레이어",
+    "PvP",
+    "온라인 PvP",
+    "협동",
+    "온라인 협동",
+    "가족 공유"
+   ],
+   "genres": [
+    "전략",
+    "앞서 해보기"
+   ],
+   "price": 13500,
+   "release": "2026-11-10",
+   "header": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5211290/6de23a4d835787c13bd35aec88bb79d68a3f0b74/header.jpg",
+   "ko": "none",
+   "publisher": "VasyliyBritva",
+   "major": false,
+   "reviews": 236
+  }
+ },
+ {
+  "appid": 2383760,
+  "name": "Monopoly Madness",
+  "url": "https://store.steampowered.com/app/2383760/",
+  "found": "2026-11-29",
+  "tried": "2026-11-29",
+  "why": "정리 대기",
+  "info": {
+   "short": "모두의 사랑을 받아온 MONOPOLY®가 새로운 모습으로 찾아왔습니다. 광란의 경주를 펼쳐보세요!",
+   "text": "모두의 사랑을 받아온 부동산 게임이 새로운 모습으로 찾아왔습니다. 휴가를 떠난 Mr. MONOPOLY를 대신할 중요한 자리를 차지하기 위해 실시간으로 펼쳐지는 치열한 경주에 참여해 보세요! 명성과 부를 얻을 수 있는 이 경주의 규칙에 약간의 변화가 생겼습니다: • 이제 보드판은 없습니다! Monopoly Town의 거리를 누비며 돈과 물, 전기를 모으세요. • 클래식 MONOPOLY® 토큰을 토대로 만든 20명의 새로운 캐릭터로 플레이할 수 있습니다. • 각각 여러 레벨과 레이아웃이 있는 4가지 독특한 환경을 확인해 보세요. • 온라인뿐만 아니라 로컬에서도 6명의 플레이어와 함께 즐길 수 있습니다. • 커뮤니티 상자에서 파워업을 획득하세요! 파워업을 사용하면 상대를 방해하고 유리한 위치를 차지할 수 있습니다. 광란의 경주를 즐겨보세요!",
+   "cats": [
+    "싱글 플레이어",
+    "멀티플레이어",
+    "PvP",
+    "온라인 PvP",
+    "스크린 공유 및 분할 PvP",
+    "협동",
+    "온라인 협동",
+    "스크린 공유 및 분할 협동",
+    "공유 및 분할 화면"
+   ],
+   "genres": [
+    "액션",
+    "캐주얼"
+   ],
+   "price": 33000,
+   "release": "2023-06-22",
+   "header": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2383760/header.jpg",
+   "ko": "text",
+   "publisher": "Ubisoft",
+   "major": true
+  }
+ },
+ {
+  "appid": 829590,
+  "name": "CryoFall",
+  "url": "https://store.steampowered.com/app/829590/",
+  "found": "2026-11-29",
+  "tried": "2026-11-29",
+  "why": "정리 대기",
+  "info": {
+   "short": "CryoFall은 머나먼 미래의 잊혀진 행성을 무대로 한 SF 멀티플레이 식민지 시뮬레이션 생존 게임입니다. 기술과 농업, 교역, 산업, 인공 두뇌학, 탐사 등 많은 것들을 마스터하세요!",
+   "text": "CryoFall 은 머나먼 미래의 잊혀진 행성을 무대로 한 SF 멀티플레이 식민지 시뮬레이션 생존 게임입니다.\nCryoFall의 광활한 세계에서 다른 생존자들과 함께 문명을 토대부터 재건하세요. 원시 기술과 도구에서부터 시작해 현대 기술까지 발전을 거듭하고, 마침내 SF에서나 보았던 우주 시대 기술까지 도달하세요.\n CryoFall은 경쟁 없고 느긋한 PvE나 치열하고 무자비한 PvP로 모두 즐길 수 있습니다. 여러 게임 모드의 서버들 중 하나를 선택하거나, 직접 호스트가 되어 친구들을 초대해 보세요! \n집을 짓거나 다른 플레이어들과 함께 거대한 기지를 세우세요. 우물을 파고 농장을 만들어 기본 욕구를 충족시키세요. 차량을 만들어 세계를 더 빨리 탐험하세요. 약학부터 화학까지 과학의 기초를 세우고, 연료 제작과 리튬 추출 기술까지 개발해 전자 기기를 만드세요. 음식이나 음료를 만들어 상점의 자판기에서 판매하세요.\n공장을 세워 산업 규모의 상품을 생산하세요. 무기와 방어 시스템, 신체 능력을 증강시킬 생체 임플란트, 나아가 거대한 전쟁 기계와 대포까지 만들어 더 강력한 적에게 맞서세요. 집이나 기지, 도시를 건설하세요! \n작은 집에서부터 시작해 기술 발전을 거듭하며 확장하세요. 처음에는 기지에서 시작해, 플레이어들을 초대하고 인프라와 산업 시설, 농업 지구, 상점 등으로 채워진 도시를 건설하세요. 복합 농업과 산업 \n희귀한 씨앗을 찾고 여러 작물을 재배하는 대농장을 만드세요. 작물을 사용해 저마다 다른 효과를 주는 다양한 식량을 만드세요. 이런 취향이 아니라면 거대한 공장을 만들어 다양한 아이템을 생산하고, 석유를 정제해 연료로 사용하고, 무기와 방어 장비 등을 만들어 보세요. 플레이어 운영 경제 \n직업 화폐를 발행하고 교역소를 세워, 접속하지 않았을 때도 자동으로 거래하는 완전 자동판매기를 사용하세요. 다른 플레이어에게 상품을 팔거나 자원을 구매할 수 있습니다. 행성 정복 \n한때 번창했던 식민지는 이제 위험천만한 황무지가 되었습니다. 이 행성에 무슨 일이 있었던 것일까요? 세계 곳곳을 탐험하고 옛 정착민들이 버린 실험실과 공장을 찾으세요. 사막과 툰드라, 열대 지역과 늪지, 바다와 화산지대를 탐험하세요. 전기 \n기지의 전력망을 구축해 복잡한 산업 설비와 방어 시설, 각종 편의 기술의 동력을 공급하세요. 전기 생산에는 증기, 생체반응로, 엔진, 태양열 등 다양한 형태의 발전기가 필요합니다. 생산된 에너지는 보존하여, 간단한 유도로나 대형 사이필드 프로젝터로 고객에게 전송하고 침입자들로부터 기지를 방어할 수 있습니다. 이 게임이 취향에 맞을지 확실하지 않나요? \n데모를 다운로드해 8시간 동안 게임의 완전판을 무료로 체험 해 보세요.\n만족시켜드릴 자신이 있기에, CryoFall을 완전 무료로 체험할 수 있는 기회를 드립니다! 데모가 마음에 든다면 언제든지 정식 버전으로 업그레이드할 수 있습니다. 게임 특징 정유와 리튬 추출을 포함하는 광범위한 제작 및 산업\n 원시, 산업시대, 현대, 미래, SF로 이어지는 시대별 기술 발전\n 농작물 성장 시뮬",
+   "cats": [
+    "싱글 플레이어",
+    "멀티플레이어",
+    "MMO",
+    "PvP",
+    "온라인 PvP",
+    "LAN PvP",
+    "협동",
+    "온라인 협동",
+    "LAN 협동",
+    "Steam 도전 과제",
+    "Steam 트레이딩 카드",
+    "Steam Cloud",
+    "레벨 에디터 포함"
+   ],
+   "genres": [
+    "액션",
+    "어드벤처",
+    "인디",
+    "대규모 멀티플레이어",
+    "RPG",
+    "시뮬레이션",
+    "전략"
+   ],
+   "price": 24000,
+   "finalPrice": 2400,
+   "discount": 90,
+   "release": "2021-04-29",
+   "header": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/829590/header.jpg",
+   "ko": "text",
+   "publisher": "Daedalic Entertainment",
+   "major": false,
+   "reviews": 4919
+  }
+ },
+ {
+  "appid": 1349230,
+  "name": "5D Chess With Multiverse Time Travel",
+  "url": "https://store.steampowered.com/app/1349230/",
+  "found": "2026-11-29",
+  "tried": "2026-11-29",
+  "why": "정리 대기",
+  "info": {
+   "short": "It's the first ever chess variant with spatial, temporal, and parallel dimensions. It's 5D Chess With Multiverse Time Travel! Move pieces back in time to create branching timelines. Send a rook to a parallel dimension. Protect your kings in the present and in the past!",
+   "text": "What is it? 5D Chess With Multiverse Time Travel the first ever chess variant with spatial, temporal, and parallel dimensions. It's the first ever chess variant with multiverse time travel!\n Features Sharpen your tactics by solving a collection of multiverse chess puzzles.\n Practice against four different AI personalities, each with different strengths and styles.\n Try out a variety of different starting positions and scenarios.\n Play online with your friends or against strangers. More Features Learn as you go. An intuitive interface makes experimentation quick and easy.\n Visualize how your pieces move with highly-polished diagrams and views. \n Buy it! Show your friends!",
+   "cats": [
+    "싱글 플레이어",
+    "멀티플레이어",
+    "PvP",
+    "온라인 PvP",
+    "스크린 공유 및 분할 PvP",
+    "공유 및 분할 화면",
+    "Remote Play Together",
+    "가족 공유"
+   ],
+   "genres": [
+    "인디"
+   ],
+   "price": 12500,
+   "finalPrice": 9370,
+   "discount": 25,
+   "release": "2020-07-22",
+   "header": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1349230/header.jpg",
+   "ko": "none",
+   "publisher": "Conor Petersen",
+   "major": false,
+   "reviews": 8180
+  }
+ },
+ {
+  "appid": 1450330,
+  "name": "Concordia: Digital Edition",
+  "url": "https://store.steampowered.com/app/1450330/",
+  "found": "2026-11-29",
+  "tried": "2026-11-29",
+  "why": "정리 대기",
+  "info": {
+   "short": "Concordia: 디지털 버전은 역대 보드게임의 상위 20위에 랭크된 전략 보드게임을 충실하게 개작한 것입니다. 🏺",
+   "text": "고대 로마의 가장 위대한 무역 제국을 건설해보세요! Concordia: 디지털 버전은 역대 보드게임의 상위 20위에 랭크된 전략 보드게임을 충실하게 개작한 것입니다. 미리 계획을 세우고 매 차례 중대한 결정을 내립니다. 항상 트레이드오프 할 준비가 되어 있어야 합니다. 본인의 액션은 자신뿐만 아니라 다른 플레이어에게도 매우 유익할 수 있습니다.\n Concordia는 무엇인가요? \nConcordia: 디지털 버전은 2~6명의 플레이어가 부와 영향력을 위해 마주 보고 대결하는 턴제 전략 게임입니다. 고대 세계의 여러 지도 중 하나에서 무역 제국을 건설합니다. 카드의 액션을 사용하여 전략을 세우고 실행하여 경쟁에서 우위를 점합니다. 각각의 결정은 본인과 상대 모두에게 유익할 수 있습니다. 식민지 주민들을 육지나 바다를 건너 새로운 도시로 보내고 집을 지어 무역 제국을 확장합니다! 🏛️\n 무엇이 Concordia를 위대하게 만드나요? \nConcordia는 배우기 쉬운 규칙이 있는 게임이지만, 마스터하는 데는 평생이 걸릴 수 있습니다! 도중에 추가 지도와 확장(사실 모두 공식적인 것)을 사용하면 Concordia: 디지털 버전의 재생성은 거의 무한합니다. PC, iOS, Android 및 Nintendo Switch에서 AI와 대결하거나 핫 시트 모드 또는 온라인 크로스 플랫폼 멀티플레이어에서 친구에게 도전합니다. 보드게임의 진정한 느낌과 직관적인 UI가 게임 컬렉션에 완벽하게 추가됩니다! 무엇을 기대할 수 있나요? \n 📈 무역 제국 건설 \n 💸 상품을 거래하고 다른 도시로 확장 \n 👨‍👩‍👦‍👦 식민지 주민, 저장 공간 및 액션 카드 관리 \n 🗺️ 다양한 지도 사용해보기 \n 🎮 확장 모듈을 사용하여 게임을 사용자 지정 \n 🏺 고대 로마의 가장 위대한 상인이 될 수 있습니다! \n 🎯 배우기 쉽지만 마스터하기는 어렵습니다 \n ♟️ 높은 전략적 깊이. 트레이드오프 할 준비를 할 수 있습니다! \n 📜 게임 디자이너와 협의한 공식 Concordia 규칙 \n 👨🏽‍🌾 AI, 친구 또는 둘 다와 함께 플레이 - 솔로 및 그룹 플레이 모두의 좋은 경험 \n 🎲 디지털 플랫폼의 편리함과 보드게임의 특별한 경험 \n 👩‍🎓 게임 방법을 알려주는 대화형 튜토리얼",
+   "cats": [
+    "싱글 플레이어",
+    "멀티플레이어",
+    "PvP",
+    "온라인 PvP",
+    "스크린 공유 및 분할 PvP",
+    "공유 및 분할 화면",
+    "크로스 플랫폼 멀티플레이어",
+    "Steam 도전 과제",
+    "컨트롤러 완벽 지원",
+    "Steam 트레이딩 카드",
+    "Steam 턴 알림",
+    "Remote Play Together",
+    "가족 공유"
+   ],
+   "genres": [
+    "캐주얼",
+    "인디",
+    "전략"
+   ],
+   "price": 26000,
+   "release": "2021-09-28",
+   "header": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1450330/a192c66f78fcc0247e625af8a4e0672de25fc2cf/header.jpg",
+   "ko": "none",
+   "publisher": "Acram Digital",
+   "major": false,
+   "reviews": 171
+  }
+ },
+ {
+  "appid": 2841770,
+  "name": "최후의 돌격",
+  "url": "https://store.steampowered.com/app/2841770/",
+  "found": "2026-11-29",
+  "tried": "2026-11-29",
+  "why": "정리 대기",
+  "info": {
+   "short": "전우들과 전술 팀을 결성하고, 위기가 도사리는 전장에 뛰어들어라! 한때 대테러 부대의 정예 요원이었지만, 전투 중 ‘전사자’로 기록된 당신들. 이제 법의 규제를 받지 않으며, 관할의 제한도 없다. 오직 서로를 믿고, 비밀 임무를 수행하며 테러리스트를 소탕하라! 작전을 시작하기 전에는 철저한 전술 계획과 장비 조합이 필수적이다. 전투 중에는 급변하는 상황에 맞춰 전략을 수정하고, 팀원과 완벽하게 호흡을 맞추며 총탄이 빗발치는 전장에서 살아남아라!",
+   "text": "로드맵 \n 게임 정보 《최후의 돌격》는 전술적 플레이를 중시하는 탑다운 협력 슈팅 게임이다. 당신은 혼자서 개인 능력을 극한까지 끌어올려 임무를 수행할 수도 있고, 2~4명의 팀원과 함께 정예 팀을 구성하여 협력 작전을 펼칠 수도 있다. 긴장감 넘치는 다양한 미션에서 위험천만한 테러리스트와 맞서 싸워라! 《최후의 돌격》에서는 작전 전 준비 과정이 승패를 가른다. 팀원들과 함께 임무 지역을 면밀히 정찰하고, 플래닝 툴을 활용해 목표물을 표시하며, 진입 및 탈출 경로를 신중하게 계획해야 한다. 20가지 이상의 다양한 장비 중에서 임무 목표와 팀원의 역할에 맞춰 최적의 장비를 선택하라. 적의 위치를 감지하는 심박 탐지기부터 결정적인 순간에 판도를 뒤집을 수 있는 폭파 수류탄까지, 모든 장비는 전황을 바꿀 수 있는 중요한 열쇠가 된다. 전투가 시작되면 정밀한 사격 실력이 관건이다. 《최후의 돌격》는 무작정 난사하는 플레이를 배제하고, 정확한 조준과 탄약 관리가 필수적인 게임이다. 제한된 탄약을 신중하게 사용해야 하며, 한 발 한 발이 팀원의 생사와 임무의 성패를 좌우할 수 있다. 적의 공격이 빗발치는 상황에서도 침착하게 조준하고, 신속하게 대응하며, 팀원과 상호 엄호하여 적을 제압하라! 전장은 계획대로 흘러가지 않는다. 적들은 계속해서 움직이고, 상황은 끊임없이 변한다. CQB(근접 전투) 전술과 T자형 교차 화력 배치는 효과적인 선택지가 될 수 있다. 실시간으로 변화하는 전황을 분석하고, 지형을 활용해 전술을 전개하며, 팀원과 유기적으로 협력하라. 순간의 기회를 놓치지 말고 문을 돌파하고, 모든 목표를 소탕하라! 게임 내 맵은 전략적인 플레이를 극대화하도록 설계되었다. 복잡한 지형과 예측할 수 없는 적 배치는 매 전투마다 새로운 도전이 된다. 적들은 어디에든 숨어 있을 수 있으며, 언제든 기습 공격을 감행할 것이다. 새로운 지역에 들어설 때마다 전장의 상황을 다시 분석하고, 신선한 전략을 세워야 한다. 끊임없이 변화하는 전장에서 살아남고, 최종 승리를 쟁취하라!",
+   "cats": [
+    "싱글 플레이어",
+    "멀티플레이어",
+    "협동",
+    "온라인 협동",
+    "Steam 도전 과제",
+    "컨트롤러 완벽 지원",
+    "카메라 움직임 조정",
+    "음량 개별 조절",
+    "DUALSHOCK 컨트롤러 지원",
+    "DUALSHOCK 컨트롤러 지원",
+    "DualSense 컨트롤러 지원",
+    "DualSense 컨트롤러 지원",
+    "스테레오 사운드",
+    "서라운드 사운드",
+    "Steam Cloud",
+    "통계",
+    "가족 공유"
+   ],
+   "genres": [
+    "액션",
+    "인디"
+   ],
+   "price": 15500,
+   "finalPrice": 9300,
+   "discount": 40,
+   "release": "2025-07-18",
+   "header": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2841770/b29f21f2414f8b7d39107bf39fa10b5eae63d4f0/header_koreana.jpg",
+   "ko": "text",
+   "publisher": "Super Rare Originals",
+   "major": false,
+   "reviews": 421
+  }
+ },
+ {
+  "appid": 704450,
+  "name": "Neverwinter Nights: Enhanced Edition",
+  "url": "https://store.steampowered.com/app/704450/",
+  "found": "2026-11-29",
+  "tried": "2026-11-29",
+  "why": "정리 대기",
+  "info": {
+   "short": "Return to the Forgotten Realms in this bestselling Dungeons & Dragons roleplaying game. Combines all the content of Neverwinter Nights Diamond Edition with all-new enhanced features. Includes 100+ hours of award-winning adventures and the tools to create your own!",
+   "text": "Neverwinter Nights: Enhanced Edition adds all-new enhanced features to the content of Neverwinter Nights Diamond Edition.\nSlink through the shadows as a deadly half-elven rogue, wield fearsome magics as a powerful gnomish sorcerer, vanquish your foes as an armor-clad dwarven paladin... whatever hero you create, incredible adventures await.\nDiscover magic, wonder, and danger at every turn on your own or with friends in these classic Dungeons & Dragons adventures. Enhanced Features: Improved Display : Your portrait, combat bar, inventory, and other UI elements adjust in size based on your chosen resolution including 1080p and 4k.\n Advanced Graphics Options : Pixel shaders and post-processing effects make for crisper, cleaner visuals. Enable contrast, vibrance, and depth of field options as preferred.\n Community Endorsed : Original developers have teamed with key members of the Neverwinter Nights community to curate important fan-requested improvements to support players, storytellers, and modders. \n Backwards Compatibility : Works with save games, modules, and mods from the original Neverwinter Nights. A galaxy of community created content awaits.\n Restored Multiplayer : A completely rebuilt multiplayer system makes it easy to find online persistent worlds and game with friends\n More Modder Opportunities : Toolset quality-of-life improvements, shaders, filters, texture maps, and a new material systems allow creators to make amazing looking models and modules. All the content of",
+   "cats": [
+    "싱글 플레이어",
+    "멀티플레이어",
+    "PvP",
+    "온라인 PvP",
+    "협동",
+    "온라인 협동",
+    "Steam 도전 과제",
+    "Steam 트레이딩 카드",
+    "Steam 창작마당",
+    "레벨 에디터 포함",
+    "가족 공유"
+   ],
+   "genres": [
+    "RPG"
+   ],
+   "price": 21500,
+   "release": "2018-03-27",
+   "header": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/704450/header.jpg",
+   "ko": "none",
+   "publisher": "Beamdog",
+   "major": false,
+   "reviews": 7942
+  }
+ },
+ {
+  "appid": 459220,
+  "name": "Halo Wars: Definitive Edition",
+  "url": "https://store.steampowered.com/app/459220/",
+  "found": "2026-11-29",
+  "tried": "2026-11-29",
+  "why": "정리 대기",
+  "info": {
+   "short": "Halo Wars: 결정판은 그래픽이 향상되었으며, 새로운 도전 과제와 모든 DLC가 포함되어 있습니다. 장대한 캠페인을 다시 플레이하거나 강력한 Halo 군대를 지휘하여 온라인 멀티 플레이 전투에서 승리하십시오.",
+   "text": "Halo Wars: 결정판은 오리지널 실시간 전략 게임인 Halo Wars의 개선된 버전으로서 PC 용으로 제작되었습니다. \n인기있는 Halo FPS 게임에서 탄생한 코버넌트와 UNSC의 상징적인 전투를 미리 준비하십시오. Halo Wars: 결정판은 전장의 새로운 영웅으로 독특한 시점의 전투를 선사합니다. 대규모 Halo 군대를 지휘해 액션 가득한 전쟁을 승리로 이끄십시오. \nHalo Wars: 결정판은 그래픽이 향상되었으며, 새로운 도전 과제와 모든 DLC가 포함되어 있습니다. 장대한 캠페인을 다시 플레이하거나 강력한 Halo 군대를 지휘하여 온라인 멀티 플레이 전투에서 승리하십시오.\n이 제품의 네트워크 플레이는 Steam 전용입니다. 같은 게임의 Windows Store 버전과의 크로스 플레이는 지원되지 않습니다.",
+   "cats": [
+    "싱글 플레이어",
+    "멀티플레이어",
+    "PvP",
+    "온라인 PvP",
+    "협동",
+    "온라인 협동",
+    "Steam 도전 과제",
+    "컨트롤러 완벽 지원",
+    "Steam 트레이딩 카드",
+    "캡션 이용 가능",
+    "Steam Cloud",
+    "Steam 순위표",
+    "Remote Play TV",
+    "가족 공유"
+   ],
+   "genres": [
+    "전략"
+   ],
+   "price": 25900,
+   "finalPrice": 6470,
+   "discount": 75,
+   "release": "2017-04-20",
+   "header": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/459220/header.jpg",
+   "ko": "text",
+   "publisher": "Xbox Game Studios",
+   "major": true,
+   "reviews": 8764
+  }
+ },
+ {
+  "appid": 3583210,
+  "name": "Crashout Crew",
+  "url": "https://store.steampowered.com/app/3583210/",
+  "found": "2026-11-29",
+  "tried": "2026-11-29",
+  "why": "정리 대기",
+  "info": {
+   "short": "Time to clock in at DE NILE SHIPPING, the world’s “most efficient” warehouse! Work together in online co-op with up to 4 players to fulfill orders of increasingly chaotic, physics-based boxes. Time is money, and safety is no concern… just try not to crash out!",
+   "text": "At DE NILE SHIPPING, things move fast. And if they don’t, you’re the problem. Make a crew of up to 4 overworked friends and drive into a frantic co-op forklift experience where teamwork is key, and disaster is inevitable. MULTIPLAYER WAREHOUSE MAYHEM  Research shows the best way to hit impossible deadlines is to build for speed, not safety. That’s why our warehouse isn’t just a workplace, it’s a full-blown raceway ! Our forklifts come tricked out with boost and drift capabilities for maximum productivity (and employee enrichment). Just try not to smash into each other. GRAB IT, STACK IT, SHIP IT Thanks to our forklifts’ patented “ Easy-Grab ” functionality, sorting and stacking is a breeze. Remember to constantly yell at your coworkers to keep the warehouse organized to avoid becoming buried under a pile of missed quotas. And chickens. FULFILL RIDICULOUS ORDERS Our warehouse is equipped to handle the most outlandish orders from across the globe. Lemons, anvils, explosives, primates… if you can dream it, we can deliver it! Fulfill a variety of unique contracts with over 20 types of boxes guaranteed to make your job a physics-based nightmare!! DE NILE SHIPPING understands that customer convenience comes at the cost of employee safety, so please handle any volatile orders with care. Any damages will come out of your paycheck! UPGRADES, UPGRADES, UPGRADES! We might be out of budget for warehouse improvements, but you’re still welcome to spend your own hard-earned cash on new devi",
+   "cats": [
+    "싱글 플레이어",
+    "멀티플레이어",
+    "협동",
+    "온라인 협동",
+    "Steam 도전 과제",
+    "컨트롤러 완벽 지원",
+    "음량 개별 조절",
+    "게임패드 권장",
+    "키보드 전용 옵션",
+    "퀵타임 이벤트 없이 플레이 가능",
+    "DUALSHOCK 컨트롤러 지원",
+    "DUALSHOCK 컨트롤러 지원",
+    "DualSense 컨트롤러 지원",
+    "DualSense 컨트롤러 지원",
+    "스테레오 사운드",
+    "서라운드 사운드",
+    "Steam Cloud",
+    "가족 공유"
+   ],
+   "genres": [
+    "캐주얼",
+    "인디"
+   ],
+   "price": 8600,
+   "finalPrice": 5330,
+   "discount": 38,
+   "release": "2026-05-28",
+   "header": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3583210/9eb7862ff717a04dcc02123ce1e773a3e1c226af/header.jpg",
+   "ko": "none",
+   "publisher": "Aggro Crab",
+   "major": false,
+   "reviews": 1220
+  }
+ },
+ {
+  "appid": 2502780,
+  "name": "Ranger’s Path: National Park Simulator",
+  "url": "https://store.steampowered.com/app/2502780/",
+  "found": "2026-11-29",
+  "tried": "2026-11-29",
+  "why": "정리 대기",
+  "info": {
+   "short": "Ranger’s Path: National Park Simulator에서 레인저의 여정을 시작하세요. 트레일을 관리하고, 방문객을 돕고, 야생동물을 추적하며, 다치거나 덫에 걸린 동물을 구조하고, 다양한 생물종이 서식하는 다양한 생물군계를 탐험하세요.",
+   "text": "Ranger’s Path: National Park Simulator에서 아름다운 Faremont National Park의 공원 레인저가 되어 일상적인 책임을 맡아보세요. 공원을 원활하게 운영하고, 지역 생태계를 보호하며, 이곳을 찾는 방문객들을 도와주세요. 다양한 레인저 업무를 수행하며 공원 규칙이 잘 지켜지도록 관리하세요. 어떤 날은 일상적인 업무를 맡게 되지만, 다음 순간에는 실종된 등산객을 수색하거나 긴급한 야생동물 구조 요청에 출동하거나, 공원에서 발생한 수상한 일을 조사해야 할 수도 있습니다. 페어몬트의 다채로운 자연은 울창한 숲과 넓은 초원, 굽이치는 강을 따라 펼쳐집니다. 레인저 차량을 이용해 공원 도로를 달리며 폭포와 기암괴석, 아름다운 전망대가 있는 외딴 지역까지 탐험해 보세요. 페어몬트의 야생동물을 보호하는 일은 가장 중요한 임무 중 하나입니다. 광활한 자연 속에서 동물의 흔적을 추적하고, 위험에 처한 야생동물을 구조하며, 덫을 제거해 더 큰 피해를 막으세요. 전용 레인저 장비를 활용해 신호를 추적하고, 동물에 안전하게 접근하며, 각각의 상황에 신중하게 대응하세요. 은밀한 늑대부터 위풍당당한 들소, 장난기 많은 너구리까지, 다양한 야생동물이 Faremont National Park에 생명력을 불어넣습니다. 카메라로 동물의 행동을 관찰하고 새로운 종을 발견하며, 탐험을 이어 갈수록 나만의 야생동물 도감을 완성해 보세요. 여러분의 책임은 페어몬트 방문객에게도 이어집니다. 등산객을 안내하고, 허가증을 확인하며, 긴급 상황에 대응하고, 수상한 행동을 조사하세요. 기물 파손, 반입 금지 물품, 쓰레기 무단 투기, 소란 등 각종 사건을 처리해 공원을 안전하고 쾌적하게 유지하세요. 긴급 출동 외에도 식물의 건강 상태를 점검하고, 침입종을 제거하며, 훼손된 지역을 복원하고, 야영장을 청소하고, 보급품을 보충하며, 공원 곳곳으로 자재를 운반해야 합니다. 임무를 완료할 때마다 공원 평가가 향상되고, 레인저로 성장하면서 새로운 임무와 장비가 잠금 해제됩니다. 2인 협동 플레이로 레인저의 일상을 함께 경험하세요. 친구와 팀을 이루어 임무를 수행하고, 협력을 통해 공원을 관리하세요. 레인저 모자를 쓰고 Ranger’s Path: National Park Simulator에서 여정을 시작하세요. 야생으로 뛰어드세요: 아름다운 Faremont National Park에서 레인저 경력을 시작하세요 협력하세요: 2인 협동 플레이에서 친구와 팀을 이루세요 공원을 탐험하세요: 숲과 초원, 강변은 물론 아름다운 명소와 외딴 지역까지 둘러보세요 야생동물을 보호하세요: 동물을 추적하고, 위험에 처한 야생동물을 구조하며, 위험한 덫을 제거하고, 카메라로 다양한 생물을 기록하세요 방문객을 지원하세요: 등산객을 돕고, 허가증을 확인하며, 반입 금지 물품이 있는지 배낭을 검사하고, 긴급 상황이나 수상한 행동에 대응하세요 페어몬트를 관리하세요: 트레일을 관리하고, 식물을 보호하며, 침입종을 제거하고, 야영장을 청소하며, 보급품을 보충하고, 운반 임무를 수행하세요 ",
+   "cats": [
+    "싱글 플레이어",
+    "멀티플레이어",
+    "협동",
+    "온라인 협동",
+    "컨트롤러 완벽 지원",
+    "Steam 트레이딩 카드",
+    "Steam Cloud",
+    "가족 공유"
+   ],
+   "genres": [
+    "어드벤처",
+    "시뮬레이션"
+   ],
+   "price": 22500,
+   "release": "2026-11-17",
+   "header": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2502780/d12c19a4a747604ac679cc83b5066de50f879b83/header.jpg",
+   "ko": "none",
+   "publisher": "astragon Entertainment",
+   "major": false,
+   "reviews": 503
+  }
+ },
+ {
+  "appid": 905640,
+  "name": "Combat Arms: Reloaded",
+  "url": "https://store.steampowered.com/app/905640/",
+  "found": "2026-11-29",
+  "tried": "2026-11-29",
+  "why": "정리 대기",
+  "info": {
+   "short": "컴뱃암즈는 멀티 플레이어 게임으로, 무료로 즐길 수 있는 1인칭 슈팅 게임입니다. 이 게임은 플레이어들을 전세계의 다양한 전장으로 끌어 들여 야심 찬 다른 군인들과 맞서 싸우게 하며, 게이머에게 광범위한 무기를 갖춘 고품질 FPS를 제공합니다.",
+   "text": "재정비하고 재장전하세요 컴뱃암즈는 빠른 속도로 진행되는 멀티 플레이어 슈팅게임으로 다양한 전투 지역에서 논스톱 액션을 수행하도록 설계되었습니다. 컴뱃암즈는 장수하는 온라인 슈팅 장르의 정점에 위치하며, 헌신적인 커뮤니티에 언제나 귀를 기울입니다. 탄탄한 클랜 시스템은 플레이어 기반이 계속 성장하여 높은 수준이 유지되도록 보장합니다. 오랫동안 보유해온 강력한 유저군, 이젠 당신의 차례입니다 7 백만명이 넘는 등록자들, 이제는 당신만의 엘리트 용병을 디자인 할 차례입니다. 다양한 사용자 지정 기능을 통해 게임 및 커뮤니티 속에서 당신의 개성을 드러내 보세요. 당신의 기술 수준에 맞는 수많은 엘리트 선수들을 만나볼 수 있습니다. 퓨어 컴뱃 모드 제한적이나 균형 잡힌 무기와 장비로 경쟁적이고 공정한 게임 플레이를 통해 다른 팀과 경쟁하고 팀의 전략적인 게임 플레이에 더 집중하십시오. 당신의 동료들을 모아서 즐길 준비를 하세요.\nPCM의 모든 장비는 무료입니다. 진짜 Free 2 Play를 즐기십시오! 컴뱃 그레이딩 시스템 최상의 등급을 차지하기 위해 경쟁하고 그 위에 서서 당신의 길을 막는 사람을 짓밟고 올라가세요. 모두를 이기고 정상에 올라서세요. 완전 무장을 해보세요 600 개가 넘는 돌격 소총, 기관총, 샷건, 로켓 발사기, 권총을 자유롭게 사용할 수 있습니다. 모든 무기가 다르게 작동하며, 무기를 완벽히 익히는 것이 생존의 열쇠입니다. 방아쇠에 손가락을 대고 적에게서 눈을 떼지 마세요! 긴박한 전장을 즐기세요 모든 총알이 오가는 긴장되는 전투 환경이 조성됩니다. 그러니 명중시키세요. 죽이거나 죽을 것이기 때문에 승리의 전율을 경험하기 위해 집중하십시오!",
+   "cats": [
+    "싱글 플레이어",
+    "멀티플레이어",
+    "PvP",
+    "온라인 PvP",
+    "Steam 도전 과제",
+    "앱 내 구매",
+    "가족 공유"
+   ],
+   "genres": [
+    "액션",
+    "대규모 멀티플레이어",
+    "시뮬레이션",
+    "전략",
+    "무료 플레이"
+   ],
+   "price": 0,
+   "release": "2018-10-31",
+   "header": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/905640/header.jpg",
+   "ko": "text",
+   "publisher": "VALOFE",
+   "major": false
+  }
+ },
+ {
+  "appid": 919640,
+  "name": "Steel Division 2",
+  "url": "https://store.steampowered.com/app/919640/",
+  "found": "2026-11-29",
+  "tried": "2026-11-29",
+  "why": "정리 대기",
+  "info": {
+   "short": "Steel Division 2 is a historically-accurate WW2 real-time strategy game set on the Eastern Front. Features 1:1-scale turn-based army management and real-time tactical battles with thousands of men at your order.",
+   "text": "Check out our new real-time strategy World War III battle simulator \n 디지털 디럭스 에디션 \n 게임 정보 COMMAND YOUR ARMY. FIGHT YOUR BATTLES. \nSteel Division 2 pushes the limits of the WW2 RTS experience. Set on the Eastern Front in 1944, this sequel of the critically acclaimed Real-Time Tactical game puts you in charge of your entire army during Operation Bagration, the Soviet offensive against Nazi armies in Bielorussia.\nPlay as a General in the 1:1-scale turn-based Dynamic Strategic Campaigns, as a Colonel in the epic Real-Time Tactical Battles, as an Weapon Expert in the brand-new Deck Building System.\nWith more than 600 units, 25 maps, and multiple game modes, Steel Division 2 lets you play as you want and offers hundreds of hours of gameplay in solo, multiplayer and coop.\n Massive 1:1-Scale Dynamic Strategic Campaigns \nRelive history in the huge single player Dynamic Strategic Campaigns: lead thousands of men on up-to 150x100 km maps, plan your battalion' movements, manage supply and execute your strategy in week-long campaigns in this historically accurate turn-based game mode. Every battalion is the same as it was during the Operation Bagration.\nPick your side and relive this massive offensive or rewrite the course of events. Decide which battalion will take part into battle, fight every one of them in real-time tactical combat, or use autoresolve for a pure Strategic experience.\nMore than just another game mode, the Dynamic Strategic Campaigns are an entire new game within the ga",
+   "cats": [
+    "싱글 플레이어",
+    "멀티플레이어",
+    "PvP",
+    "온라인 PvP",
+    "협동",
+    "온라인 협동",
+    "Steam 도전 과제",
+    "Steam 트레이딩 카드",
+    "Steam 창작마당",
+    "Steam Cloud",
+    "가족 공유"
+   ],
+   "genres": [
+    "액션",
+    "인디",
+    "시뮬레이션",
+    "전략"
+   ],
+   "price": 44000,
+   "release": "2019-06-20",
+   "header": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/919640/header.jpg",
+   "ko": "none",
+   "publisher": "Eugen Systems",
+   "major": false,
+   "reviews": 8098
+  }
+ },
+ {
+  "appid": 2506480,
+  "name": "Clue/Cluedo",
+  "url": "https://store.steampowered.com/app/2506480/",
+  "found": "2026-11-29",
+  "tried": "2026-11-29",
+  "why": "정리 대기",
+  "info": {
+   "short": "Experience a fresh take on the classic crime-solving board game. Step into new mysteries and use your skills of deduction to find out whodunit, with what weapon and where.",
+   "text": "Save with the Ultimate Edition! Indulge in the ultimate Clue/Cluedo experience when you upgrade to the Clue/Cluedo: Ultimate Edition! Contains the base game, Epic Crime Collection, Tropical Pack and the Suspects Bundle to open up even more mysteries… Epic Crime Collection:  The Black Adder Resort Expansion The Black Adder Resort: Case File Revisited #1 Whispering Pines Retreat Expansion Polar Research Station Expansion Noir Mansion Expansion  +6 future expansions as soon as they release! The Suspects Bundle:  2016 Suspect Pack, featuring 6 additional playable characters Legacy Suspect Pack, featuring 6 additional playable characters Sherlock Suspect Pack, featuring 4 additional playable characters Tropical Pack, featuring 4 additional cosmetics! \n 게임 정보 🔎🗡️ Join fellow detectives all over the world in the official digital board game version of Clue/Cluedo! Gather crucial evidence, interrogate suspects and solve the original murder mystery. Follow Miss Scarlett, Colonel Mustard, Professor Plum, Chef White, Solicitor Peacock and Mayor Green through the iconic Tudor Mansion, unlocking their motives and alibis as you go. Enjoy Clue/Cluedo the way you remember it in Classic Mode, or jump in for a quick game with Clue Cards mode. Alternatively, if you want to really test your sleuthing skills, try a new investigation format available exclusively to Clue/Cluedo – Ultimate Detective. In Ultimate Detective Mode, everyone answers suggestions at the same time…but secretly! Face your s",
+   "cats": [
+    "싱글 플레이어",
+    "멀티플레이어",
+    "PvP",
+    "온라인 PvP",
+    "스크린 공유 및 분할 PvP",
+    "공유 및 분할 화면",
+    "크로스 플랫폼 멀티플레이어",
+    "Steam 도전 과제",
+    "앱 내 구매",
+    "Steam Cloud",
+    "Remote Play Together",
+    "가족 공유"
+   ],
+   "genres": [
+    "어드벤처",
+    "캐주얼",
+    "시뮬레이션",
+    "전략"
+   ],
+   "price": 16000,
+   "finalPrice": 4800,
+   "discount": 70,
+   "release": "2023-08-23",
+   "header": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2506480/b9f6e36cf7cf9f1010c0d36603ff0d073effd3f4/header_alt_assets_10.jpg",
+   "ko": "none",
+   "publisher": "Marmalade Game Studio Ltd",
+   "major": false,
+   "reviews": 528
+  }
+ },
+ {
+  "appid": 2992700,
+  "name": "Reflex Unit: Strike Ops",
+  "url": "https://store.steampowered.com/app/2992700/",
+  "found": "2026-11-29",
+  "tried": "2026-11-29",
+  "why": "정리 대기",
+  "info": {
+   "short": "전술 헬리콥터 액션! 다양한 임무 수행; 과감한 구출 작전, 자원 관리, 적 기지 공격 및 사악한 적에 맞서 싸우세요. 전략적인 싱글 및 멀티플레이어 게임플레이, 도전적인 임무를 극복하기 위해 항공기의 속도, 화력, 연료 및 적재 용량의 균형을 맞추세요.",
+   "text": "리플렉스 유닛: 스트라이크 옵스 파국적인 사건들로 파괴된 근미래 세계에서, 강력한 기업들이 통제권을 장악하고 문명의 잔재를 자신들의 사유지로 만들었습니다. 그 중에서도 네오테크가 최고의 자리에 올라 자원을 착취하고 무자비한 효율성으로 인구를 억압하고 있습니다. 하지만 희망은 사라지지 않았습니다. 리플렉스 유닛, 전직 요원들과 전문가들로 구성된 작지만 정예화된 팀이 자유를 위해 싸우기 위해 잿더미 속에서 일어섰습니다.\n 특징: 전술 헬리콥터 전투: 각각 고유한 게임플레이 역학을 제공하는 여러 특수 헬리콥터를 조종하세요. 스토리 기반 캠페인: 사악한 네오테크 기업과 그들의 세계 지배 계획 뒤에 숨겨진 미스터리를 밝혀내세요. 다양한 임무: 포로를 구출하고, 자원을 모으며, 적 기지를 공격하고, 네오테크의 요새를 타격하세요. 전략적 게임플레이: 도전적인 임무를 극복하기 위해 속도, 화력, 연료 및 적재 용량의 균형을 맞추세요. 멀티플레이어: PVP 및 협동 게임 모드. \n 리플렉스 유닛을 지휘하세요 리플렉스 유닛의 리더로서, 다양한 임무를 수행하며 개조된 헬리콥터를 조종하게 됩니다. 적 영토를 정찰하고, 과감한 구출 작전을 수행하며, 90년대 클래식 게임 데저트 스트라이크에 대한 오마주로 강력한 화력을 퍼부으세요.\n 네오테크의 어두운 비밀을 밝혀내세요 네오테크의 사악한 작전을 방해하기 위해 고위험 임무에 참여하세요. 그들의 끔찍한 드론 프로그램 뒤에 숨겨진 비밀을 발견하고 그들의 궁극적인 무기 배치를 막기 위해 시간과 경주하세요. 몇 년 전 네오테크에 의해 붙잡힌 당신의 형제 클라이브에게 무슨 일이 일어났는지 그 미스터리를 밝혀내세요.\n 자유를 위해 싸우세요 배신, 동맹, 개인적인 복수로 가득한 흥미진진한 이야기를 경험하세요. 위험은 높고, 긴급함은 현실입니다. 당신의 전략적 결정과 전투 능력이 인류의 운명을 결정할 것입니다.\n 리플렉스 유닛에 합류하여 네오테크 인더스트리와의 싸움을 이끄세요. 세계가 당신에게 달려 있습니다. 당신은 이 도전에 맞설 준비가 되었습니까?",
+   "cats": [
+    "싱글 플레이어",
+    "멀티플레이어",
+    "PvP",
+    "온라인 PvP",
+    "협동",
+    "온라인 협동",
+    "크로스 플랫폼 멀티플레이어",
+    "Steam 도전 과제",
+    "컨트롤러 완벽 지원",
+    "게임패드 권장",
+    "Steam Cloud",
+    "가족 공유"
+   ],
+   "genres": [
+    "액션",
+    "인디",
+    "전략"
+   ],
+   "price": 17500,
+   "finalPrice": 10500,
+   "discount": 40,
+   "release": "2025-07-30",
+   "header": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2992700/header.jpg",
+   "ko": "text",
+   "publisher": "ROBOSARU Games",
+   "major": false
+  }
+ },
+ {
+  "appid": 2545360,
+  "name": "Lonely Mountains: Snow Riders",
+  "url": "https://store.steampowered.com/app/2545360/",
+  "found": "2026-11-29",
+  "tried": "2026-11-29",
+  "why": "정리 대기",
+  "info": {
+   "short": "눈 덮인 Lonely Mountains: Downhill의 후속작에서 산을 정복할 때까지 넘어지고 또 넘어지며 도전하세요. 이제 2-8인 크로스 플랫폼 멀티플레이도 지원됩니다. 그룹으로 함께 슬로프를 내려가며 소수의 체크포인트를 공유하거나, 베이스까지 아슬아슬하게 경주하며 모든 것을 걸어보세요!",
+   "text": "로드맵 \n 게임 정보 심호흡하고, 숫자를 셋까지 세고, 출발하세요! Lonely Mountains: Snow Riders는 진지한 도전과 편안한 분위기가 균형이 잡혀 있는 게임입니다. 깊은 눈 속을 미끄러져 내려가고, 얼어붙은 호수를 질주하고, 엄청난 점프로 활공하고, 친구들을 초대해 함께 주행하세요. Snow Riders의 출시와 함께 Lonely Mountains 월드에 새로운 기능이 추가됩니다. 바로 온라인 멀티플레이어 모드입니다! 협동 모드에서 팀으로 산을 타고 내려가며 한정된 수의 체크포인트를 신중하게 공유하거나, 대결 모드에서 기지를 향해 맹렬한 경쟁 레이스를 펼쳐보세요. 2-8명의 플레이어가 사용할 수 있으며, 멀티플랫폼 크로스플레이가 가능합니다. 무모한 묘기를 선보이거나 최고 기록을 경신하여 순위표에 이름을 올리세요. 슬로프를 탐색하면서 많은 사람들이 오가지 않은 지름길을 탈 수도 있죠. 플레이하면서 새로운 장비, 의상, 트릭을 잠금 해제하세요! Lonely Mountains: Snow Riders는 도전 정신을 자극하는 모험을 원하는 사람이나 친구와 함께 여유로운 휴가를 즐기고 싶은 사람 등 모두에게 완벽한 겨울 휴양지입니다.",
+   "cats": [
+    "싱글 플레이어",
+    "멀티플레이어",
+    "PvP",
+    "온라인 PvP",
+    "협동",
+    "온라인 협동",
+    "크로스 플랫폼 멀티플레이어",
+    "Steam 도전 과제",
+    "컨트롤러 완벽 지원",
+    "Steam 창작마당",
+    "텍스트 크기 조정",
+    "카메라 움직임 조정",
+    "색상 대체",
+    "음량 개별 조절",
+    "게임패드 권장",
+    "키보드 전용 옵션",
+    "퀵타임 이벤트 없이 플레이 가능",
+    "DUALSHOCK 컨트롤러 지원",
+    "DualSense 컨트롤러 지원",
+    "스테레오 사운드",
+    "서라운드 사운드",
+    "Steam Cloud",
+    "레벨 에디터 포함",
+    "가족 공유",
+    "Steam 타임라인"
+   ],
+   "genres": [
+    "인디",
+    "레이싱",
+    "스포츠"
+   ],
+   "price": 26900,
+   "finalPrice": 16140,
+   "discount": 40,
+   "release": "2025-01-21",
+   "header": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2545360/header.jpg",
+   "ko": "text",
+   "publisher": "Megagon Industries",
+   "major": false,
+   "reviews": 772
+  }
+ },
+ {
+  "appid": 1556200,
+  "name": "Predator: Hunting Grounds",
+  "url": "https://store.steampowered.com/app/1556200/",
+  "found": "2026-11-29",
+  "tried": "2026-11-29",
+  "why": "정리 대기",
+  "info": {
+   "short": "Predator: Hunting Grounds는 남아메리카 지역의 외딴 정글을 배경으로 진행되는 비대칭형 멀티플레이 슈팅 게임입니다. 이 전장에서 프레데터는 최고의 사냥감을 추적합니다.",
+   "text": "※온라인 플레이 필수. \n※본 아이템이 포함되어 있는 세트 상품도 있습니다. 중복구입이 되지 않도록 주의하여 주십시오.\nPredator: Hunting Grounds는 남아메리카 지역의 외딴 정글을 배경으로 진행되는 비대칭형 멀티플레이 슈팅 게임입니다. 이 전장에서 프레데터는 최고의 사냥감을 추적합니다. 4명으로 구성된 엘리트 공격팀의 일원으로 플레이하며 프레데터에게 발각되기 전에 작전을 완수하세요. 아니면 프레데터가 되어 다양하고 치명적인 외계 기술로 무장하고 최고의 사냥감을 사냥하며, 전리품을 모두 손에 넣으세요.\n프레데터의 세상을 만나다:\n프레데터 유니버스의 설명에 걸맞는 세계를 눈으로 보고, 느끼세요. Unreal Engine을 통해 영화에서 PlayStation®4로 그대로 가져온 듯 무성한 정글은, 작전을 위해 목표로 향하는 부대의 모습과 소리로 살아납니다. 하지만 나무 위에서 번쩍이는 빛과 불길한 소리는 이 공격부대가 곧 치명적인 적과 마주할 것임을 암시합니다. 대표적인 프레데터 테마곡부터 프레데터를 상징하는 광학 위장 장치와 열 감지 장비까지… 프레데터버스의 팬들은 익숙한, 그리고 새로운 이야기를 마음껏 누릴 수 있습니다.\n인간 vs. 외계 무기:\n최고의 군사 작전 부대답게 이 공격팀은 권총과 보조무기부터, 돌격소총, 산탄총, 수류탄, 중화기까지 최고의 화력으로 무장했습니다. 각 부대원은 자기만의 무장을 커스터마이즈할 수 있습니다. 하지만 프레데터 역시 어깨 장착형 플라스마 캐스터, 콤비스틱, 스마트 디스크, 리스트 블레이드, Yaujta 보우를 포함한 최강의 무장을 자랑합니다.\n정글전:\n남아메리카의 분쟁 지역은 높은 우림과 지면의 덤불로 이동하기 위험한 지역입니다. 게릴라군 소속의 병사들은 잘 위장한 상태로 은신처를 지키고 있습니다. 이런 무성한 환경은 하나의 유닛으로 함께 움직이는 부대에게도, 또는 전략적으로 각자 움직이는 부대에게도 최고의 접근 방식을 제공합니다. 물론 이런 환경은 프레데터가 능력을 발휘하기도 적합합니다. 나무를 타거나 가지 사이를 은밀하게 이동하며 무서울 정도로 빠른 속도로 적을 추적하세요.",
+   "cats": [
+    "멀티플레이어",
+    "PvP",
+    "온라인 PvP",
+    "크로스 플랫폼 멀티플레이어",
+    "Steam 도전 과제",
+    "Steam 트레이딩 카드",
+    "게임패드 권장",
+    "DUALSHOCK 컨트롤러 지원",
+    "DualSense 컨트롤러 지원",
+    "컨트롤러 일부 지원",
+    "Steam Cloud",
+    "가족 공유"
+   ],
+   "genres": [
+    "액션"
+   ],
+   "price": 21500,
+   "finalPrice": 10750,
+   "discount": 50,
+   "release": "2021-04-29",
+   "header": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1556200/header.jpg",
+   "ko": "text",
+   "publisher": "Balor Games",
+   "major": false,
+   "reviews": 4679
+  }
+ },
+ {
+  "appid": 235620,
+  "name": "Small World",
+  "url": "https://store.steampowered.com/app/235620/",
+  "found": "2026-11-29",
+  "tried": "2026-11-29",
+  "why": "정리 대기",
+  "info": {
+   "short": "CONTROL FANTASY RACES, SET OFF TO CONQUER NEW LANDS, OVERTHROW YOUR ENEMIES AND CLAIM THE VICTORY! In this digital adaptation of the legendary board game, dive into a world inhabited by whimsical fantasy races.",
+   "text": "CONTROL FANTASY RACES, SET OFF TO CONQUER NEW LANDS, OVERTHROW YOUR ENEMIES AND CLAIM THE VICTORY! \nIn this digital adaptation of the legendary board game, dive into a world inhabited by whimsical fantasy races.\nTake control of the dwarfs, wizards, amazons, giants, orcs or even humans. Then send out your troops to battle mercilessly and conquer new regions. Make shrewd use of the special powers of your races to expand your empire and win the game! Meanwhile, weaker civilizations will be ruthlessly chased out of this Small World! Carve out your place in a world that’s too small to accommodate everyone!\nThis game of strategy and conquest can be played over and over again thanks to the nearly endless combinations of races and special powers. Whether you’re a newbie or an experienced player, you’ll love playing this classic board game with simple rules and tactical gameplay.",
+   "cats": [
+    "싱글 플레이어",
+    "멀티플레이어",
+    "PvP",
+    "온라인 PvP",
+    "LAN PvP",
+    "스크린 공유 및 분할 PvP",
+    "공유 및 분할 화면",
+    "크로스 플랫폼 멀티플레이어",
+    "Steam 트레이딩 카드",
+    "Steam 턴 알림",
+    "Remote Play Together",
+    "가족 공유"
+   ],
+   "genres": [
+    "캐주얼",
+    "인디",
+    "전략"
+   ],
+   "price": 11000,
+   "release": "2013-12-11",
+   "header": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/235620/header.jpg",
+   "ko": "none",
+   "publisher": "Days of Wonder",
+   "major": false,
+   "reviews": 935
   }
  }
 ]
