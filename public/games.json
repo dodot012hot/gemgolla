@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-06",
+ "updatedAt": "2026-12-07",
  "games": [
   {
    "appid": 4656000,
@@ -21,7 +21,7 @@
    "ko": "text",
    "publisher": "TARK",
    "major": false,
-   "reviews": 9885
+   "reviews": 9896
   },
   {
    "appid": 4108000,
@@ -42,7 +42,7 @@
    "ko": "text",
    "publisher": "Oro Interactive",
    "major": false,
-   "reviews": 7011,
+   "reviews": 7026,
    "finalPrice": 6600,
    "discount": 25
   },
@@ -65,7 +65,7 @@
    "ko": "text",
    "publisher": "Ludogram",
    "major": false,
-   "reviews": 2126,
+   "reviews": 2144,
    "finalPrice": 8920,
    "discount": 25
   },
@@ -109,7 +109,7 @@
    "ko": "text",
    "publisher": "GONE Studios",
    "major": false,
-   "reviews": 3777,
+   "reviews": 3789,
    "finalPrice": 5000,
    "discount": 50
   },
@@ -132,7 +132,7 @@
    "ko": "none",
    "publisher": "Raw Fury",
    "major": false,
-   "reviews": 1302,
+   "reviews": 1321,
    "finalPrice": 12000,
    "discount": 25
   },
@@ -155,7 +155,7 @@
    "ko": "text",
    "publisher": "Rock Paper Publisher",
    "major": false,
-   "reviews": 295,
+   "reviews": 297,
    "finalPrice": 7240,
    "discount": 25
   },
@@ -178,7 +178,7 @@
    "ko": "text",
    "publisher": "TENSTACK",
    "major": false,
-   "reviews": 29116
+   "reviews": 29151
   },
   {
    "appid": 4704690,
@@ -199,7 +199,7 @@
    "ko": "text",
    "publisher": "lemorion_1224",
    "major": false,
-   "reviews": 104087
+   "reviews": 104114
   },
   {
    "appid": 4001890,
@@ -220,7 +220,7 @@
    "ko": "audio",
    "publisher": "Dazed Games",
    "major": false,
-   "reviews": 101888
+   "reviews": 101977
   },
   {
    "appid": 3834090,
@@ -241,7 +241,7 @@
    "ko": "text",
    "publisher": "Maison Bap",
    "major": false,
-   "reviews": 9838,
+   "reviews": 9853,
    "finalPrice": 7700,
    "discount": 30
   },
@@ -306,7 +306,7 @@
    "ko": "text",
    "publisher": "Fobri",
    "major": false,
-   "reviews": 6260,
+   "reviews": 6277,
    "finalPrice": 6300,
    "discount": 40
   },
@@ -329,7 +329,7 @@
    "ko": "audio",
    "publisher": "OnSkull Games",
    "major": false,
-   "reviews": 942
+   "reviews": 946
   },
   {
    "appid": 2790700,
@@ -370,7 +370,7 @@
    "ko": "text",
    "publisher": "Total Mayhem Games",
    "major": false,
-   "reviews": 2968,
+   "reviews": 2986,
    "finalPrice": 16800,
    "discount": 20
   },
@@ -393,7 +393,7 @@
    "ko": "text",
    "publisher": "Jagex Ltd",
    "major": false,
-   "reviews": 34985
+   "reviews": 35008
   },
   {
    "appid": 2692990,
@@ -414,7 +414,7 @@
    "ko": "text",
    "publisher": "Digital Cybercherries",
    "major": false,
-   "reviews": 2628
+   "reviews": 2630
   },
   {
    "appid": 2827200,
@@ -434,7 +434,7 @@
    "ko": "text",
    "publisher": "ReLU Games, Inc.",
    "major": false,
-   "reviews": 8932
+   "reviews": 8933
   },
   {
    "appid": 3097560,
@@ -455,7 +455,7 @@
    "ko": "none",
    "publisher": "Curve Animation",
    "major": false,
-   "reviews": 49133
+   "reviews": 49140
   },
   {
    "appid": 1943950,
@@ -476,7 +476,7 @@
    "ko": "text",
    "publisher": "Secret Mode",
    "major": false,
-   "reviews": 142792
+   "reviews": 142830
   },
   {
    "appid": 2683150,
@@ -497,7 +497,7 @@
    "ko": "text",
    "publisher": "GrabTheGames",
    "major": false,
-   "reviews": 8916,
+   "reviews": 8919,
    "finalPrice": 4720,
    "discount": 65
   },
@@ -519,7 +519,7 @@
    "ko": "text",
    "publisher": "Nuggets Entertainment",
    "major": false,
-   "reviews": 79010
+   "reviews": 79035
   },
   {
    "appid": 427410,
@@ -540,7 +540,7 @@
    "ko": "none",
    "publisher": "Playstack",
    "major": false,
-   "reviews": 44149
+   "reviews": 44159
   },
   {
    "appid": 2780980,
@@ -561,7 +561,7 @@
    "ko": "none",
    "publisher": "Mirage Creative Lab",
    "major": false,
-   "reviews": 16799
+   "reviews": 16797
   },
   {
    "appid": 3146520,
@@ -581,7 +581,7 @@
    "ko": "none",
    "publisher": "lamedeveloper",
    "major": false,
-   "reviews": 57466
+   "reviews": 57463
   },
   {
    "appid": 2963880,
@@ -602,7 +602,7 @@
    "ko": "text",
    "publisher": "Embers",
    "major": false,
-   "reviews": 4000,
+   "reviews": 3998,
    "finalPrice": 4930,
    "discount": 56
   },
@@ -644,7 +644,7 @@
    "ko": "text",
    "publisher": "Devolver Digital",
    "major": false,
-   "reviews": 5576
+   "reviews": 5579
   },
   {
    "appid": 865360,
@@ -664,7 +664,7 @@
    "ko": "text",
    "publisher": "Total Mayhem Games",
    "major": false,
-   "reviews": 14645
+   "reviews": 14649
   },
   {
    "appid": 1621690,
@@ -685,7 +685,7 @@
    "ko": "text",
    "publisher": "Fireshine Games",
    "major": false,
-   "reviews": 51959,
+   "reviews": 51976,
    "finalPrice": 12900,
    "discount": 40
   },
@@ -708,7 +708,7 @@
    "ko": "text",
    "publisher": "Gearbox Publishing",
    "major": true,
-   "reviews": 243743
+   "reviews": 243787
   },
   {
    "appid": 493520,
@@ -730,7 +730,7 @@
    "ko": "text",
    "publisher": "10 Chambers",
    "major": false,
-   "reviews": 46564,
+   "reviews": 46576,
    "finalPrice": 12500,
    "discount": 75
   },
@@ -752,7 +752,7 @@
    "ko": "text",
    "publisher": "Xbox Game Studios",
    "major": true,
-   "reviews": 23109
+   "reviews": 23128
   },
   {
    "appid": 1203620,
@@ -773,7 +773,7 @@
    "ko": "text",
    "publisher": "Keen Games GmbH",
    "major": false,
-   "reviews": 107773
+   "reviews": 107855
   },
   {
    "appid": 2208570,
@@ -793,7 +793,7 @@
    "ko": "text",
    "publisher": "Piece of Cake studios",
    "major": false,
-   "reviews": 3639,
+   "reviews": 3640,
    "finalPrice": 6900,
    "discount": 40
   },
@@ -816,7 +816,7 @@
    "ko": "none",
    "publisher": "MrFatcat",
    "major": false,
-   "reviews": 39004
+   "reviews": 39007
   },
   {
    "appid": 1302240,
@@ -858,7 +858,7 @@
    "ko": "text",
    "publisher": "Catobyte Ltd",
    "major": false,
-   "reviews": 10357
+   "reviews": 10361
   },
   {
    "appid": 3228590,
@@ -879,7 +879,7 @@
    "ko": "text",
    "publisher": "Prophecy Games",
    "major": false,
-   "reviews": 15507,
+   "reviews": 15515,
    "finalPrice": 13500,
    "discount": 50
   },
@@ -902,7 +902,7 @@
    "ko": "text",
    "publisher": "NEOWIZ",
    "major": false,
-   "reviews": 17028
+   "reviews": 17035
   },
   {
    "appid": 699130,
@@ -923,7 +923,7 @@
    "ko": "text",
    "publisher": "Saber Interactive Inc",
    "major": false,
-   "reviews": 25910
+   "reviews": 25917
   },
   {
    "appid": 1568590,
@@ -965,7 +965,7 @@
    "ko": "none",
    "publisher": "Secret Mode",
    "major": false,
-   "reviews": 55943,
+   "reviews": 55955,
    "finalPrice": 4480,
    "discount": 20
   },
@@ -1010,7 +1010,7 @@
    "ko": "text",
    "publisher": "Daedalic Entertainment",
    "major": false,
-   "reviews": 13880,
+   "reviews": 13882,
    "finalPrice": 3600,
    "discount": 85
   },
@@ -1033,7 +1033,7 @@
    "ko": "text",
    "publisher": "Steel Crate Games",
    "major": false,
-   "reviews": 14423
+   "reviews": 14424
   },
   {
    "appid": 286160,
@@ -1054,7 +1054,7 @@
    "ko": "none",
    "publisher": "Berserk Games",
    "major": false,
-   "reviews": 49303
+   "reviews": 49317
   },
   {
    "appid": 431240,
@@ -1076,7 +1076,7 @@
    "ko": "none",
    "publisher": "Team17",
    "major": false,
-   "reviews": 51328
+   "reviews": 51340
   },
   {
    "appid": 386940,
@@ -1098,7 +1098,7 @@
    "ko": "audio",
    "publisher": "Clever Endeavour Games",
    "major": false,
-   "reviews": 41430
+   "reviews": 41436
   },
   {
    "appid": 1557740,
@@ -1120,7 +1120,7 @@
    "ko": "none",
    "publisher": "Landfall",
    "major": false,
-   "reviews": 36368
+   "reviews": 36379
   },
   {
    "appid": 674940,
@@ -1142,7 +1142,7 @@
    "ko": "none",
    "publisher": "Landfall",
    "major": false,
-   "reviews": 100099
+   "reviews": 100105
   },
   {
    "appid": 291550,
@@ -1185,7 +1185,7 @@
    "ko": "text",
    "publisher": "Innersloth",
    "major": false,
-   "reviews": 666173
+   "reviews": 666229
   },
   {
    "appid": 1966720,
@@ -1206,7 +1206,7 @@
    "ko": "none",
    "publisher": "Zeekerss",
    "major": false,
-   "reviews": 412572
+   "reviews": 412582
   },
   {
    "appid": 3241660,
@@ -1227,7 +1227,7 @@
    "ko": "text",
    "publisher": "semiwork",
    "major": false,
-   "reviews": 359352
+   "reviews": 359475
   },
   {
    "appid": 2881650,
@@ -1248,7 +1248,7 @@
    "ko": "text",
    "publisher": "Evil Landfall?",
    "major": false,
-   "reviews": 73733
+   "reviews": 73750
   },
   {
    "appid": 3527290,
@@ -1269,7 +1269,7 @@
    "ko": "text",
    "publisher": "Aggro Crab",
    "major": false,
-   "reviews": 320685
+   "reviews": 320807
   },
   {
    "appid": 739630,
@@ -1289,7 +1289,7 @@
    "ko": "text",
    "publisher": "Kinetic Games",
    "major": false,
-   "reviews": 689271,
+   "reviews": 689320,
    "finalPrice": 15050,
    "discount": 30
   },
@@ -1313,7 +1313,7 @@
    "ko": "text",
    "publisher": "Electronic Arts",
    "major": true,
-   "reviews": 223622
+   "reviews": 223788
   },
   {
    "appid": 2001120,
@@ -1334,7 +1334,7 @@
    "ko": "text",
    "publisher": "Electronic Arts",
    "major": true,
-   "reviews": 80270,
+   "reviews": 80334,
    "finalPrice": 33600,
    "discount": 40
   },
@@ -1358,7 +1358,7 @@
    "ko": "text",
    "publisher": "Team17",
    "major": false,
-   "reviews": 63022
+   "reviews": 63041
   },
   {
    "appid": 477160,
@@ -1379,7 +1379,7 @@
    "ko": "text",
    "publisher": "Curve Games",
    "major": false,
-   "reviews": 176663
+   "reviews": 176674
   },
   {
    "appid": 548430,
@@ -1400,7 +1400,7 @@
    "ko": "text",
    "publisher": "Coffee Stain Publishing",
    "major": false,
-   "reviews": 307613,
+   "reviews": 307663,
    "finalPrice": 9600,
    "discount": 70
   },
@@ -1423,7 +1423,7 @@
    "ko": "text",
    "publisher": "PlayStation Publishing LLC",
    "major": true,
-   "reviews": 861310
+   "reviews": 861397
   },
   {
    "appid": 550,
@@ -1445,7 +1445,7 @@
    "ko": "text",
    "publisher": "Valve",
    "major": false,
-   "reviews": 828904
+   "reviews": 829028
   },
   {
    "appid": 892970,
@@ -1466,7 +1466,7 @@
    "ko": "text",
    "publisher": "Coffee Stain Publishing",
    "major": false,
-   "reviews": 503695
+   "reviews": 503755
   },
   {
    "appid": 105600,
@@ -1487,7 +1487,7 @@
    "ko": "text",
    "publisher": "Re-Logic",
    "major": false,
-   "reviews": 1254162
+   "reviews": 1254317
   },
   {
    "appid": 413150,
@@ -1507,7 +1507,7 @@
    "ko": "text",
    "publisher": "ConcernedApe",
    "major": false,
-   "reviews": 909587
+   "reviews": 909737
   },
   {
    "appid": 322330,
@@ -1528,7 +1528,7 @@
    "ko": "audio",
    "publisher": "Klei Entertainment",
    "major": false,
-   "reviews": 383382
+   "reviews": 383407
   },
   {
    "appid": 648800,
@@ -1549,7 +1549,7 @@
    "ko": "text",
    "publisher": "Axolot Games",
    "major": false,
-   "reviews": 326298
+   "reviews": 326321
   },
   {
    "appid": 1623730,
@@ -1570,7 +1570,7 @@
    "ko": "text",
    "publisher": "Pocketpair",
    "major": false,
-   "reviews": 431761,
+   "reviews": 431853,
    "finalPrice": 22400,
    "discount": 30
   },
@@ -1592,7 +1592,7 @@
    "ko": "text",
    "publisher": "Xbox Game Studios",
    "major": true,
-   "reviews": 76633
+   "reviews": 76655
   },
   {
    "appid": 1172620,
@@ -1613,7 +1613,7 @@
    "ko": "text",
    "publisher": "Xbox Game Studios",
    "major": true,
-   "reviews": 324208
+   "reviews": 324242
   },
   {
    "appid": 1086940,
@@ -1635,7 +1635,7 @@
    "ko": "text",
    "publisher": "Larian Studios",
    "major": false,
-   "reviews": 770608
+   "reviews": 770735
   },
   {
    "appid": 2246340,
@@ -1657,7 +1657,7 @@
    "ko": "text",
    "publisher": "CAPCOM Co., Ltd.",
    "major": true,
-   "reviews": 205626,
+   "reviews": 205688,
    "finalPrice": 34350,
    "discount": 25
   },
@@ -1678,7 +1678,7 @@
    "release": "2020-08-03",
    "header": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1097150/header.jpg",
    "ko": "text",
-   "reviews": 410815
+   "reviews": 410806
   },
   {
    "appid": 1260320,
@@ -1700,7 +1700,7 @@
    "ko": "text",
    "publisher": "Source Technology",
    "major": false,
-   "reviews": 58929
+   "reviews": 58938
   },
   {
    "appid": 285900,
@@ -1722,7 +1722,7 @@
    "ko": "text",
    "publisher": "Boneloaf",
    "major": false,
-   "reviews": 55679
+   "reviews": 55691
   },
   {
    "appid": 880940,
@@ -1743,7 +1743,7 @@
    "ko": "audio",
    "publisher": "Rebuilt Games",
    "major": false,
-   "reviews": 46469
+   "reviews": 46474
   },
   {
    "appid": 381210,
@@ -1764,7 +1764,7 @@
    "ko": "text",
    "publisher": "Behaviour Interactive Inc.",
    "major": false,
-   "reviews": 702969,
+   "reviews": 703117,
    "finalPrice": 8600,
    "discount": 60
   },
@@ -1787,7 +1787,7 @@
    "ko": "text",
    "publisher": "Embark Studios",
    "major": false,
-   "reviews": 314538
+   "reviews": 314661
   },
   {
    "appid": 730,
@@ -1809,7 +1809,7 @@
    "ko": "text",
    "publisher": "Valve",
    "major": false,
-   "reviews": 5376007
+   "reviews": 5377180
   },
   {
    "appid": 1172470,
@@ -1852,7 +1852,7 @@
    "ko": "text",
    "publisher": "KRAFTON, Inc.",
    "major": false,
-   "reviews": 1770915
+   "reviews": 1770955
   },
   {
    "appid": 570,
@@ -1894,7 +1894,7 @@
    "ko": "none",
    "publisher": "FoliesAPP",
    "major": false,
-   "reviews": 1587
+   "reviews": 1598
   },
   {
    "appid": 3989960,
@@ -1916,7 +1916,7 @@
    "ko": "audio",
    "publisher": "Panic Stations",
    "major": false,
-   "reviews": 398
+   "reviews": 399
   },
   {
    "appid": 4286040,
@@ -1978,7 +1978,7 @@
    "ko": "text",
    "publisher": "Oro Interactive",
    "major": false,
-   "reviews": 10915,
+   "reviews": 10921,
    "finalPrice": 8280,
    "discount": 40
   },
@@ -2107,7 +2107,7 @@
    "ko": "text",
    "publisher": "PaperPixel Games",
    "major": false,
-   "reviews": 1975,
+   "reviews": 2005,
    "finalPrice": 5390,
    "discount": 38
   },
@@ -2130,7 +2130,7 @@
    "ko": "text",
    "publisher": "Nacon",
    "major": false,
-   "reviews": 17492
+   "reviews": 17504
   },
   {
    "appid": 527230,
@@ -2171,7 +2171,7 @@
    "ko": "text",
    "publisher": "FuturLab",
    "major": false,
-   "reviews": 51213
+   "reviews": 51218
   },
   {
    "appid": 1222700,
@@ -2192,7 +2192,7 @@
    "ko": "none",
    "publisher": "Electronic Arts",
    "major": true,
-   "reviews": 79474
+   "reviews": 79510
   },
   {
    "appid": 1243830,
@@ -2214,7 +2214,7 @@
    "ko": "text",
    "publisher": "Team17 Digital",
    "major": false,
-   "reviews": 5957,
+   "reviews": 5964,
    "finalPrice": 10250,
    "discount": 75
   },
@@ -2237,7 +2237,7 @@
    "ko": "text",
    "publisher": "The Fun Pimps Entertainment LLC",
    "major": false,
-   "reviews": 282473
+   "reviews": 282493
   },
   {
    "appid": 252490,
@@ -2258,7 +2258,7 @@
    "ko": "audio",
    "publisher": "Facepunch Studios",
    "major": false,
-   "reviews": 1187941
+   "reviews": 1188140
   },
   {
    "appid": 94400,
@@ -2279,7 +2279,7 @@
    "ko": "text",
    "publisher": "Messhof",
    "major": false,
-   "reviews": 5783
+   "reviews": 5784
   },
   {
    "appid": 230410,
@@ -2301,7 +2301,7 @@
    "ko": "text",
    "publisher": "Digital Extremes",
    "major": false,
-   "reviews": 2884
+   "reviews": 2883
   },
   {
    "appid": 2073850,
@@ -2366,7 +2366,7 @@
    "ko": "text",
    "publisher": "Ubisoft",
    "major": true,
-   "reviews": 1261445
+   "reviews": 1261539
   },
   {
    "appid": 440,
@@ -2387,7 +2387,7 @@
    "ko": "text",
    "publisher": "Valve",
    "major": false,
-   "reviews": 48917
+   "reviews": 48918
   },
   {
    "appid": 289070,
@@ -2406,7 +2406,7 @@
    "ko": "audio",
    "publisher": "2K",
    "major": true,
-   "reviews": 278404,
+   "reviews": 278441,
    "added": "2026-10-26",
    "sortedBy": "manual",
    "release": "2016-10-20"
@@ -2452,7 +2452,7 @@
    "ko": "text",
    "publisher": "Cygames, Inc.",
    "major": false,
-   "reviews": 41684,
+   "reviews": 41699,
    "added": "2026-10-26",
    "sortedBy": "manual",
    "release": "2024-01-31"
@@ -2496,7 +2496,7 @@
    "ko": "text",
    "publisher": "SEGA",
    "major": true,
-   "reviews": 109074,
+   "reviews": 109097,
    "added": "2026-10-26",
    "sortedBy": "manual",
    "release": "2022-02-16"
@@ -2520,7 +2520,7 @@
    "ko": "text",
    "publisher": "FromSoftware, Inc.",
    "major": true,
-   "reviews": 842966,
+   "reviews": 843035,
    "added": "2026-10-26",
    "sortedBy": "manual",
    "release": "2022-02-24"
@@ -2654,7 +2654,7 @@
    "ko": "text",
    "publisher": "Ubisoft",
    "major": true,
-   "reviews": 35019,
+   "reviews": 35026,
    "added": "2026-10-26",
    "sortedBy": "manual",
    "release": "2023-01-12"
@@ -2677,7 +2677,7 @@
    "ko": "text",
    "publisher": "Toplitz Productions",
    "major": false,
-   "reviews": 2289,
+   "reviews": 2300,
    "added": "2026-10-26",
    "sortedBy": "manual",
    "release": "2026-10-09",
@@ -2702,7 +2702,7 @@
    "ko": "audio",
    "publisher": "Xbox Game Studios",
    "major": true,
-   "reviews": 103438,
+   "reviews": 103545,
    "added": "2026-10-26",
    "sortedBy": "manual",
    "release": "2026-05-18"
@@ -2746,7 +2746,7 @@
    "ko": "text",
    "publisher": "Pine Studio",
    "major": false,
-   "reviews": 4776,
+   "reviews": 4778,
    "added": "2026-10-26",
    "sortedBy": "manual",
    "release": "2025-10-27"
@@ -2769,7 +2769,7 @@
    "ko": "text",
    "publisher": "Funselektor",
    "major": false,
-   "reviews": 9368,
+   "reviews": 9384,
    "added": "2026-10-26",
    "sortedBy": "manual",
    "release": "2026-10-14"
@@ -2792,7 +2792,7 @@
    "ko": "audio",
    "publisher": "Xbox Game Studios",
    "major": true,
-   "reviews": 13080,
+   "reviews": 13115,
    "added": "2026-10-26",
    "sortedBy": "manual",
    "release": "2026-10-06"
@@ -2885,7 +2885,7 @@
    "ko": "text",
    "publisher": "Battlestate Games",
    "major": false,
-   "reviews": 62800,
+   "reviews": 62852,
    "added": "2026-10-26",
    "sortedBy": "manual",
    "release": "2025-11-15"
@@ -2907,7 +2907,7 @@
    "ko": "audio",
    "publisher": "Electronic Arts",
    "major": true,
-   "reviews": 17298,
+   "reviews": 17470,
    "added": "2026-10-26",
    "sortedBy": "manual",
    "release": "2026-09-24"
@@ -2929,7 +2929,7 @@
    "ko": "text",
    "publisher": "2K",
    "major": true,
-   "reviews": 4260,
+   "reviews": 4311,
    "added": "2026-10-26",
    "sortedBy": "manual",
    "release": "2026-09-03"
@@ -2952,7 +2952,7 @@
    "ko": "audio",
    "publisher": "Activision",
    "major": true,
-   "reviews": 13159,
+   "reviews": 13177,
    "added": "2026-10-26",
    "sortedBy": "manual",
    "release": "2026-10-22"
@@ -2974,7 +2974,7 @@
    "ko": "text",
    "publisher": "Wild Dog",
    "major": false,
-   "reviews": 914,
+   "reviews": 915,
    "added": "2026-10-26",
    "sortedBy": "manual",
    "release": "2026-10-09"
@@ -2998,7 +2998,7 @@
    "ko": "text",
    "publisher": "The Indie Stone",
    "major": false,
-   "reviews": 381633,
+   "reviews": 381749,
    "added": "2026-10-26",
    "sortedBy": "manual",
    "release": "2013-11-08"
@@ -3043,7 +3043,7 @@
    "ko": "none",
    "publisher": "Avalanche Studios",
    "major": false,
-   "reviews": 173240,
+   "reviews": 173285,
    "added": "2026-10-26",
    "sortedBy": "manual",
    "release": "2017-02-16"
@@ -3067,7 +3067,7 @@
    "ko": "text",
    "publisher": "Crytek",
    "major": false,
-   "reviews": 216772,
+   "reviews": 216788,
    "added": "2026-10-26",
    "sortedBy": "manual",
    "release": "2019-08-27"
@@ -3113,7 +3113,7 @@
    "ko": "text",
    "publisher": "Duoyi Games",
    "major": false,
-   "reviews": 88870,
+   "reviews": 88876,
    "added": "2026-10-26",
    "sortedBy": "manual",
    "release": "2021-11-17"
@@ -3136,7 +3136,7 @@
    "ko": "text",
    "publisher": "Miju Games",
    "major": false,
-   "reviews": 70807,
+   "reviews": 70846,
    "added": "2026-10-26",
    "sortedBy": "manual",
    "release": "2024-04-10",
@@ -3160,7 +3160,7 @@
    "ko": "audio",
    "publisher": "Pine Studio",
    "major": false,
-   "reviews": 16713,
+   "reviews": 16714,
    "added": "2026-10-26",
    "sortedBy": "manual",
    "release": "2021-10-19"
@@ -3183,7 +3183,7 @@
    "ko": "text",
    "publisher": "Teneke Kafalar",
    "major": false,
-   "reviews": 5319,
+   "reviews": 5320,
    "added": "2026-10-26",
    "sortedBy": "manual",
    "release": "2025-11-22"
@@ -3205,7 +3205,7 @@
    "ko": "audio",
    "publisher": "Xbox Game Studios",
    "major": true,
-   "reviews": 73852,
+   "reviews": 73878,
    "added": "2026-10-26",
    "sortedBy": "manual",
    "release": "2021-10-28"
@@ -3228,7 +3228,7 @@
    "ko": "audio",
    "publisher": "Activision",
    "major": true,
-   "reviews": 44414,
+   "reviews": 44424,
    "added": "2026-10-26",
    "sortedBy": "manual",
    "release": "2023-03-08"
@@ -3250,7 +3250,7 @@
    "ko": "text",
    "publisher": "Sloclap",
    "major": false,
-   "reviews": 43770,
+   "reviews": 43796,
    "added": "2026-10-26",
    "sortedBy": "manual",
    "release": "2025-06-19",
@@ -3274,7 +3274,7 @@
    "ko": "audio",
    "publisher": "Triiodide Studios",
    "major": false,
-   "reviews": 44310,
+   "reviews": 44327,
    "added": "2026-10-26",
    "sortedBy": "manual",
    "release": "2022-10-18"
@@ -3297,7 +3297,7 @@
    "ko": "text",
    "publisher": "PlayStation Publishing LLC",
    "major": true,
-   "reviews": 67343,
+   "reviews": 67410,
    "added": "2026-10-26",
    "sortedBy": "manual",
    "release": "2024-05-16"
@@ -3319,7 +3319,7 @@
    "ko": "text",
    "publisher": "GIANTS Software",
    "major": false,
-   "reviews": 42854,
+   "reviews": 42887,
    "added": "2026-10-26",
    "sortedBy": "manual",
    "release": "2024-11-12"
@@ -3341,7 +3341,7 @@
    "ko": "text",
    "publisher": "Mudtek",
    "major": false,
-   "reviews": 3167,
+   "reviews": 3173,
    "added": "2026-10-26",
    "sortedBy": "manual",
    "release": "2026-09-15"
@@ -3364,7 +3364,7 @@
    "ko": "text",
    "publisher": "Dreland Enterprises",
    "major": false,
-   "reviews": 6447,
+   "reviews": 6455,
    "added": "2026-10-26",
    "sortedBy": "manual",
    "release": "2023-11-30"
@@ -3409,7 +3409,7 @@
    "ko": "audio",
    "publisher": "Blizzard Entertainment, Inc.",
    "major": true,
-   "reviews": 7335,
+   "reviews": 7336,
    "added": "2026-10-26",
    "sortedBy": "manual",
    "release": "2026-02-11"
@@ -3432,7 +3432,7 @@
    "ko": "text",
    "publisher": "FromSoftware, Inc.",
    "major": true,
-   "reviews": 131047,
+   "reviews": 131060,
    "added": "2026-10-26",
    "sortedBy": "manual",
    "release": "2025-05-29"
@@ -3454,7 +3454,7 @@
    "ko": "none",
    "publisher": "Electronic Arts",
    "major": true,
-   "reviews": 27686,
+   "reviews": 27707,
    "added": "2026-10-26",
    "sortedBy": "manual",
    "release": "2025-05-30"
@@ -3477,7 +3477,7 @@
    "ko": "text",
    "publisher": "Fireshine Games",
    "major": false,
-   "reviews": 37561,
+   "reviews": 37610,
    "added": "2026-10-26",
    "sortedBy": "manual",
    "release": "2026-04-28"
@@ -3500,7 +3500,7 @@
    "ko": "text",
    "publisher": "Rockstar Games",
    "major": true,
-   "reviews": 243271,
+   "reviews": 243622,
    "added": "2026-10-26",
    "sortedBy": "manual",
    "release": "2025-03-04"
@@ -3522,7 +3522,7 @@
    "ko": "text",
    "publisher": "Off by One Games",
    "major": false,
-   "reviews": 1324,
+   "reviews": 1341,
    "added": "2026-10-26",
    "sortedBy": "manual",
    "release": "2026-10-13",
@@ -3547,7 +3547,7 @@
    "ko": "text",
    "publisher": "Featherweight Games",
    "major": false,
-   "reviews": 1631,
+   "reviews": 1644,
    "added": "2026-10-26",
    "sortedBy": "manual",
    "release": "2026-10-15",
@@ -3571,7 +3571,7 @@
    "ko": "text",
    "publisher": "Maracas Studio",
    "major": false,
-   "reviews": 9785,
+   "reviews": 9802,
    "added": "2026-10-26",
    "sortedBy": "manual",
    "release": "2026-07-09"
@@ -3593,7 +3593,7 @@
    "ko": "text",
    "publisher": "Dumb Ways to Die",
    "major": false,
-   "reviews": 668,
+   "reviews": 676,
    "added": "2026-10-26",
    "sortedBy": "manual",
    "release": "2026-09-10",
@@ -3619,7 +3619,7 @@
    "ko": "none",
    "publisher": "MicroProse Software",
    "major": false,
-   "reviews": 22844,
+   "reviews": 22848,
    "added": "2026-11-19",
    "sortedBy": "manual"
   },
@@ -3667,7 +3667,7 @@
    "ko": "none",
    "publisher": "Bohemia Interactive",
    "major": false,
-   "reviews": 392019,
+   "reviews": 392079,
    "added": "2026-11-19",
    "sortedBy": "manual",
    "finalPrice": 26550,
@@ -3691,7 +3691,7 @@
    "ko": "text",
    "publisher": "SCS Software",
    "major": false,
-   "reviews": 800448,
+   "reviews": 800567,
    "added": "2026-11-19",
    "sortedBy": "manual"
   },
@@ -3715,7 +3715,7 @@
    "ko": "text",
    "publisher": "Techland",
    "major": false,
-   "reviews": 383373,
+   "reviews": 383413,
    "added": "2026-11-19",
    "sortedBy": "manual"
   },
@@ -3738,7 +3738,7 @@
    "ko": "audio",
    "publisher": "Hello Games",
    "major": false,
-   "reviews": 324684,
+   "reviews": 324725,
    "added": "2026-11-19",
    "sortedBy": "manual"
   },
@@ -3762,7 +3762,7 @@
    "ko": "none",
    "publisher": "Torn Banner Studios",
    "major": false,
-   "reviews": 18546,
+   "reviews": 18557,
    "added": "2026-11-19",
    "sortedBy": "manual"
   },
@@ -3785,7 +3785,7 @@
    "ko": "text",
    "publisher": "FromSoftware, Inc.",
    "major": true,
-   "reviews": 281069,
+   "reviews": 281124,
    "added": "2026-11-19",
    "sortedBy": "manual",
    "finalPrice": 24900,
@@ -3833,7 +3833,7 @@
    "ko": "text",
    "publisher": "CAPCOM Co., Ltd.",
    "major": true,
-   "reviews": 323932,
+   "reviews": 323970,
    "added": "2026-11-19",
    "sortedBy": "manual",
    "finalPrice": 9570,
@@ -3857,7 +3857,7 @@
    "ko": "text",
    "publisher": "Ninja Kiwi",
    "major": false,
-   "reviews": 356347,
+   "reviews": 356502,
    "added": "2026-11-19",
    "sortedBy": "manual",
    "finalPrice": 2900,
@@ -3882,7 +3882,7 @@
    "ko": "text",
    "publisher": "VOID Interactive",
    "major": false,
-   "reviews": 271234,
+   "reviews": 271362,
    "added": "2026-11-19",
    "sortedBy": "manual"
   },
@@ -3905,7 +3905,7 @@
    "ko": "text",
    "publisher": "Rockstar Games",
    "major": true,
-   "reviews": 888170,
+   "reviews": 888954,
    "added": "2026-11-19",
    "sortedBy": "manual",
    "finalPrice": 18250,
@@ -3930,7 +3930,7 @@
    "ko": "text",
    "publisher": "Newnight ",
    "major": false,
-   "reviews": 290953,
+   "reviews": 291000,
    "added": "2026-11-19",
    "sortedBy": "manual"
   },
@@ -3954,7 +3954,7 @@
    "ko": "text",
    "publisher": "Panic",
    "major": false,
-   "reviews": 55222,
+   "reviews": 55298,
    "added": "2026-11-19",
    "sortedBy": "manual"
   },
@@ -3976,7 +3976,7 @@
    "ko": "text",
    "publisher": "FRAME BREAK",
    "major": false,
-   "reviews": 5655,
+   "reviews": 5672,
    "added": "2026-11-19",
    "sortedBy": "manual"
   },
@@ -3999,7 +3999,7 @@
    "ko": "text",
    "publisher": "Three Friends",
    "major": false,
-   "reviews": 5316,
+   "reviews": 5319,
    "added": "2026-11-19",
    "sortedBy": "manual"
   },
@@ -4022,7 +4022,7 @@
    "ko": "text",
    "publisher": "Xbox Game Studios",
    "major": true,
-   "reviews": 11819,
+   "reviews": 11869,
    "added": "2026-11-19",
    "sortedBy": "manual"
   },
@@ -4044,7 +4044,7 @@
    "ko": "text",
    "publisher": "Mob Entertainment",
    "major": false,
-   "reviews": 3046,
+   "reviews": 3050,
    "added": "2026-11-19",
    "sortedBy": "manual"
   },
@@ -4066,7 +4066,7 @@
    "ko": "none",
    "publisher": "Paramount Games",
    "major": false,
-   "reviews": 4128,
+   "reviews": 4130,
    "added": "2026-11-19",
    "sortedBy": "manual"
   },
@@ -4089,7 +4089,7 @@
    "ko": "text",
    "publisher": "TEAM HORAY",
    "major": false,
-   "reviews": 13912,
+   "reviews": 13922,
    "added": "2026-11-19",
    "sortedBy": "manual"
   },
@@ -4112,7 +4112,7 @@
    "ko": "text",
    "publisher": "Nacon",
    "major": false,
-   "reviews": 3462,
+   "reviews": 3466,
    "added": "2026-11-19",
    "sortedBy": "manual"
   },
@@ -4134,7 +4134,7 @@
    "ko": "audio",
    "publisher": "Electronic Arts",
    "major": true,
-   "reviews": 307223,
+   "reviews": 307341,
    "added": "2026-11-19",
    "sortedBy": "manual"
   },
@@ -4157,7 +4157,7 @@
    "ko": "none",
    "publisher": "TVGS",
    "major": false,
-   "reviews": 296442,
+   "reviews": 296512,
    "added": "2026-11-19",
    "sortedBy": "manual"
   },
@@ -4179,7 +4179,7 @@
    "ko": "text",
    "publisher": "IllFonic Publishing",
    "major": false,
-   "reviews": 15857,
+   "reviews": 15864,
    "added": "2026-11-19",
    "sortedBy": "manual"
   },
@@ -4202,7 +4202,7 @@
    "ko": "text",
    "publisher": "Skystone Games",
    "major": false,
-   "reviews": 17078,
+   "reviews": 17084,
    "added": "2026-11-19",
    "sortedBy": "manual"
   },
@@ -4225,7 +4225,7 @@
    "ko": "text",
    "publisher": "Daybreak Game Company",
    "major": false,
-   "reviews": 3910,
+   "reviews": 3912,
    "added": "2026-11-19",
    "sortedBy": "manual"
   },
@@ -4248,7 +4248,7 @@
    "ko": "text",
    "publisher": "Supernova Studios LLC",
    "major": false,
-   "reviews": 3659,
+   "reviews": 3668,
    "added": "2026-11-19",
    "sortedBy": "manual"
   },
@@ -4271,7 +4271,7 @@
    "ko": "none",
    "publisher": "Kwalee",
    "major": false,
-   "reviews": 14779,
+   "reviews": 14795,
    "added": "2026-11-19",
    "sortedBy": "manual"
   },
@@ -4294,7 +4294,7 @@
    "ko": "none",
    "publisher": "Rayll Studios",
    "major": false,
-   "reviews": 8822,
+   "reviews": 8830,
    "added": "2026-11-19",
    "sortedBy": "manual"
   },
@@ -4317,7 +4317,7 @@
    "ko": "text",
    "publisher": "Rafoli",
    "major": false,
-   "reviews": 4054,
+   "reviews": 4085,
    "added": "2026-11-19",
    "sortedBy": "manual"
   },
@@ -4340,7 +4340,7 @@
    "ko": "text",
    "publisher": "BunnyHop",
    "major": false,
-   "reviews": 4205,
+   "reviews": 4210,
    "added": "2026-11-19",
    "sortedBy": "manual"
   },
@@ -4363,7 +4363,7 @@
    "ko": "text",
    "publisher": "DragDrop Games",
    "major": false,
-   "reviews": 18253,
+   "reviews": 18368,
    "added": "2026-11-19",
    "sortedBy": "manual"
   },
@@ -4387,7 +4387,7 @@
    "ko": "text",
    "publisher": "2K",
    "major": true,
-   "reviews": 216422,
+   "reviews": 216434,
    "added": "2026-11-20",
    "sortedBy": "manual"
   },
@@ -4409,7 +4409,7 @@
    "ko": "text",
    "publisher": "SCS Software",
    "major": false,
-   "reviews": 170939,
+   "reviews": 170955,
    "added": "2026-11-20",
    "sortedBy": "manual"
   },
@@ -4432,7 +4432,7 @@
    "ko": "none",
    "publisher": "Activision",
    "major": true,
-   "reviews": 159879,
+   "reviews": 159907,
    "added": "2026-11-20",
    "sortedBy": "manual"
   },
@@ -4456,7 +4456,7 @@
    "ko": "text",
    "publisher": "Offworld",
    "major": false,
-   "reviews": 183197,
+   "reviews": 183211,
    "added": "2026-11-20",
    "sortedBy": "manual"
   },
@@ -4480,7 +4480,7 @@
    "ko": "text",
    "publisher": "Larian Studios",
    "major": false,
-   "reviews": 182520,
+   "reviews": 182557,
    "added": "2026-11-20",
    "sortedBy": "manual"
   },
@@ -4503,7 +4503,7 @@
    "ko": "text",
    "publisher": "Coffee Stain Publishing",
    "major": false,
-   "reviews": 240151,
+   "reviews": 240198,
    "added": "2026-11-20",
    "sortedBy": "manual",
    "finalPrice": 29400,
@@ -4529,7 +4529,7 @@
    "ko": "text",
    "publisher": "Techland",
    "major": false,
-   "reviews": 167769,
+   "reviews": 167784,
    "added": "2026-11-20",
    "sortedBy": "manual"
   },
@@ -4552,7 +4552,7 @@
    "ko": "text",
    "publisher": "Ubisoft",
    "major": true,
-   "reviews": 175559,
+   "reviews": 175599,
    "added": "2026-11-20",
    "sortedBy": "manual"
   },
@@ -4574,7 +4574,7 @@
    "ko": "audio",
    "publisher": "Xbox Game Studios",
    "major": true,
-   "reviews": 161732,
+   "reviews": 161762,
    "added": "2026-11-20",
    "sortedBy": "manual"
   },
@@ -4597,7 +4597,7 @@
    "ko": "none",
    "publisher": "Xbox Game Studios",
    "major": true,
-   "reviews": 241896,
+   "reviews": 241926,
    "added": "2026-11-20",
    "sortedBy": "manual"
   },
@@ -4620,7 +4620,7 @@
    "ko": "audio",
    "publisher": "Bungie",
    "major": false,
-   "reviews": 140042,
+   "reviews": 140047,
    "added": "2026-11-20",
    "sortedBy": "manual"
   },
@@ -4643,7 +4643,7 @@
    "ko": "none",
    "publisher": "Tuxedo Labs",
    "major": false,
-   "reviews": 129722,
+   "reviews": 129755,
    "added": "2026-11-20",
    "sortedBy": "manual"
   },
@@ -4666,7 +4666,7 @@
    "ko": "none",
    "publisher": "Crytivo",
    "major": false,
-   "reviews": 2217,
+   "reviews": 2218,
    "added": "2026-11-20",
    "sortedBy": "manual"
   },
@@ -4690,7 +4690,7 @@
    "ko": "audio",
    "publisher": "NetEase Games ",
    "major": false,
-   "reviews": 198182,
+   "reviews": 198183,
    "added": "2026-11-20",
    "sortedBy": "manual"
   },
@@ -4713,7 +4713,7 @@
    "ko": "text",
    "publisher": "Electronic Arts",
    "major": true,
-   "reviews": 238912,
+   "reviews": 238946,
    "added": "2026-11-20",
    "sortedBy": "manual"
   },
@@ -4736,7 +4736,7 @@
    "ko": "none",
    "publisher": "Electronic Arts",
    "major": true,
-   "reviews": 204843,
+   "reviews": 204932,
    "added": "2026-11-20",
    "sortedBy": "manual"
   },
@@ -4759,7 +4759,7 @@
    "ko": "text",
    "publisher": "Electronic Arts",
    "major": true,
-   "reviews": 260791,
+   "reviews": 260803,
    "added": "2026-11-20",
    "sortedBy": "manual"
   },
@@ -4782,7 +4782,7 @@
    "ko": "audio",
    "publisher": "Xbox Game Studios",
    "major": true,
-   "reviews": 264510,
+   "reviews": 264587,
    "added": "2026-11-20",
    "sortedBy": "manual"
   },
@@ -4805,7 +4805,7 @@
    "ko": "text",
    "publisher": "Focus Entertainment",
    "major": false,
-   "reviews": 178356,
+   "reviews": 178454,
    "added": "2026-11-20",
    "sortedBy": "manual"
   },
@@ -4828,7 +4828,7 @@
    "ko": "text",
    "publisher": "Prideful Sloth",
    "major": false,
-   "reviews": 2684,
+   "reviews": 2685,
    "added": "2026-11-20",
    "sortedBy": "manual",
    "finalPrice": 24000,
@@ -4853,7 +4853,7 @@
    "ko": "text",
    "publisher": "Indoor Astronaut",
    "major": false,
-   "reviews": 2097,
+   "reviews": 2098,
    "added": "2026-11-20",
    "sortedBy": "manual"
   },
@@ -4876,7 +4876,7 @@
    "ko": "text",
    "publisher": "Indie Devil",
    "major": false,
-   "reviews": 2301,
+   "reviews": 2315,
    "added": "2026-11-20",
    "sortedBy": "manual"
   },
@@ -4899,7 +4899,7 @@
    "ko": "text",
    "publisher": "Veewo Games",
    "major": false,
-   "reviews": 2455,
+   "reviews": 2457,
    "added": "2026-11-20",
    "sortedBy": "manual",
    "finalPrice": 17200,
@@ -4924,7 +4924,7 @@
    "ko": "none",
    "publisher": "Aspyr Media",
    "major": false,
-   "reviews": 2309,
+   "reviews": 2312,
    "added": "2026-11-20",
    "sortedBy": "manual"
   },
@@ -4946,7 +4946,7 @@
    "ko": "text",
    "publisher": "astragon Entertainment",
    "major": false,
-   "reviews": 2142,
+   "reviews": 2145,
    "added": "2026-11-20",
    "sortedBy": "manual"
   },
@@ -4969,7 +4969,7 @@
    "ko": "text",
    "publisher": "Envar Publishing",
    "major": false,
-   "reviews": 2107,
+   "reviews": 2108,
    "added": "2026-11-20",
    "sortedBy": "manual"
   },
@@ -4992,7 +4992,7 @@
    "ko": "text",
    "publisher": "Bonus Stage Publishing",
    "major": false,
-   "reviews": 1679,
+   "reviews": 1685,
    "added": "2026-11-20",
    "sortedBy": "manual"
   },
@@ -5014,7 +5014,7 @@
    "ko": "text",
    "publisher": "Mega Crit",
    "major": false,
-   "reviews": 244117,
+   "reviews": 244264,
    "added": "2026-11-20",
    "sortedBy": "manual"
   },
@@ -5060,7 +5060,7 @@
    "ko": "text",
    "publisher": "Caikemi",
    "major": false,
-   "reviews": 1371,
+   "reviews": 1373,
    "added": "2026-11-20",
    "sortedBy": "manual"
   },
@@ -5105,7 +5105,7 @@
    "ko": "text",
    "publisher": "PlayWay S.A.",
    "major": false,
-   "reviews": 2112,
+   "reviews": 2113,
    "added": "2026-11-20",
    "sortedBy": "manual"
   },
@@ -5128,7 +5128,7 @@
    "ko": "text",
    "publisher": "The Behemoth",
    "major": false,
-   "reviews": 110656,
+   "reviews": 110676,
    "added": "2026-11-21",
    "sortedBy": "manual"
   },
@@ -5151,7 +5151,7 @@
    "ko": "text",
    "publisher": "Crate Entertainment",
    "major": false,
-   "reviews": 94712,
+   "reviews": 94723,
    "added": "2026-11-21",
    "sortedBy": "manual"
   },
@@ -5174,7 +5174,7 @@
    "ko": "text",
    "publisher": "Ubisoft",
    "major": true,
-   "reviews": 125454,
+   "reviews": 125494,
    "added": "2026-11-21",
    "sortedBy": "manual"
   },
@@ -5197,7 +5197,7 @@
    "ko": "text",
    "publisher": "Tripwire Interactive",
    "major": false,
-   "reviews": 88288,
+   "reviews": 88291,
    "added": "2026-11-21",
    "sortedBy": "manual"
   },
@@ -5220,7 +5220,7 @@
    "ko": "text",
    "publisher": "Ubisoft",
    "major": true,
-   "reviews": 80270,
+   "reviews": 80275,
    "added": "2026-11-21",
    "sortedBy": "manual"
   },
@@ -5243,7 +5243,7 @@
    "ko": "text",
    "publisher": "Ubisoft",
    "major": true,
-   "reviews": 110266,
+   "reviews": 110287,
    "added": "2026-11-21",
    "sortedBy": "manual"
   },
@@ -5265,7 +5265,7 @@
    "ko": "text",
    "publisher": "System Era Softworks",
    "major": false,
-   "reviews": 119722,
+   "reviews": 119724,
    "added": "2026-11-21",
    "sortedBy": "manual"
   },
@@ -5289,7 +5289,7 @@
    "ko": "audio",
    "publisher": "2K",
    "major": true,
-   "reviews": 128622,
+   "reviews": 128631,
    "added": "2026-11-21",
    "sortedBy": "manual"
   },
@@ -5312,7 +5312,7 @@
    "ko": "text",
    "publisher": "Ubisoft",
    "major": true,
-   "reviews": 100385,
+   "reviews": 100428,
    "added": "2026-11-21",
    "sortedBy": "manual"
   },
@@ -5335,7 +5335,7 @@
    "ko": "text",
    "publisher": "Ubisoft",
    "major": true,
-   "reviews": 101788,
+   "reviews": 101809,
    "added": "2026-11-21",
    "sortedBy": "manual"
   },
@@ -5358,7 +5358,7 @@
    "ko": "text",
    "publisher": "Focus Entertainment",
    "major": false,
-   "reviews": 104697,
+   "reviews": 104700,
    "added": "2026-11-21",
    "sortedBy": "manual"
   },
@@ -5380,7 +5380,7 @@
    "ko": "text",
    "publisher": "SEGA",
    "major": true,
-   "reviews": 87968,
+   "reviews": 87970,
    "added": "2026-11-21",
    "sortedBy": "manual"
   },
@@ -5403,7 +5403,7 @@
    "ko": "text",
    "publisher": "CarX Technologies, LLC",
    "major": false,
-   "reviews": 83278,
+   "reviews": 83281,
    "added": "2026-11-21",
    "sortedBy": "manual"
   },
@@ -5425,7 +5425,7 @@
    "ko": "text",
    "publisher": "Creepy Jar",
    "major": false,
-   "reviews": 81937,
+   "reviews": 81991,
    "added": "2026-11-21",
    "sortedBy": "manual"
   },
@@ -5448,7 +5448,7 @@
    "ko": "text",
    "publisher": "Eleventh Hour Games",
    "major": false,
-   "reviews": 107460,
+   "reviews": 107464,
    "added": "2026-11-21",
    "sortedBy": "manual"
   },
@@ -5471,7 +5471,7 @@
    "ko": "text",
    "publisher": "Bethesda Softworks",
    "major": true,
-   "reviews": 79614,
+   "reviews": 79634,
    "added": "2026-11-21",
    "sortedBy": "manual",
    "finalPrice": 8900,
@@ -5495,7 +5495,7 @@
    "ko": "text",
    "publisher": "Red Barrels",
    "major": false,
-   "reviews": 107338,
+   "reviews": 107385,
    "added": "2026-11-21",
    "sortedBy": "manual"
   },
@@ -5518,7 +5518,7 @@
    "ko": "text",
    "publisher": "CAPCOM Co., Ltd.",
    "major": true,
-   "reviews": 82105,
+   "reviews": 82121,
    "added": "2026-11-21",
    "sortedBy": "manual",
    "finalPrice": 9960,
@@ -5543,7 +5543,7 @@
    "ko": "text",
    "publisher": "Unknown Worlds Entertainment",
    "major": false,
-   "reviews": 133084,
+   "reviews": 133292,
    "added": "2026-11-21",
    "sortedBy": "manual"
   },
@@ -5566,7 +5566,7 @@
    "ko": "text",
    "publisher": "Arc Games",
    "major": false,
-   "reviews": 1159,
+   "reviews": 1163,
    "added": "2026-11-21",
    "sortedBy": "manual"
   },
@@ -5589,7 +5589,7 @@
    "ko": "none",
    "publisher": "KONAMI",
    "major": true,
-   "reviews": 1470,
+   "reviews": 1473,
    "added": "2026-11-21",
    "sortedBy": "manual"
   },
@@ -5612,7 +5612,7 @@
    "ko": "text",
    "publisher": "RavenJm",
    "major": false,
-   "reviews": 1663,
+   "reviews": 1665,
    "added": "2026-11-21",
    "sortedBy": "manual"
   },
@@ -5635,9 +5635,11 @@
    "ko": "text",
    "publisher": "CRITICAL REFLEX",
    "major": false,
-   "reviews": 113546,
+   "reviews": 113584,
    "added": "2026-11-21",
-   "sortedBy": "manual"
+   "sortedBy": "manual",
+   "finalPrice": 1700,
+   "discount": 50
   },
   {
    "appid": 2866670,
@@ -5679,7 +5681,7 @@
    "ko": "text",
    "publisher": "Dreland Enterprises",
    "major": false,
-   "reviews": 1303,
+   "reviews": 1307,
    "added": "2026-11-21",
    "sortedBy": "manual"
   },
@@ -5725,7 +5727,7 @@
    "ko": "text",
    "publisher": "Lost Arcade",
    "major": false,
-   "reviews": 963,
+   "reviews": 964,
    "added": "2026-11-21",
    "sortedBy": "manual"
   },
@@ -5747,7 +5749,7 @@
    "ko": "text",
    "publisher": " One More Time",
    "major": false,
-   "reviews": 1323,
+   "reviews": 1326,
    "added": "2026-11-21",
    "sortedBy": "manual"
   },
@@ -5770,7 +5772,7 @@
    "ko": "text",
    "publisher": "Embers",
    "major": false,
-   "reviews": 1145,
+   "reviews": 1147,
    "added": "2026-11-21",
    "sortedBy": "manual",
    "finalPrice": 6670,
@@ -5795,7 +5797,7 @@
    "ko": "none",
    "publisher": "Firevolt",
    "major": false,
-   "reviews": 928,
+   "reviews": 933,
    "added": "2026-11-21",
    "sortedBy": "manual"
   },
@@ -5818,7 +5820,7 @@
    "ko": "text",
    "publisher": "Sineus Games",
    "major": false,
-   "reviews": 1297,
+   "reviews": 1298,
    "added": "2026-11-21",
    "sortedBy": "manual"
   },
@@ -5841,7 +5843,7 @@
    "ko": "text",
    "publisher": "Banana Tiger Studio",
    "major": false,
-   "reviews": 1050,
+   "reviews": 1053,
    "added": "2026-11-21",
    "sortedBy": "manual"
   },
@@ -5864,7 +5866,7 @@
    "ko": "none",
    "publisher": "Banani",
    "major": false,
-   "reviews": 3038,
+   "reviews": 3054,
    "added": "2026-11-21",
    "sortedBy": "manual"
   },
@@ -5887,7 +5889,7 @@
    "ko": "none",
    "publisher": "temkosoft",
    "major": false,
-   "reviews": 8076,
+   "reviews": 8162,
    "added": "2026-11-21",
    "sortedBy": "manual"
   },
@@ -5911,7 +5913,7 @@
    "ko": "text",
    "publisher": "Valve",
    "major": false,
-   "reviews": 58967,
+   "reviews": 58979,
    "added": "2026-11-22",
    "sortedBy": "manual"
   },
@@ -5935,7 +5937,7 @@
    "ko": "none",
    "publisher": "Capcom",
    "major": true,
-   "reviews": 50262,
+   "reviews": 50282,
    "added": "2026-11-22",
    "sortedBy": "manual",
    "finalPrice": 6200,
@@ -5960,7 +5962,7 @@
    "ko": "none",
    "publisher": "Deep Silver",
    "major": false,
-   "reviews": 57611,
+   "reviews": 57613,
    "added": "2026-11-22",
    "sortedBy": "manual"
   },
@@ -5982,7 +5984,7 @@
    "ko": "none",
    "publisher": "SEGA",
    "major": true,
-   "reviews": 58903,
+   "reviews": 58908,
    "added": "2026-11-22",
    "sortedBy": "manual"
   },
@@ -6006,7 +6008,7 @@
    "ko": "none",
    "publisher": "Capcom",
    "major": true,
-   "reviews": 53011,
+   "reviews": 53036,
    "added": "2026-11-22",
    "sortedBy": "manual",
    "finalPrice": 6200,
@@ -6030,7 +6032,7 @@
    "ko": "none",
    "publisher": "Relic Entertainment",
    "major": false,
-   "reviews": 69308,
+   "reviews": 69314,
    "added": "2026-11-22",
    "sortedBy": "manual"
   },
@@ -6052,7 +6054,7 @@
    "ko": "audio",
    "publisher": "Ndemic Creations",
    "major": false,
-   "reviews": 60745,
+   "reviews": 60759,
    "added": "2026-11-22",
    "sortedBy": "manual"
   },
@@ -6075,7 +6077,7 @@
    "ko": "text",
    "publisher": "Ubisoft",
    "major": true,
-   "reviews": 70458,
+   "reviews": 70485,
    "added": "2026-11-22",
    "sortedBy": "manual"
   },
@@ -6097,7 +6099,7 @@
    "ko": "none",
    "publisher": "Rebellion",
    "major": false,
-   "reviews": 54825,
+   "reviews": 54831,
    "added": "2026-11-22",
    "sortedBy": "manual"
   },
@@ -6119,7 +6121,7 @@
    "ko": "text",
    "publisher": "BANDAI NAMCO Entertainment",
    "major": true,
-   "reviews": 72644,
+   "reviews": 72652,
    "added": "2026-11-22",
    "sortedBy": "manual"
   },
@@ -6142,7 +6144,7 @@
    "ko": "text",
    "publisher": "Ubisoft",
    "major": true,
-   "reviews": 77564,
+   "reviews": 77570,
    "added": "2026-11-22",
    "sortedBy": "manual",
    "finalPrice": 6600,
@@ -6167,7 +6169,7 @@
    "ko": "text",
    "publisher": "BANDAI NAMCO Entertainment",
    "major": true,
-   "reviews": 68445,
+   "reviews": 68452,
    "added": "2026-11-22",
    "sortedBy": "manual"
   },
@@ -6189,7 +6191,7 @@
    "ko": "text",
    "publisher": "Shiro Games",
    "major": false,
-   "reviews": 54758,
+   "reviews": 54761,
    "added": "2026-11-22",
    "sortedBy": "manual",
    "finalPrice": 10500,
@@ -6213,7 +6215,7 @@
    "ko": "none",
    "publisher": "Secret Mode",
    "major": false,
-   "reviews": 59766,
+   "reviews": 59775,
    "added": "2026-11-22",
    "sortedBy": "manual"
   },
@@ -6236,7 +6238,7 @@
    "ko": "text",
    "publisher": "Daedalic Entertainment",
    "major": false,
-   "reviews": 63808,
+   "reviews": 63860,
    "added": "2026-11-22",
    "sortedBy": "manual",
    "finalPrice": 18250,
@@ -6261,7 +6263,7 @@
    "ko": "text",
    "publisher": "Bandai Namco Entertainment",
    "major": true,
-   "reviews": 55425,
+   "reviews": 55430,
    "added": "2026-11-22",
    "sortedBy": "manual"
   },
@@ -6283,7 +6285,7 @@
    "ko": "audio",
    "publisher": "SEGA",
    "major": true,
-   "reviews": 72868,
+   "reviews": 72871,
    "added": "2026-11-22",
    "sortedBy": "manual"
   },
@@ -6306,7 +6308,7 @@
    "ko": "text",
    "publisher": "Warner Bros. Games",
    "major": false,
-   "reviews": 55529,
+   "reviews": 55538,
    "added": "2026-11-22",
    "sortedBy": "manual",
    "finalPrice": 6880,
@@ -6330,7 +6332,7 @@
    "ko": "text",
    "publisher": "RocketWerkz",
    "major": false,
-   "reviews": 57390,
+   "reviews": 57415,
    "added": "2026-11-22",
    "sortedBy": "manual"
   },
@@ -6353,7 +6355,7 @@
    "ko": "text",
    "publisher": "Electronic Arts",
    "major": true,
-   "reviews": 70464,
+   "reviews": 70496,
    "added": "2026-11-22",
    "sortedBy": "manual"
   },
@@ -6376,7 +6378,7 @@
    "ko": "text",
    "publisher": "Starbreeze Entertainment",
    "major": false,
-   "reviews": 51654,
+   "reviews": 51668,
    "added": "2026-11-22",
    "sortedBy": "manual"
   },
@@ -6398,7 +6400,7 @@
    "ko": "text",
    "publisher": "Straight Back Games",
    "major": false,
-   "reviews": 69206,
+   "reviews": 69214,
    "added": "2026-11-22",
    "sortedBy": "manual"
   },
@@ -6421,7 +6423,7 @@
    "ko": "audio",
    "publisher": "2K",
    "major": true,
-   "reviews": 59952,
+   "reviews": 59967,
    "added": "2026-11-22",
    "sortedBy": "manual"
   },
@@ -6444,7 +6446,7 @@
    "ko": "text",
    "publisher": "CAPCOM Co., Ltd.",
    "major": true,
-   "reviews": 52454,
+   "reviews": 52475,
    "added": "2026-11-22",
    "sortedBy": "manual",
    "finalPrice": 22400,
@@ -6469,7 +6471,7 @@
    "ko": "text",
    "publisher": "Moon Studios GmbH",
    "major": false,
-   "reviews": 67909,
+   "reviews": 67939,
    "added": "2026-11-22",
    "sortedBy": "manual",
    "finalPrice": 29400,
@@ -6493,7 +6495,7 @@
    "ko": "text",
    "publisher": "Bandai Namco Entertainment",
    "major": true,
-   "reviews": 50972,
+   "reviews": 50982,
    "added": "2026-11-22",
    "sortedBy": "manual"
   },
@@ -6516,7 +6518,7 @@
    "ko": "text",
    "publisher": "FromSoftware, Inc.",
    "major": true,
-   "reviews": 67570,
+   "reviews": 67577,
    "added": "2026-11-22",
    "sortedBy": "manual"
   },
@@ -6539,7 +6541,7 @@
    "ko": "audio",
    "publisher": "Blizzard Entertainment, Inc.",
    "major": true,
-   "reviews": 62776,
+   "reviews": 62815,
    "added": "2026-11-22",
    "sortedBy": "manual"
   },
@@ -6561,7 +6563,7 @@
    "ko": "none",
    "publisher": "astragon Entertainment",
    "major": false,
-   "reviews": 851,
+   "reviews": 853,
    "added": "2026-11-22",
    "sortedBy": "manual"
   },
@@ -6584,7 +6586,7 @@
    "ko": "none",
    "publisher": "Ninja Kiwi",
    "major": false,
-   "reviews": 594,
+   "reviews": 597,
    "added": "2026-11-22",
    "sortedBy": "manual"
   },
@@ -6607,7 +6609,7 @@
    "ko": "audio",
    "publisher": "Xbox Game Studios",
    "major": true,
-   "reviews": 13701,
+   "reviews": 13706,
    "added": "2026-11-22",
    "sortedBy": "manual"
   },
@@ -6630,7 +6632,7 @@
    "ko": "text",
    "publisher": "Techland",
    "major": false,
-   "reviews": 62462,
+   "reviews": 62472,
    "added": "2026-11-22",
    "sortedBy": "manual"
   },
@@ -6676,7 +6678,7 @@
    "ko": "text",
    "publisher": "tinyBuild",
    "major": false,
-   "reviews": 639,
+   "reviews": 640,
    "added": "2026-11-22",
    "sortedBy": "manual"
   },
@@ -6767,7 +6769,7 @@
    "ko": "text",
    "publisher": "Devotion Interactive",
    "major": false,
-   "reviews": 645,
+   "reviews": 648,
    "added": "2026-11-22",
    "sortedBy": "manual"
   },
@@ -6812,7 +6814,7 @@
    "ko": "none",
    "publisher": "Twisted Corridor👻",
    "major": false,
-   "reviews": 866,
+   "reviews": 869,
    "added": "2026-11-22",
    "sortedBy": "manual"
   },
@@ -6835,7 +6837,7 @@
    "ko": "text",
    "publisher": "REAL PLAYERS",
    "major": false,
-   "reviews": 741,
+   "reviews": 744,
    "added": "2026-11-22",
    "sortedBy": "manual"
   },
@@ -6857,7 +6859,7 @@
    "ko": "text",
    "publisher": "MAY19 STUDIO",
    "major": false,
-   "reviews": 618,
+   "reviews": 620,
    "added": "2026-11-22",
    "sortedBy": "manual"
   },
@@ -6880,7 +6882,7 @@
    "ko": "text",
    "publisher": "Games Together",
    "major": false,
-   "reviews": 799,
+   "reviews": 804,
    "added": "2026-11-22",
    "sortedBy": "manual",
    "finalPrice": 3270,
@@ -6905,7 +6907,7 @@
    "ko": "text",
    "publisher": "Games Together",
    "major": false,
-   "reviews": 584,
+   "reviews": 587,
    "added": "2026-11-22",
    "sortedBy": "manual"
   },
@@ -6928,7 +6930,7 @@
    "ko": "text",
    "publisher": "2P Games",
    "major": false,
-   "reviews": 5158,
+   "reviews": 5194,
    "added": "2026-11-22",
    "sortedBy": "manual"
   },
@@ -6951,7 +6953,7 @@
    "ko": "none",
    "publisher": "Tripwire Interactive",
    "major": false,
-   "reviews": 40263,
+   "reviews": 40264,
    "added": "2026-11-23",
    "sortedBy": "manual"
   },
@@ -6973,7 +6975,7 @@
    "ko": "none",
    "publisher": "Activision",
    "major": true,
-   "reviews": 46140,
+   "reviews": 46148,
    "added": "2026-11-23",
    "sortedBy": "manual"
   },
@@ -6995,7 +6997,7 @@
    "ko": "none",
    "publisher": "Activision",
    "major": true,
-   "reviews": 36220,
+   "reviews": 36222,
    "added": "2026-11-23",
    "sortedBy": "manual"
   },
@@ -7018,7 +7020,7 @@
    "ko": "text",
    "publisher": "Panic Art Studios Ltd",
    "major": false,
-   "reviews": 37073,
+   "reviews": 37075,
    "added": "2026-11-23",
    "sortedBy": "manual"
   },
@@ -7041,7 +7043,7 @@
    "ko": "text",
    "publisher": "Spiderling Studios",
    "major": false,
-   "reviews": 48262,
+   "reviews": 48266,
    "added": "2026-11-23",
    "sortedBy": "manual"
   },
@@ -7087,7 +7089,7 @@
    "ko": "none",
    "publisher": "Ubisoft Entertainment",
    "major": true,
-   "reviews": 42242,
+   "reviews": 42249,
    "added": "2026-11-23",
    "sortedBy": "manual",
    "finalPrice": 4400,
@@ -7111,7 +7113,7 @@
    "ko": "text",
    "publisher": "Activision",
    "major": true,
-   "reviews": 34424,
+   "reviews": 34440,
    "added": "2026-11-23",
    "sortedBy": "manual"
   },
@@ -7133,7 +7135,7 @@
    "ko": "text",
    "publisher": "Bandai Namco Entertainment",
    "major": true,
-   "reviews": 47089,
+   "reviews": 47093,
    "added": "2026-11-23",
    "sortedBy": "manual"
   },
@@ -7156,7 +7158,7 @@
    "ko": "text",
    "publisher": "Flashbulb",
    "major": false,
-   "reviews": 34988,
+   "reviews": 35005,
    "added": "2026-11-23",
    "sortedBy": "manual"
   },
@@ -7179,7 +7181,7 @@
    "ko": "text",
    "publisher": "Doborog Games",
    "major": false,
-   "reviews": 37193,
+   "reviews": 37203,
    "added": "2026-11-23",
    "sortedBy": "manual"
   },
@@ -7202,7 +7204,7 @@
    "ko": "none",
    "publisher": "Arc Games",
    "major": false,
-   "reviews": 47723,
+   "reviews": 47724,
    "added": "2026-11-23",
    "sortedBy": "manual"
   },
@@ -7224,7 +7226,7 @@
    "ko": "text",
    "publisher": "Bandai Namco Entertainment",
    "major": true,
-   "reviews": 42634,
+   "reviews": 42635,
    "added": "2026-11-23",
    "sortedBy": "manual"
   },
@@ -7247,7 +7249,7 @@
    "ko": "text",
    "publisher": "Bandai Namco Entertainment",
    "major": true,
-   "reviews": 46703,
+   "reviews": 46704,
    "added": "2026-11-23",
    "sortedBy": "manual"
   },
@@ -7269,7 +7271,7 @@
    "ko": "text",
    "publisher": "Xbox Game Studios",
    "major": true,
-   "reviews": 37523,
+   "reviews": 37527,
    "added": "2026-11-23",
    "sortedBy": "manual"
   },
@@ -7291,7 +7293,7 @@
    "ko": "text",
    "publisher": "Excalibur Games",
    "major": false,
-   "reviews": 41924,
+   "reviews": 41929,
    "added": "2026-11-23",
    "sortedBy": "manual"
   },
@@ -7314,7 +7316,7 @@
    "ko": "text",
    "publisher": "Toplitz Productions",
    "major": false,
-   "reviews": 43885,
+   "reviews": 43903,
    "added": "2026-11-23",
    "sortedBy": "manual",
    "finalPrice": 13950,
@@ -7339,7 +7341,7 @@
    "ko": "text",
    "publisher": "RubberBandGames",
    "major": false,
-   "reviews": 34205,
+   "reviews": 34219,
    "added": "2026-11-23",
    "sortedBy": "manual"
   },
@@ -7385,7 +7387,7 @@
    "ko": "text",
    "publisher": "Arc Games",
    "major": false,
-   "reviews": 47340,
+   "reviews": 47341,
    "added": "2026-11-23",
    "sortedBy": "manual"
   },
@@ -7409,7 +7411,7 @@
    "ko": "text",
    "publisher": "KOEI TECMO GAMES CO., LTD.",
    "major": true,
-   "reviews": 34164,
+   "reviews": 34168,
    "added": "2026-11-23",
    "sortedBy": "manual"
   },
@@ -7432,7 +7434,7 @@
    "ko": "audio",
    "publisher": "Arc System Works",
    "major": false,
-   "reviews": 48206,
+   "reviews": 48208,
    "added": "2026-11-23",
    "sortedBy": "manual"
   },
@@ -7454,7 +7456,7 @@
    "ko": "text",
    "publisher": "Focus Entertainment",
    "major": false,
-   "reviews": 48441,
+   "reviews": 48457,
    "added": "2026-11-23",
    "sortedBy": "manual"
   },
@@ -7478,7 +7480,7 @@
    "ko": "text",
    "publisher": "CI Games",
    "major": false,
-   "reviews": 38909,
+   "reviews": 38918,
    "added": "2026-11-23",
    "sortedBy": "manual"
   },
@@ -7501,7 +7503,7 @@
    "ko": "text",
    "publisher": "Bandai Namco Entertainment",
    "major": true,
-   "reviews": 48615,
+   "reviews": 48629,
    "added": "2026-11-23",
    "sortedBy": "manual"
   },
@@ -7523,7 +7525,7 @@
    "ko": "text",
    "publisher": "Electronic Arts",
    "major": true,
-   "reviews": 50912,
+   "reviews": 50934,
    "added": "2026-11-23",
    "sortedBy": "manual"
   },
@@ -7546,7 +7548,7 @@
    "ko": "none",
    "publisher": "Owlcat Games",
    "major": false,
-   "reviews": 35517,
+   "reviews": 35532,
    "added": "2026-11-23",
    "sortedBy": "manual"
   },
@@ -7568,7 +7570,7 @@
    "ko": "text",
    "publisher": "Ubisoft",
    "major": true,
-   "reviews": 46220,
+   "reviews": 46242,
    "added": "2026-11-23",
    "sortedBy": "manual"
   },
@@ -7591,7 +7593,7 @@
    "ko": "text",
    "publisher": "Ubisoft",
    "major": true,
-   "reviews": 37723,
+   "reviews": 37752,
    "added": "2026-11-23",
    "sortedBy": "manual"
   },
@@ -7614,7 +7616,7 @@
    "ko": "none",
    "publisher": "Octopus Panic, Inc.",
    "major": false,
-   "reviews": 615,
+   "reviews": 621,
    "added": "2026-11-23",
    "sortedBy": "manual"
   },
@@ -7636,7 +7638,7 @@
    "ko": "text",
    "publisher": "GKD工作室",
    "major": false,
-   "reviews": 430,
+   "reviews": 442,
    "added": "2026-11-23",
    "sortedBy": "manual",
    "finalPrice": 13020,
@@ -7661,9 +7663,11 @@
    "ko": "text",
    "publisher": "Kraken Express",
    "major": false,
-   "reviews": 50762,
+   "reviews": 50781,
    "added": "2026-11-23",
-   "sortedBy": "manual"
+   "sortedBy": "manual",
+   "finalPrice": 28800,
+   "discount": 10
   },
   {
    "appid": 3065800,
@@ -7684,7 +7688,7 @@
    "ko": "audio",
    "publisher": "Bungie",
    "major": false,
-   "reviews": 46825,
+   "reviews": 46848,
    "added": "2026-11-23",
    "sortedBy": "manual"
   },
@@ -7707,7 +7711,7 @@
    "ko": "text",
    "publisher": "Sokpop Collective",
    "major": false,
-   "reviews": 567,
+   "reviews": 576,
    "added": "2026-11-23",
    "sortedBy": "manual"
   },
@@ -7752,7 +7756,7 @@
    "ko": "text",
    "publisher": "Abylight Studios",
    "major": false,
-   "reviews": 657,
+   "reviews": 661,
    "added": "2026-11-23",
    "sortedBy": "manual"
   },
@@ -7774,7 +7778,7 @@
    "ko": "text",
    "publisher": "Rock Paper Publisher",
    "major": false,
-   "reviews": 406,
+   "reviews": 408,
    "added": "2026-11-23",
    "sortedBy": "manual",
    "finalPrice": 10500,
@@ -7798,7 +7802,7 @@
    "ko": "none",
    "publisher": "Geometa",
    "major": false,
-   "reviews": 421,
+   "reviews": 423,
    "added": "2026-11-23",
    "sortedBy": "manual"
   },
@@ -7865,7 +7869,7 @@
    "ko": "text",
    "publisher": "Pretty Soon",
    "major": false,
-   "reviews": 687,
+   "reviews": 693,
    "added": "2026-11-23",
    "sortedBy": "manual"
   },
@@ -7888,7 +7892,7 @@
    "ko": "text",
    "publisher": "Games Together",
    "major": false,
-   "reviews": 403,
+   "reviews": 405,
    "added": "2026-11-23",
    "sortedBy": "manual",
    "finalPrice": 2720,
@@ -7913,7 +7917,7 @@
    "ko": "text",
    "publisher": "Codename Entertainment Inc.",
    "major": false,
-   "reviews": 632,
+   "reviews": 639,
    "added": "2026-11-23",
    "sortedBy": "manual"
   },
@@ -7936,7 +7940,7 @@
    "ko": "text",
    "publisher": "louidev",
    "major": false,
-   "reviews": 1682,
+   "reviews": 1717,
    "added": "2026-11-23",
    "sortedBy": "manual"
   },
@@ -7959,7 +7963,7 @@
    "ko": "text",
    "publisher": "Pattez Games",
    "major": false,
-   "reviews": 1590,
+   "reviews": 1644,
    "added": "2026-11-23",
    "sortedBy": "manual"
   },
@@ -7982,7 +7986,7 @@
    "ko": "none",
    "publisher": "XD",
    "major": false,
-   "reviews": 33538,
+   "reviews": 33540,
    "added": "2026-11-24",
    "sortedBy": "manual"
   },
@@ -8028,7 +8032,7 @@
    "ko": "text",
    "publisher": "CAPCOM Co., Ltd.",
    "major": true,
-   "reviews": 25792,
+   "reviews": 25795,
    "added": "2026-11-24",
    "sortedBy": "manual",
    "finalPrice": 6200,
@@ -8052,7 +8056,7 @@
    "ko": "none",
    "publisher": "SEGA",
    "major": true,
-   "reviews": 27265,
+   "reviews": 27273,
    "added": "2026-11-24",
    "sortedBy": "manual"
   },
@@ -8075,7 +8079,7 @@
    "ko": "none",
    "publisher": "Deep Silver",
    "major": false,
-   "reviews": 24370,
+   "reviews": 24373,
    "added": "2026-11-24",
    "sortedBy": "manual"
   },
@@ -8098,7 +8102,7 @@
    "ko": "text",
    "publisher": "PlayStation Publishing LLC",
    "major": true,
-   "reviews": 25861,
+   "reviews": 25860,
    "added": "2026-11-24",
    "sortedBy": "manual"
   },
@@ -8121,7 +8125,7 @@
    "ko": "none",
    "publisher": "Evil Tortilla Games",
    "major": false,
-   "reviews": 25920,
+   "reviews": 25925,
    "added": "2026-11-24",
    "sortedBy": "manual"
   },
@@ -8144,7 +8148,7 @@
    "ko": "text",
    "publisher": "Berzerk Studio",
    "major": false,
-   "reviews": 24391,
+   "reviews": 24400,
    "added": "2026-11-24",
    "sortedBy": "manual",
    "finalPrice": 12900,
@@ -8169,7 +8173,7 @@
    "ko": "none",
    "publisher": "Team17",
    "major": false,
-   "reviews": 26846,
+   "reviews": 26859,
    "added": "2026-11-24",
    "sortedBy": "manual"
   },
@@ -8191,7 +8195,7 @@
    "ko": "text",
    "publisher": "Ubisoft",
    "major": true,
-   "reviews": 86776,
+   "reviews": 86779,
    "added": "2026-11-24",
    "sortedBy": "manual",
    "finalPrice": 10200,
@@ -8216,7 +8220,7 @@
    "ko": "text",
    "publisher": "Raw Fury",
    "major": false,
-   "reviews": 33646,
+   "reviews": 33675,
    "added": "2026-11-24",
    "sortedBy": "manual",
    "finalPrice": 4300,
@@ -8243,7 +8247,9 @@
    "major": false,
    "reviews": 29298,
    "added": "2026-11-24",
-   "sortedBy": "manual"
+   "sortedBy": "manual",
+   "finalPrice": 3380,
+   "discount": 87
   },
   {
    "appid": 745920,
@@ -8263,7 +8269,7 @@
    "ko": "text",
    "publisher": "Balor Games",
    "major": false,
-   "reviews": 31289,
+   "reviews": 31288,
    "added": "2026-11-24",
    "sortedBy": "manual"
   },
@@ -8286,7 +8292,7 @@
    "ko": "text",
    "publisher": "Prime Matter",
    "major": false,
-   "reviews": 25046,
+   "reviews": 25047,
    "added": "2026-11-24",
    "sortedBy": "manual"
   },
@@ -8309,7 +8315,7 @@
    "ko": "text",
    "publisher": "Deep Silver",
    "major": false,
-   "reviews": 24722,
+   "reviews": 24741,
    "added": "2026-11-24",
    "sortedBy": "manual"
   },
@@ -8332,7 +8338,7 @@
    "ko": "text",
    "publisher": "Ubisoft",
    "major": true,
-   "reviews": 32607,
+   "reviews": 32620,
    "added": "2026-11-24",
    "sortedBy": "manual"
   },
@@ -8355,7 +8361,7 @@
    "ko": "text",
    "publisher": "Hitchcock Games",
    "major": false,
-   "reviews": 33009,
+   "reviews": 33010,
    "added": "2026-11-24",
    "sortedBy": "manual"
   },
@@ -8377,7 +8383,7 @@
    "ko": "text",
    "publisher": "Rebellion",
    "major": false,
-   "reviews": 25852,
+   "reviews": 25858,
    "added": "2026-11-24",
    "sortedBy": "manual"
   },
@@ -8400,7 +8406,7 @@
    "ko": "text",
    "publisher": "Pathea Games",
    "major": false,
-   "reviews": 24353,
+   "reviews": 24352,
    "added": "2026-11-24",
    "sortedBy": "manual",
    "finalPrice": 13440,
@@ -8425,7 +8431,7 @@
    "ko": "audio",
    "publisher": "Airship Syndicate",
    "major": false,
-   "reviews": 25189,
+   "reviews": 25191,
    "added": "2026-11-24",
    "sortedBy": "manual"
   },
@@ -8448,7 +8454,7 @@
    "ko": "none",
    "publisher": "Offworld",
    "major": false,
-   "reviews": 29870,
+   "reviews": 29885,
    "added": "2026-11-24",
    "sortedBy": "manual",
    "finalPrice": 10560,
@@ -8473,7 +8479,7 @@
    "ko": "none",
    "publisher": "AttritoM7 Productions",
    "major": false,
-   "reviews": 28638,
+   "reviews": 28640,
    "added": "2026-11-24",
    "sortedBy": "manual"
   },
@@ -8496,7 +8502,7 @@
    "ko": "audio",
    "publisher": "Acureus",
    "major": false,
-   "reviews": 31738,
+   "reviews": 31737,
    "added": "2026-11-24",
    "sortedBy": "manual"
   },
@@ -8519,7 +8525,7 @@
    "ko": "text",
    "publisher": "Shiro Games",
    "major": false,
-   "reviews": 32784,
+   "reviews": 32794,
    "added": "2026-11-24",
    "sortedBy": "manual",
    "finalPrice": 10080,
@@ -8543,7 +8549,7 @@
    "ko": "text",
    "publisher": "Slitherine Ltd.",
    "major": false,
-   "reviews": 30745,
+   "reviews": 30773,
    "added": "2026-11-24",
    "sortedBy": "manual"
   },
@@ -8565,7 +8571,7 @@
    "ko": "text",
    "publisher": "Relic Entertainment",
    "major": false,
-   "reviews": 25684,
+   "reviews": 25696,
    "added": "2026-11-24",
    "sortedBy": "manual"
   },
@@ -8636,7 +8642,7 @@
    "ko": "text",
    "publisher": "FLUXJIN",
    "major": false,
-   "reviews": 329,
+   "reviews": 328,
    "added": "2026-11-24",
    "sortedBy": "manual"
   },
@@ -8659,7 +8665,7 @@
    "ko": "text",
    "publisher": "PaperPixel Games",
    "major": false,
-   "reviews": 296,
+   "reviews": 298,
    "added": "2026-11-24",
    "sortedBy": "manual",
    "finalPrice": 10400,
@@ -8683,7 +8689,7 @@
    "ko": "text",
    "publisher": "Devotion Interactive",
    "major": false,
-   "reviews": 320,
+   "reviews": 321,
    "added": "2026-11-24",
    "sortedBy": "manual"
   },
@@ -8752,7 +8758,7 @@
    "ko": "text",
    "publisher": "Loudbox",
    "major": false,
-   "reviews": 350,
+   "reviews": 352,
    "added": "2026-11-24",
    "sortedBy": "manual"
   },
@@ -8774,7 +8780,7 @@
    "ko": "text",
    "publisher": "Mercy Games",
    "major": false,
-   "reviews": 435,
+   "reviews": 439,
    "added": "2026-11-24",
    "sortedBy": "manual"
   },
@@ -8797,7 +8803,7 @@
    "ko": "text",
    "publisher": "Enervo Games",
    "major": false,
-   "reviews": 378,
+   "reviews": 398,
    "added": "2026-11-24",
    "sortedBy": "manual"
   },
@@ -8820,7 +8826,7 @@
    "ko": "none",
    "publisher": "Starbreeze Entertainment",
    "major": false,
-   "reviews": 21975,
+   "reviews": 21979,
    "added": "2026-11-25",
    "sortedBy": "manual",
    "finalPrice": 3530,
@@ -8845,7 +8851,7 @@
    "ko": "none",
    "publisher": "Activision",
    "major": true,
-   "reviews": 22505,
+   "reviews": 22511,
    "added": "2026-11-25",
    "sortedBy": "manual"
   },
@@ -8868,7 +8874,7 @@
    "ko": "none",
    "publisher": "Activision",
    "major": true,
-   "reviews": 23484,
+   "reviews": 23487,
    "added": "2026-11-25",
    "sortedBy": "manual"
   },
@@ -8891,7 +8897,7 @@
    "ko": "none",
    "publisher": "Ubisoft",
    "major": true,
-   "reviews": 19550,
+   "reviews": 19549,
    "added": "2026-11-25",
    "sortedBy": "manual"
   },
@@ -8914,7 +8920,7 @@
    "ko": "text",
    "publisher": "Mossmouth",
    "major": false,
-   "reviews": 19893,
+   "reviews": 19892,
    "added": "2026-11-25",
    "sortedBy": "manual"
   },
@@ -8937,7 +8943,7 @@
    "ko": "text",
    "publisher": "Kalypso Media",
    "major": false,
-   "reviews": 20081,
+   "reviews": 20084,
    "added": "2026-11-25",
    "sortedBy": "manual",
    "finalPrice": 11800,
@@ -8962,7 +8968,7 @@
    "ko": "none",
    "publisher": "Fatshark",
    "major": false,
-   "reviews": 91324,
+   "reviews": 91326,
    "added": "2026-11-25",
    "sortedBy": "manual",
    "finalPrice": 3200,
@@ -8986,7 +8992,7 @@
    "ko": "none",
    "publisher": "Paradox Interactive",
    "major": false,
-   "reviews": 23230,
+   "reviews": 23233,
    "added": "2026-11-25",
    "sortedBy": "manual"
   },
@@ -9009,7 +9015,7 @@
    "ko": "text",
    "publisher": "Square Enix",
    "major": true,
-   "reviews": 46228,
+   "reviews": 46229,
    "added": "2026-11-25",
    "sortedBy": "manual"
   },
@@ -9032,7 +9038,7 @@
    "ko": "text",
    "publisher": "RyseUp Studios",
    "major": false,
-   "reviews": 19392,
+   "reviews": 19393,
    "added": "2026-11-25",
    "sortedBy": "manual"
   },
@@ -9056,7 +9062,7 @@
    "ko": "text",
    "publisher": "EXOR Studios",
    "major": false,
-   "reviews": 22480,
+   "reviews": 22484,
    "added": "2026-11-25",
    "sortedBy": "manual"
   },
@@ -9079,7 +9085,7 @@
    "ko": "none",
    "publisher": "Tactical Adventures",
    "major": false,
-   "reviews": 20083,
+   "reviews": 20084,
    "added": "2026-11-25",
    "sortedBy": "manual"
   },
@@ -9101,7 +9107,7 @@
    "ko": "text",
    "publisher": "Balor Games",
    "major": false,
-   "reviews": 22415,
+   "reviews": 22420,
    "added": "2026-11-25",
    "sortedBy": "manual"
   },
@@ -9124,7 +9130,7 @@
    "ko": "text",
    "publisher": "Pixel Sprout Studios",
    "major": false,
-   "reviews": 22441,
+   "reviews": 22442,
    "added": "2026-11-25",
    "sortedBy": "manual",
    "finalPrice": 8100,
@@ -9149,7 +9155,7 @@
    "ko": "none",
    "publisher": "Gun Interactive",
    "major": false,
-   "reviews": 19989,
+   "reviews": 19992,
    "added": "2026-11-25",
    "sortedBy": "manual"
   },
@@ -9172,7 +9178,7 @@
    "ko": "none",
    "publisher": "Deep Silver",
    "major": false,
-   "reviews": 19418,
+   "reviews": 19416,
    "added": "2026-11-25",
    "sortedBy": "manual"
   },
@@ -9195,7 +9201,7 @@
    "ko": "text",
    "publisher": "Cold Iron Studios",
    "major": false,
-   "reviews": 21819,
+   "reviews": 21821,
    "added": "2026-11-25",
    "sortedBy": "manual"
   },
@@ -9218,7 +9224,7 @@
    "ko": "text",
    "publisher": "Yogscast Games",
    "major": false,
-   "reviews": 19515,
+   "reviews": 19531,
    "added": "2026-11-25",
    "sortedBy": "manual"
   },
@@ -9241,7 +9247,7 @@
    "ko": "text",
    "publisher": "Zapray Games",
    "major": false,
-   "reviews": 22051,
+   "reviews": 22057,
    "added": "2026-11-25",
    "sortedBy": "manual"
   },
@@ -9264,7 +9270,7 @@
    "ko": "text",
    "publisher": "Clock Wizard Games",
    "major": false,
-   "reviews": 19315,
+   "reviews": 19319,
    "added": "2026-11-25",
    "sortedBy": "manual"
   },
@@ -9287,7 +9293,7 @@
    "ko": "audio",
    "publisher": "Activision",
    "major": true,
-   "reviews": 22665,
+   "reviews": 22677,
    "added": "2026-11-25",
    "sortedBy": "manual"
   },
@@ -9310,7 +9316,7 @@
    "ko": "audio",
    "publisher": "Ytopia",
    "major": false,
-   "reviews": 21755,
+   "reviews": 21769,
    "added": "2026-11-25",
    "sortedBy": "manual"
   },
@@ -9356,7 +9362,7 @@
    "ko": "text",
    "publisher": "Roboto Games",
    "major": false,
-   "reviews": 313,
+   "reviews": 315,
    "added": "2026-11-25",
    "sortedBy": "manual"
   },
@@ -9425,7 +9431,7 @@
    "ko": "audio",
    "publisher": "Activision",
    "major": true,
-   "reviews": 22598,
+   "reviews": 22604,
    "added": "2026-11-25",
    "sortedBy": "manual"
   },
@@ -9497,7 +9503,7 @@
    "ko": "text",
    "publisher": "Polden Publishing",
    "major": false,
-   "reviews": 286,
+   "reviews": 287,
    "added": "2026-11-25",
    "sortedBy": "manual"
   },
@@ -9520,7 +9526,7 @@
    "ko": "text",
    "publisher": "ArtDock",
    "major": false,
-   "reviews": 618,
+   "reviews": 621,
    "added": "2026-11-25",
    "sortedBy": "manual"
   },
@@ -9543,7 +9549,7 @@
    "ko": "text",
    "publisher": "Bunnyhop",
    "major": false,
-   "reviews": 414,
+   "reviews": 416,
    "added": "2026-11-25",
    "sortedBy": "manual"
   },
@@ -9590,7 +9596,7 @@
    "ko": "text",
    "publisher": "Parita Games",
    "major": false,
-   "reviews": 290,
+   "reviews": 291,
    "added": "2026-11-25",
    "sortedBy": "manual"
   },
@@ -9613,7 +9619,7 @@
    "ko": "text",
    "publisher": "Superdou",
    "major": false,
-   "reviews": 2913,
+   "reviews": 2945,
    "added": "2026-11-25",
    "sortedBy": "manual"
   },
@@ -9636,7 +9642,7 @@
    "ko": "text",
    "publisher": "Beamdog",
    "major": false,
-   "reviews": 15569,
+   "reviews": 15571,
    "added": "2026-11-26",
    "sortedBy": "manual"
   },
@@ -9658,7 +9664,7 @@
    "ko": "text",
    "publisher": "Activision",
    "major": true,
-   "reviews": 17764,
+   "reviews": 17770,
    "added": "2026-11-26",
    "sortedBy": "manual"
   },
@@ -9705,7 +9711,7 @@
    "ko": "text",
    "publisher": "11 bit studios",
    "major": false,
-   "reviews": 18655,
+   "reviews": 18656,
    "added": "2026-11-26",
    "sortedBy": "manual"
   },
@@ -9728,7 +9734,7 @@
    "ko": "text",
    "publisher": "Larian Studios",
    "major": false,
-   "reviews": 28064,
+   "reviews": 28075,
    "added": "2026-11-26",
    "sortedBy": "manual"
   },
@@ -9750,7 +9756,7 @@
    "ko": "text",
    "publisher": "AMPLITUDE Studios",
    "major": false,
-   "reviews": 17369,
+   "reviews": 17371,
    "added": "2026-11-26",
    "sortedBy": "manual"
   },
@@ -9773,7 +9779,7 @@
    "ko": "text",
    "publisher": "CyberLight Game Studio",
    "major": false,
-   "reviews": 18260,
+   "reviews": 18332,
    "added": "2026-11-26",
    "sortedBy": "manual"
   },
@@ -9798,7 +9804,7 @@
    "ko": "text",
    "publisher": "NeocoreGames",
    "major": false,
-   "reviews": 19686,
+   "reviews": 19692,
    "added": "2026-11-26",
    "sortedBy": "manual"
   },
@@ -9845,7 +9851,7 @@
    "ko": "text",
    "publisher": "Dreamhaven",
    "major": false,
-   "reviews": 18663,
+   "reviews": 18668,
    "added": "2026-11-26",
    "sortedBy": "manual"
   },
@@ -9869,7 +9875,7 @@
    "ko": "none",
    "publisher": "inXile Entertainment",
    "major": true,
-   "reviews": 17414,
+   "reviews": 17415,
    "added": "2026-11-26",
    "sortedBy": "manual"
   },
@@ -9892,7 +9898,7 @@
    "ko": "none",
    "publisher": "2K",
    "major": true,
-   "reviews": 18665,
+   "reviews": 18668,
    "added": "2026-11-26",
    "sortedBy": "manual"
   },
@@ -9915,7 +9921,7 @@
    "ko": "text",
    "publisher": "Gearbox Publishing",
    "major": true,
-   "reviews": 17523,
+   "reviews": 17524,
    "added": "2026-11-26",
    "sortedBy": "manual",
    "finalPrice": 5250,
@@ -9940,7 +9946,7 @@
    "ko": "text",
    "publisher": "Dotemu",
    "major": false,
-   "reviews": 17485,
+   "reviews": 17488,
    "added": "2026-11-26",
    "sortedBy": "manual"
   },
@@ -9962,7 +9968,7 @@
    "ko": "text",
    "publisher": "astragon Entertainment",
    "major": false,
-   "reviews": 19178,
+   "reviews": 19184,
    "added": "2026-11-26",
    "sortedBy": "manual"
   },
@@ -9984,7 +9990,7 @@
    "ko": "text",
    "publisher": "Frozen District",
    "major": false,
-   "reviews": 17280,
+   "reviews": 17296,
    "added": "2026-11-26",
    "sortedBy": "manual",
    "finalPrice": 19250,
@@ -10009,7 +10015,7 @@
    "ko": "text",
    "publisher": "Electronic Arts",
    "major": true,
-   "reviews": 25234,
+   "reviews": 25237,
    "added": "2026-11-26",
    "sortedBy": "manual"
   },
@@ -10031,7 +10037,7 @@
    "ko": "audio",
    "publisher": "Electronic Arts",
    "major": true,
-   "reviews": 16988,
+   "reviews": 17001,
    "added": "2026-11-26",
    "sortedBy": "manual"
   },
@@ -10055,7 +10061,7 @@
    "ko": "audio",
    "publisher": "2K",
    "major": true,
-   "reviews": 17942,
+   "reviews": 17944,
    "added": "2026-11-26",
    "sortedBy": "manual"
   },
@@ -10078,7 +10084,7 @@
    "ko": "text",
    "publisher": "Gearbox Publishing",
    "major": true,
-   "reviews": 24897,
+   "reviews": 24898,
    "added": "2026-11-26",
    "sortedBy": "manual"
   },
@@ -10100,7 +10106,7 @@
    "ko": "text",
    "publisher": "Total Mayhem Games",
    "major": false,
-   "reviews": 16541,
+   "reviews": 16545,
    "added": "2026-11-26",
    "sortedBy": "manual",
    "finalPrice": 7800,
@@ -10124,7 +10130,7 @@
    "ko": "text",
    "publisher": "SEGA",
    "major": true,
-   "reviews": 16517,
+   "reviews": 16516,
    "added": "2026-11-26",
    "sortedBy": "manual"
   },
@@ -10147,7 +10153,7 @@
    "ko": "text",
    "publisher": "Warner Bros. Games",
    "major": false,
-   "reviews": 15876,
+   "reviews": 15879,
    "added": "2026-11-26",
    "sortedBy": "manual",
    "finalPrice": 10320,
@@ -10172,7 +10178,7 @@
    "ko": "text",
    "publisher": "Xbox Game Studios",
    "major": true,
-   "reviews": 19002,
+   "reviews": 19009,
    "added": "2026-11-26",
    "sortedBy": "manual"
   },
@@ -10195,7 +10201,7 @@
    "ko": "none",
    "publisher": "Electronic Arts",
    "major": true,
-   "reviews": 46597,
+   "reviews": 46623,
    "added": "2026-11-26",
    "sortedBy": "manual"
   },
@@ -10218,7 +10224,7 @@
    "ko": "text",
    "publisher": "Tacty Studio",
    "major": false,
-   "reviews": 18597,
+   "reviews": 18601,
    "added": "2026-11-26",
    "sortedBy": "manual"
   },
@@ -10264,7 +10270,7 @@
    "ko": "none",
    "publisher": "iam8bit Presents",
    "major": false,
-   "reviews": 271,
+   "reviews": 275,
    "added": "2026-11-26",
    "sortedBy": "manual"
   },
@@ -10311,7 +10317,7 @@
    "ko": "none",
    "publisher": "Zero Task",
    "major": false,
-   "reviews": 231,
+   "reviews": 232,
    "added": "2026-11-26",
    "sortedBy": "manual"
   },
@@ -10334,7 +10340,7 @@
    "ko": "none",
    "publisher": "jrsjams",
    "major": false,
-   "reviews": 17875,
+   "reviews": 17877,
    "added": "2026-11-26",
    "sortedBy": "manual"
   },
@@ -10357,7 +10363,7 @@
    "ko": "audio",
    "publisher": "塔克工作室",
    "major": false,
-   "reviews": 202,
+   "reviews": 203,
    "added": "2026-11-26",
    "sortedBy": "manual"
   },
@@ -10406,7 +10412,7 @@
    "ko": "text",
    "publisher": "PICO PARK Inc.",
    "major": false,
-   "reviews": 366,
+   "reviews": 370,
    "added": "2026-11-26",
    "sortedBy": "manual"
   },
@@ -10429,7 +10435,7 @@
    "ko": "none",
    "publisher": "Tempest Games",
    "major": false,
-   "reviews": 190,
+   "reviews": 191,
    "added": "2026-11-26",
    "sortedBy": "manual"
   },
@@ -10452,7 +10458,7 @@
    "ko": "text",
    "publisher": "Ausuruk Games",
    "major": false,
-   "reviews": 244,
+   "reviews": 245,
    "added": "2026-11-26",
    "sortedBy": "manual"
   },
@@ -10475,7 +10481,7 @@
    "ko": "text",
    "publisher": "Frozenbyte",
    "major": false,
-   "reviews": 15305,
+   "reviews": 15309,
    "added": "2026-11-27",
    "sortedBy": "manual",
    "finalPrice": 2100,
@@ -10499,7 +10505,7 @@
    "ko": "none",
    "publisher": "Activision",
    "major": true,
-   "reviews": 13200,
+   "reviews": 13203,
    "added": "2026-11-27",
    "sortedBy": "manual"
   },
@@ -10521,7 +10527,7 @@
    "ko": "text",
    "publisher": "Relic Entertainment",
    "major": false,
-   "reviews": 12866,
+   "reviews": 12870,
    "added": "2026-11-27",
    "sortedBy": "manual"
   },
@@ -10568,7 +10574,7 @@
    "ko": "text",
    "publisher": "Capcom",
    "major": true,
-   "reviews": 13976,
+   "reviews": 13977,
    "added": "2026-11-27",
    "sortedBy": "manual",
    "finalPrice": 7360,
@@ -10593,7 +10599,7 @@
    "ko": "text",
    "publisher": "Fruitbat Factory",
    "major": false,
-   "reviews": 14884,
+   "reviews": 14885,
    "added": "2026-11-27",
    "sortedBy": "manual"
   },
@@ -10618,7 +10624,7 @@
    "ko": "text",
    "publisher": "Warner Bros. Games",
    "major": false,
-   "reviews": 12933,
+   "reviews": 12943,
    "added": "2026-11-27",
    "sortedBy": "manual"
   },
@@ -10664,7 +10670,7 @@
    "ko": "audio",
    "publisher": "Activision",
    "major": true,
-   "reviews": 13320,
+   "reviews": 13324,
    "added": "2026-11-27",
    "sortedBy": "manual"
   },
@@ -10686,7 +10692,7 @@
    "ko": "text",
    "publisher": "AutoAttack Games",
    "major": false,
-   "reviews": 12770,
+   "reviews": 12771,
    "added": "2026-11-27",
    "sortedBy": "manual"
   },
@@ -10709,7 +10715,7 @@
    "ko": "text",
    "publisher": "Barrel Roll Games",
    "major": false,
-   "reviews": 14557,
+   "reviews": 14559,
    "added": "2026-11-27",
    "sortedBy": "manual",
    "finalPrice": 3600,
@@ -10734,7 +10740,7 @@
    "ko": "text",
    "publisher": "Other Ocean Group",
    "major": false,
-   "reviews": 13665,
+   "reviews": 13666,
    "added": "2026-11-27",
    "sortedBy": "manual"
   },
@@ -10757,7 +10763,7 @@
    "ko": "none",
    "publisher": "Twin Sails Interactive",
    "major": false,
-   "reviews": 13750,
+   "reviews": 13753,
    "added": "2026-11-27",
    "sortedBy": "manual"
   },
@@ -10780,7 +10786,7 @@
    "ko": "none",
    "publisher": "Piranha Games Inc.",
    "major": false,
-   "reviews": 13968,
+   "reviews": 13973,
    "added": "2026-11-27",
    "sortedBy": "manual"
   },
@@ -10803,7 +10809,7 @@
    "ko": "text",
    "publisher": "Coffee Stain Publishing",
    "major": false,
-   "reviews": 14457,
+   "reviews": 14465,
    "added": "2026-11-27",
    "sortedBy": "manual"
   },
@@ -10826,7 +10832,7 @@
    "ko": "text",
    "publisher": "Bethesda Softworks",
    "major": true,
-   "reviews": 12885,
+   "reviews": 12892,
    "added": "2026-11-27",
    "sortedBy": "manual"
   },
@@ -10849,7 +10855,7 @@
    "ko": "none",
    "publisher": "Electronic Arts",
    "major": true,
-   "reviews": 12613,
+   "reviews": 12619,
    "added": "2026-11-27",
    "sortedBy": "manual"
   },
@@ -10872,7 +10878,7 @@
    "ko": "text",
    "publisher": "KillHouse Games",
    "major": false,
-   "reviews": 12603,
+   "reviews": 12606,
    "added": "2026-11-27",
    "sortedBy": "manual"
   },
@@ -10895,7 +10901,7 @@
    "ko": "text",
    "publisher": "Electronic Arts",
    "major": true,
-   "reviews": 15464,
+   "reviews": 15466,
    "added": "2026-11-27",
    "sortedBy": "manual"
   },
@@ -10918,7 +10924,7 @@
    "ko": "text",
    "publisher": "Dotemu",
    "major": false,
-   "reviews": 13097,
+   "reviews": 13098,
    "added": "2026-11-27",
    "sortedBy": "manual"
   },
@@ -10940,7 +10946,7 @@
    "ko": "text",
    "publisher": "Bandai Namco Entertainment",
    "major": true,
-   "reviews": 15169,
+   "reviews": 15176,
    "added": "2026-11-27",
    "sortedBy": "manual"
   },
@@ -10963,7 +10969,7 @@
    "ko": "text",
    "publisher": "Rusty Lake",
    "major": false,
-   "reviews": 14852,
+   "reviews": 14854,
    "added": "2026-11-27",
    "sortedBy": "manual"
   },
@@ -10986,7 +10992,7 @@
    "ko": "text",
    "publisher": "Victura",
    "major": false,
-   "reviews": 13160,
+   "reviews": 13161,
    "added": "2026-11-27",
    "sortedBy": "manual"
   },
@@ -11003,15 +11009,13 @@
    ],
    "desc": "격변하는 행성에서 공장을 짓고 외계 괴물을 막는 기지 건설 생존",
    "price": 30000,
-   "finalPrice": 24000,
-   "discount": 20,
    "kind": "gem",
    "release": "2026-01-06",
    "header": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1631270/header.jpg",
    "ko": "text",
    "publisher": "Creepy Jar",
    "major": false,
-   "reviews": 13067,
+   "reviews": 13072,
    "added": "2026-11-27",
    "sortedBy": "manual"
   },
@@ -11034,7 +11038,7 @@
    "ko": "text",
    "publisher": "Curve Games",
    "major": false,
-   "reviews": 13155,
+   "reviews": 13159,
    "added": "2026-11-27",
    "sortedBy": "manual"
   },
@@ -11057,7 +11061,7 @@
    "ko": "text",
    "publisher": "Renderise",
    "major": false,
-   "reviews": 12789,
+   "reviews": 12791,
    "added": "2026-11-27",
    "sortedBy": "manual"
   },
@@ -11101,7 +11105,7 @@
    "ko": "text",
    "publisher": "Focus Entertainment",
    "major": false,
-   "reviews": 14063,
+   "reviews": 14076,
    "added": "2026-11-27",
    "sortedBy": "manual"
   },
@@ -11124,7 +11128,7 @@
    "ko": "text",
    "publisher": "THQ Nordic",
    "major": false,
-   "reviews": 15587,
+   "reviews": 15594,
    "added": "2026-11-27",
    "sortedBy": "manual"
   },
@@ -11170,7 +11174,7 @@
    "ko": "text",
    "publisher": "Funktronic Labs",
    "major": false,
-   "reviews": 137,
+   "reviews": 138,
    "added": "2026-11-27",
    "sortedBy": "manual"
   },
@@ -11193,7 +11197,7 @@
    "ko": "text",
    "publisher": "Ghost Ship Publishing",
    "major": false,
-   "reviews": 16927,
+   "reviews": 16945,
    "added": "2026-11-27",
    "sortedBy": "manual"
   },
@@ -11239,7 +11243,7 @@
    "ko": "text",
    "publisher": "Ubisoft",
    "major": true,
-   "reviews": 15755,
+   "reviews": 15769,
    "added": "2026-11-27",
    "sortedBy": "manual"
   },
@@ -11262,7 +11266,7 @@
    "ko": "text",
    "publisher": "Bolt Blaster Games",
    "major": false,
-   "reviews": 16674,
+   "reviews": 16743,
    "added": "2026-11-27",
    "sortedBy": "manual",
    "finalPrice": 6520,
@@ -11309,7 +11313,7 @@
    "ko": "text",
    "publisher": "Relic Entertainment ",
    "major": false,
-   "reviews": 12980,
+   "reviews": 12985,
    "added": "2026-11-27",
    "sortedBy": "manual",
    "finalPrice": 20990,
@@ -11357,7 +11361,7 @@
    "ko": "text",
    "publisher": "autotroph games",
    "major": false,
-   "reviews": 170,
+   "reviews": 172,
    "added": "2026-11-27",
    "sortedBy": "manual"
   },
@@ -11380,7 +11384,7 @@
    "ko": "text",
    "publisher": "Elegoose Games",
    "major": false,
-   "reviews": 22596,
+   "reviews": 22600,
    "added": "2026-11-27",
    "sortedBy": "manual"
   },
@@ -11403,7 +11407,7 @@
    "ko": "text",
    "publisher": "Activision",
    "major": true,
-   "reviews": 14984,
+   "reviews": 14995,
    "added": "2026-11-27",
    "sortedBy": "manual"
   },
@@ -11426,7 +11430,7 @@
    "ko": "text",
    "publisher": "PcZ Games",
    "major": false,
-   "reviews": 192,
+   "reviews": 194,
    "added": "2026-11-27",
    "sortedBy": "manual"
   },
@@ -11520,7 +11524,7 @@
    "ko": "none",
    "publisher": "Capcom",
    "major": true,
-   "reviews": 12020,
+   "reviews": 12022,
    "added": "2026-11-28",
    "sortedBy": "manual",
    "finalPrice": 6200,
@@ -11544,7 +11548,7 @@
    "ko": "none",
    "publisher": "BANDAI NAMCO Entertainment",
    "major": true,
-   "reviews": 10797,
+   "reviews": 10798,
    "added": "2026-11-28",
    "sortedBy": "manual"
   },
@@ -11588,7 +11592,7 @@
    "ko": "none",
    "publisher": "GSC Game World",
    "major": false,
-   "reviews": 12539,
+   "reviews": 12541,
    "added": "2026-11-28",
    "sortedBy": "manual",
    "finalPrice": 7140,
@@ -11636,7 +11640,7 @@
    "ko": "text",
    "publisher": "Frozenbyte",
    "major": false,
-   "reviews": 11793,
+   "reviews": 11795,
    "added": "2026-11-28",
    "sortedBy": "manual",
    "finalPrice": 3100,
@@ -11661,7 +11665,7 @@
    "ko": "none",
    "publisher": "Xelu",
    "major": false,
-   "reviews": 12302,
+   "reviews": 12303,
    "added": "2026-11-28",
    "sortedBy": "manual"
   },
@@ -11683,7 +11687,7 @@
    "ko": "none",
    "publisher": "THQ Nordic",
    "major": false,
-   "reviews": 11470,
+   "reviews": 11474,
    "added": "2026-11-28",
    "sortedBy": "manual"
   },
@@ -11705,7 +11709,7 @@
    "ko": "text",
    "publisher": "astragon Entertainment",
    "major": false,
-   "reviews": 11586,
+   "reviews": 11597,
    "added": "2026-11-28",
    "sortedBy": "manual"
   },
@@ -11728,7 +11732,7 @@
    "ko": "text",
    "publisher": "Paradox Interactive",
    "major": false,
-   "reviews": 10829,
+   "reviews": 10831,
    "added": "2026-11-28",
    "sortedBy": "manual",
    "finalPrice": 7700,
@@ -11799,7 +11803,7 @@
    "ko": "text",
    "publisher": "Kodansha",
    "major": false,
-   "reviews": 11064,
+   "reviews": 11065,
    "added": "2026-11-28",
    "sortedBy": "manual"
   },
@@ -11822,7 +11826,7 @@
    "ko": "none",
    "publisher": "Thunderful Publishing",
    "major": false,
-   "reviews": 10734,
+   "reviews": 10740,
    "added": "2026-11-28",
    "sortedBy": "manual"
   },
@@ -11869,7 +11873,7 @@
    "ko": "text",
    "publisher": "Feel Free Games",
    "major": false,
-   "reviews": 11424,
+   "reviews": 11430,
    "added": "2026-11-28",
    "sortedBy": "manual"
   },
@@ -11892,7 +11896,7 @@
    "ko": "text",
    "publisher": "turbolento publishing",
    "major": false,
-   "reviews": 204,
+   "reviews": 205,
    "added": "2026-11-28",
    "sortedBy": "manual"
   },
@@ -11915,7 +11919,7 @@
    "ko": "text",
    "publisher": "SEGA",
    "major": true,
-   "reviews": 12414,
+   "reviews": 12430,
    "added": "2026-11-28",
    "sortedBy": "manual"
   },
@@ -11938,7 +11942,7 @@
    "ko": "text",
    "publisher": "WanadevStudio",
    "major": false,
-   "reviews": 11213,
+   "reviews": 11224,
    "added": "2026-11-28",
    "sortedBy": "manual",
    "finalPrice": 8800,
@@ -11985,7 +11989,7 @@
    "ko": "text",
    "publisher": "Firefly Studios",
    "major": false,
-   "reviews": 11227,
+   "reviews": 11232,
    "added": "2026-11-28",
    "sortedBy": "manual"
   },
@@ -12008,7 +12012,7 @@
    "ko": "text",
    "publisher": "Wabbaboy",
    "major": false,
-   "reviews": 10687,
+   "reviews": 10690,
    "added": "2026-11-28",
    "sortedBy": "manual"
   },
@@ -12031,7 +12035,7 @@
    "ko": "text",
    "publisher": "Londer Software",
    "major": false,
-   "reviews": 11914,
+   "reviews": 11915,
    "added": "2026-11-28",
    "sortedBy": "manual"
   },
@@ -12054,7 +12058,7 @@
    "ko": "text",
    "publisher": "tinyBuild",
    "major": false,
-   "reviews": 587,
+   "reviews": 589,
    "added": "2026-11-28",
    "sortedBy": "manual"
   },
@@ -12077,7 +12081,7 @@
    "ko": "text",
    "publisher": "Future Friends Games",
    "major": false,
-   "reviews": 121,
+   "reviews": 122,
    "added": "2026-11-28",
    "sortedBy": "manual"
   },
@@ -12145,7 +12149,7 @@
    "ko": "none",
    "publisher": "SaltySeedGames",
    "major": false,
-   "reviews": 125,
+   "reviews": 124,
    "added": "2026-11-28",
    "sortedBy": "manual"
   },
@@ -12168,7 +12172,7 @@
    "ko": "text",
    "publisher": "Margarite Entertainment",
    "major": false,
-   "reviews": 269,
+   "reviews": 270,
    "added": "2026-11-28",
    "sortedBy": "manual"
   },
@@ -12216,7 +12220,7 @@
    "ko": "audio",
    "publisher": "ANLI GAMES",
    "major": false,
-   "reviews": 144,
+   "reviews": 146,
    "added": "2026-11-28",
    "sortedBy": "manual"
   },
@@ -12238,7 +12242,7 @@
    "ko": "text",
    "publisher": "月影工房",
    "major": false,
-   "reviews": 312,
+   "reviews": 316,
    "added": "2026-11-28",
    "sortedBy": "manual"
   },
@@ -12261,7 +12265,7 @@
    "ko": "audio",
    "publisher": "Valve",
    "major": false,
-   "reviews": 171310,
+   "reviews": 171322,
    "added": "2026-11-28",
    "sortedBy": "manual"
   },
@@ -12285,7 +12289,7 @@
    "ko": "audio",
    "publisher": "Valve",
    "major": false,
-   "reviews": 119095,
+   "reviews": 119118,
    "added": "2026-11-28",
    "sortedBy": "manual"
   },
@@ -12308,7 +12312,7 @@
    "ko": "text",
    "publisher": "Valve",
    "major": false,
-   "reviews": 136550,
+   "reviews": 136556,
    "added": "2026-11-28",
    "sortedBy": "manual"
   },
@@ -12331,7 +12335,7 @@
    "ko": "text",
    "publisher": "Valve",
    "major": false,
-   "reviews": 1104814,
+   "reviews": 1104994,
    "added": "2026-11-28",
    "sortedBy": "manual"
   },
@@ -12354,7 +12358,7 @@
    "ko": "text",
    "publisher": "2K",
    "major": true,
-   "reviews": 128661,
+   "reviews": 128670,
    "added": "2026-11-28",
    "sortedBy": "manual"
   },
@@ -12378,7 +12382,7 @@
    "ko": "none",
    "publisher": "Rockstar Games",
    "major": true,
-   "reviews": 188741,
+   "reviews": 188896,
    "added": "2026-11-28",
    "sortedBy": "manual"
   },
@@ -12425,7 +12429,7 @@
    "ko": "text",
    "publisher": "Bohemia Interactive",
    "major": false,
-   "reviews": 232506,
+   "reviews": 232530,
    "added": "2026-11-28",
    "sortedBy": "manual"
   },
@@ -12449,7 +12453,7 @@
    "ko": "text",
    "publisher": "Crystal Dynamics",
    "major": false,
-   "reviews": 176604,
+   "reviews": 176640,
    "added": "2026-11-28",
    "sortedBy": "manual"
   },
@@ -12472,7 +12476,7 @@
    "ko": "none",
    "publisher": "Chucklefish",
    "major": false,
-   "reviews": 120672,
+   "reviews": 120670,
    "added": "2026-11-28",
    "sortedBy": "manual"
   },
@@ -12495,7 +12499,7 @@
    "ko": "none",
    "publisher": "Paradox Interactive",
    "major": false,
-   "reviews": 107259,
+   "reviews": 107262,
    "added": "2026-11-28",
    "sortedBy": "manual"
   },
@@ -12518,7 +12522,7 @@
    "ko": "none",
    "publisher": "505 Games",
    "major": false,
-   "reviews": 138482,
+   "reviews": 138522,
    "added": "2026-11-28",
    "sortedBy": "manual"
   },
@@ -12541,7 +12545,7 @@
    "ko": "text",
    "publisher": "TaleWorlds Entertainment",
    "major": false,
-   "reviews": 234557,
+   "reviews": 234585,
    "added": "2026-11-28",
    "sortedBy": "manual"
   },
@@ -12566,7 +12570,7 @@
    "ko": "text",
    "publisher": "Paradox Interactive",
    "major": false,
-   "reviews": 147327,
+   "reviews": 147353,
    "added": "2026-11-28",
    "sortedBy": "manual"
   },
@@ -12589,7 +12593,7 @@
    "ko": "audio",
    "publisher": "Studio Wildcard",
    "major": false,
-   "reviews": 590732,
+   "reviews": 590770,
    "added": "2026-11-28",
    "sortedBy": "manual"
   },
@@ -12613,7 +12617,7 @@
    "ko": "none",
    "publisher": "Bethesda Softworks",
    "major": true,
-   "reviews": 156714,
+   "reviews": 156737,
    "added": "2026-11-28",
    "sortedBy": "manual"
   },
@@ -12635,7 +12639,7 @@
    "ko": "text",
    "publisher": "Paradox Interactive",
    "major": false,
-   "reviews": 333205,
+   "reviews": 333263,
    "added": "2026-11-28",
    "sortedBy": "manual"
   },
@@ -12658,7 +12662,7 @@
    "ko": "text",
    "publisher": "Wube Software LTD.",
    "major": false,
-   "reviews": 198419,
+   "reviews": 198446,
    "added": "2026-11-28",
    "sortedBy": "manual"
   },
@@ -12682,7 +12686,7 @@
    "ko": "text",
    "publisher": "CAPCOM Co., Ltd.",
    "major": true,
-   "reviews": 121054,
+   "reviews": 121086,
    "added": "2026-11-28",
    "sortedBy": "manual"
   },
@@ -12704,7 +12708,7 @@
    "ko": "text",
    "publisher": "SgtOkiDoki",
    "major": false,
-   "reviews": 127707,
+   "reviews": 127710,
    "added": "2026-11-28",
    "sortedBy": "manual"
   },
@@ -12728,7 +12732,7 @@
    "ko": "text",
    "publisher": "Bethesda Softworks",
    "major": true,
-   "reviews": 190866,
+   "reviews": 190895,
    "added": "2026-11-28",
    "sortedBy": "manual"
   },
@@ -12752,7 +12756,7 @@
    "ko": "text",
    "publisher": "Paradox Interactive",
    "major": false,
-   "reviews": 106082,
+   "reviews": 106331,
    "added": "2026-11-28",
    "sortedBy": "manual"
   },
@@ -12776,7 +12780,7 @@
    "ko": "text",
    "publisher": "INDIECN",
    "major": false,
-   "reviews": 5523,
+   "reviews": 5530,
    "added": "2026-11-28",
    "sortedBy": "manual"
   },
@@ -12798,7 +12802,7 @@
    "ko": "text",
    "publisher": "Electronic Arts",
    "major": true,
-   "reviews": 131830,
+   "reviews": 131898,
    "added": "2026-11-28",
    "sortedBy": "manual"
   },
@@ -12821,7 +12825,7 @@
    "ko": "none",
    "publisher": "Electronic Arts",
    "major": true,
-   "reviews": 259373,
+   "reviews": 259438,
    "added": "2026-11-28",
    "sortedBy": "manual"
   },
@@ -12890,7 +12894,7 @@
    "ko": "text",
    "publisher": "Stunlock Studios",
    "major": false,
-   "reviews": 111372,
+   "reviews": 111387,
    "added": "2026-11-28",
    "sortedBy": "manual"
   },
@@ -12913,7 +12917,7 @@
    "ko": "text",
    "publisher": "Starlance Studios",
    "major": false,
-   "reviews": 1392,
+   "reviews": 1394,
    "added": "2026-11-28",
    "sortedBy": "manual"
   },
@@ -12936,7 +12940,7 @@
    "ko": "text",
    "publisher": "rokaplay",
    "major": false,
-   "reviews": 4173,
+   "reviews": 4176,
    "added": "2026-11-28",
    "sortedBy": "manual"
   },
@@ -12959,7 +12963,7 @@
    "ko": "text",
    "publisher": "Team17",
    "major": false,
-   "reviews": 189286,
+   "reviews": 189455,
    "added": "2026-11-28",
    "sortedBy": "manual"
   },
@@ -12981,7 +12985,7 @@
    "ko": "text",
    "publisher": "Paper Cult",
    "major": false,
-   "reviews": 2789,
+   "reviews": 2794,
    "added": "2026-11-28",
    "sortedBy": "manual",
    "finalPrice": 21200,
@@ -13006,7 +13010,7 @@
    "ko": "text",
    "publisher": "Bandai Namco Entertainment Inc.",
    "major": true,
-   "reviews": 25217,
+   "reviews": 25299,
    "added": "2026-11-28",
    "sortedBy": "manual"
   },
@@ -13029,7 +13033,7 @@
    "ko": "text",
    "publisher": "Qloud Games",
    "major": false,
-   "reviews": 1913,
+   "reviews": 1922,
    "added": "2026-11-28",
    "sortedBy": "manual"
   },
@@ -13052,7 +13056,7 @@
    "ko": "text",
    "publisher": "Studio Wildcard",
    "major": false,
-   "reviews": 111621,
+   "reviews": 111674,
    "added": "2026-11-28",
    "sortedBy": "manual"
   },
@@ -13075,7 +13079,7 @@
    "ko": "text",
    "publisher": "Hunter Studio",
    "major": false,
-   "reviews": 11643,
+   "reviews": 11651,
    "added": "2026-11-28",
    "sortedBy": "manual"
   },
@@ -13099,7 +13103,7 @@
    "ko": "none",
    "publisher": "Gaijin Network Ltd",
    "major": false,
-   "reviews": 6152,
+   "reviews": 6172,
    "added": "2026-11-28",
    "sortedBy": "manual"
   },
@@ -13121,7 +13125,7 @@
    "ko": "none",
    "publisher": "BlackMill Games",
    "major": false,
-   "reviews": 5041,
+   "reviews": 5052,
    "added": "2026-11-28",
    "sortedBy": "manual",
    "finalPrice": 23250,
@@ -13146,7 +13150,7 @@
    "ko": "text",
    "publisher": "Team17",
    "major": false,
-   "reviews": 11911,
+   "reviews": 11930,
    "added": "2026-11-28",
    "sortedBy": "manual",
    "finalPrice": 36740,
@@ -13171,7 +13175,7 @@
    "ko": "audio",
    "publisher": "XLGAMES",
    "major": false,
-   "reviews": 7158,
+   "reviews": 7198,
    "added": "2026-11-28",
    "sortedBy": "manual"
   },
@@ -13194,7 +13198,7 @@
    "ko": "text",
    "publisher": "CayPlay",
    "major": false,
-   "reviews": 15111,
+   "reviews": 15125,
    "added": "2026-11-28",
    "sortedBy": "manual",
    "finalPrice": 10640,
@@ -13221,7 +13225,7 @@
    "ko": "text",
    "publisher": "Paras Games",
    "major": false,
-   "reviews": 3373,
+   "reviews": 3377,
    "added": "2026-11-28",
    "sortedBy": "manual"
   },
@@ -13244,7 +13248,7 @@
    "ko": "audio",
    "publisher": "PlayStation Publishing LLC",
    "major": true,
-   "reviews": 5286,
+   "reviews": 5290,
    "added": "2026-11-28",
    "sortedBy": "manual"
   },
@@ -13267,7 +13271,7 @@
    "ko": "none",
    "publisher": "Electronic Arts",
    "major": true,
-   "reviews": 1793,
+   "reviews": 1815,
    "added": "2026-11-28",
    "sortedBy": "manual"
   },
@@ -13290,7 +13294,7 @@
    "ko": "none",
    "publisher": "Electronic Arts",
    "major": true,
-   "reviews": 3550,
+   "reviews": 3558,
    "added": "2026-11-28",
    "sortedBy": "manual"
   },
@@ -13314,7 +13318,7 @@
    "ko": "text",
    "publisher": "Secret Mode",
    "major": false,
-   "reviews": 9124,
+   "reviews": 9159,
    "added": "2026-11-28",
    "sortedBy": "manual"
   },
@@ -13338,7 +13342,7 @@
    "ko": "text",
    "publisher": "Joeveno",
    "major": false,
-   "reviews": 1198,
+   "reviews": 1203,
    "added": "2026-11-28",
    "sortedBy": "manual"
   },
@@ -13361,7 +13365,7 @@
    "ko": "text",
    "publisher": "SEGA",
    "major": true,
-   "reviews": 3755,
+   "reviews": 3791,
    "added": "2026-11-28",
    "sortedBy": "manual"
   },
@@ -13384,7 +13388,7 @@
    "ko": "audio",
    "publisher": "Hound13 Inc.",
    "major": false,
-   "reviews": 11961,
+   "reviews": 11967,
    "added": "2026-11-28",
    "sortedBy": "manual"
   },
@@ -13408,7 +13412,7 @@
    "ko": "none",
    "publisher": "Trapstar Games",
    "major": false,
-   "reviews": 4442,
+   "reviews": 4444,
    "added": "2026-11-28",
    "sortedBy": "manual"
   },
@@ -13431,7 +13435,7 @@
    "ko": "text",
    "publisher": "The Behemoth",
    "major": false,
-   "reviews": 56090,
+   "reviews": 56097,
    "added": "2026-11-29",
    "sortedBy": "manual"
   },
@@ -13453,7 +13457,7 @@
    "ko": "none",
    "publisher": "Keen Software House",
    "major": false,
-   "reviews": 103203,
+   "reviews": 103213,
    "added": "2026-11-29",
    "sortedBy": "manual"
   },
@@ -13498,7 +13502,7 @@
    "ko": "none",
    "publisher": "KONAMI",
    "major": true,
-   "reviews": 73951,
+   "reviews": 73964,
    "added": "2026-11-29",
    "sortedBy": "manual"
   },
@@ -13520,7 +13524,7 @@
    "ko": "none",
    "publisher": "Beam Team Publishing",
    "major": false,
-   "reviews": 44004,
+   "reviews": 44007,
    "added": "2026-11-29",
    "sortedBy": "manual"
   },
@@ -13545,7 +13549,7 @@
    "ko": "text",
    "publisher": "Bandai Namco Entertainment",
    "major": true,
-   "reviews": 85888,
+   "reviews": 85919,
    "added": "2026-11-29",
    "sortedBy": "manual"
   },
@@ -13567,7 +13571,7 @@
    "ko": "text",
    "publisher": "Tripwire Interactive",
    "major": false,
-   "reviews": 42826,
+   "reviews": 42828,
    "added": "2026-11-29",
    "sortedBy": "manual"
   },
@@ -13591,7 +13595,7 @@
    "ko": "text",
    "publisher": "Funcom",
    "major": false,
-   "reviews": 80555,
+   "reviews": 80564,
    "added": "2026-11-29",
    "sortedBy": "manual"
   },
@@ -13613,7 +13617,7 @@
    "ko": "none",
    "publisher": "Gamepires",
    "major": false,
-   "reviews": 99505,
+   "reviews": 99511,
    "added": "2026-11-29",
    "sortedBy": "manual",
    "finalPrice": 19600,
@@ -13640,7 +13644,7 @@
    "ko": "text",
    "publisher": "FromSoftware, Inc.",
    "major": true,
-   "reviews": 103436,
+   "reviews": 103484,
    "added": "2026-11-29",
    "sortedBy": "manual"
   },
@@ -13663,7 +13667,7 @@
    "ko": "text",
    "publisher": "Triternion",
    "major": false,
-   "reviews": 91661,
+   "reviews": 91660,
    "added": "2026-11-29",
    "sortedBy": "manual"
   },
@@ -13686,7 +13690,7 @@
    "ko": "text",
    "publisher": "Square Enix",
    "major": true,
-   "reviews": 45526,
+   "reviews": 45541,
    "added": "2026-11-29",
    "sortedBy": "manual"
   },
@@ -13711,7 +13715,7 @@
    "ko": "text",
    "publisher": "Team17",
    "major": false,
-   "reviews": 100398,
+   "reviews": 100414,
    "added": "2026-11-29",
    "sortedBy": "manual"
   },
@@ -13735,7 +13739,7 @@
    "ko": "text",
    "publisher": "CAPCOM Co., Ltd.",
    "major": true,
-   "reviews": 92947,
+   "reviews": 92979,
    "added": "2026-11-29",
    "sortedBy": "manual",
    "finalPrice": 9960,
@@ -13762,7 +13766,7 @@
    "ko": "text",
    "publisher": "Funcom",
    "major": false,
-   "reviews": 69915,
+   "reviews": 69949,
    "added": "2026-11-29",
    "sortedBy": "manual"
   },
@@ -13785,7 +13789,7 @@
    "ko": "none",
    "publisher": "Electronic Arts",
    "major": true,
-   "reviews": 88619,
+   "reviews": 88637,
    "added": "2026-11-29",
    "sortedBy": "manual"
   },
@@ -13807,7 +13811,7 @@
    "ko": "audio",
    "publisher": "2K",
    "major": true,
-   "reviews": 46078,
+   "reviews": 46091,
    "added": "2026-11-29",
    "sortedBy": "manual"
   },
@@ -13829,7 +13833,7 @@
    "ko": "text",
    "publisher": "Devolver Digital",
    "major": false,
-   "reviews": 860,
+   "reviews": 861,
    "added": "2026-11-29",
    "sortedBy": "manual"
   },
@@ -13852,7 +13856,7 @@
    "ko": "none",
    "publisher": "Invisible Walls",
    "major": false,
-   "reviews": 2112,
+   "reviews": 2111,
    "added": "2026-11-29",
    "sortedBy": "manual"
   },
@@ -13875,7 +13879,7 @@
    "ko": "none",
    "publisher": "SHUEISHA GAMES",
    "major": false,
-   "reviews": 767,
+   "reviews": 769,
    "added": "2026-11-29",
    "sortedBy": "manual"
   },
@@ -13898,7 +13902,7 @@
    "ko": "text",
    "publisher": "Tripwire Presents",
    "major": false,
-   "reviews": 47902,
+   "reviews": 47916,
    "added": "2026-11-29",
    "sortedBy": "manual"
   },
@@ -13921,7 +13925,7 @@
    "ko": "text",
    "publisher": "Bohemia Interactive",
    "major": false,
-   "reviews": 54482,
+   "reviews": 54524,
    "added": "2026-11-29",
    "sortedBy": "manual"
   },
@@ -13966,7 +13970,7 @@
    "ko": "text",
    "publisher": "Reissad",
    "major": false,
-   "reviews": 77349,
+   "reviews": 77459,
    "added": "2026-11-29",
    "sortedBy": "manual"
   },
@@ -13989,7 +13993,7 @@
    "ko": "text",
    "publisher": "MADFINGER Games, a.s.",
    "major": false,
-   "reviews": 72332,
+   "reviews": 72356,
    "added": "2026-11-29",
    "sortedBy": "manual"
   },
@@ -14013,7 +14017,7 @@
    "ko": "text",
    "publisher": "Mythwright",
    "major": false,
-   "reviews": 617,
+   "reviews": 625,
    "added": "2026-11-29",
    "sortedBy": "manual"
   },
@@ -14036,7 +14040,7 @@
    "ko": "none",
    "publisher": "Akupara Games",
    "major": false,
-   "reviews": 643,
+   "reviews": 645,
    "added": "2026-11-29",
    "sortedBy": "manual"
   },
@@ -14058,7 +14062,7 @@
    "ko": "none",
    "publisher": "THQ Nordic",
    "major": false,
-   "reviews": 2263,
+   "reviews": 2267,
    "added": "2026-11-29",
    "sortedBy": "manual"
   },
@@ -14080,7 +14084,7 @@
    "ko": "text",
    "publisher": "Nokta Games",
    "major": false,
-   "reviews": 80388,
+   "reviews": 80394,
    "added": "2026-11-29",
    "sortedBy": "manual"
   },
@@ -14151,7 +14155,7 @@
    "ko": "none",
    "publisher": "Flatrock Games",
    "major": false,
-   "reviews": 836,
+   "reviews": 840,
    "added": "2026-11-29",
    "sortedBy": "manual"
   },
@@ -14173,7 +14177,7 @@
    "ko": "audio",
    "publisher": "Electronic Arts",
    "major": true,
-   "reviews": 105738,
+   "reviews": 105781,
    "added": "2026-11-29",
    "sortedBy": "manual"
   },
@@ -14219,7 +14223,7 @@
    "ko": "text",
    "publisher": "4Divinity",
    "major": false,
-   "reviews": 606,
+   "reviews": 609,
    "added": "2026-11-29",
    "sortedBy": "manual",
    "finalPrice": 8400,
@@ -14243,7 +14247,7 @@
    "ko": "text",
    "publisher": "Stardock Entertainment",
    "major": false,
-   "reviews": 625,
+   "reviews": 626,
    "added": "2026-11-29",
    "sortedBy": "manual"
   },
@@ -14266,7 +14270,7 @@
    "ko": "text",
    "publisher": " Gamirror Games",
    "major": false,
-   "reviews": 3181,
+   "reviews": 3185,
    "added": "2026-11-29",
    "sortedBy": "manual",
    "finalPrice": 15600,
@@ -14294,7 +14298,7 @@
    "ko": "text",
    "publisher": "UnderFire",
    "major": false,
-   "reviews": 384,
+   "reviews": 386,
    "added": "2026-11-29",
    "sortedBy": "manual"
   },
@@ -14317,7 +14321,7 @@
    "ko": "none",
    "publisher": " Cornfield Games",
    "major": false,
-   "reviews": 419,
+   "reviews": 420,
    "added": "2026-11-29",
    "sortedBy": "manual"
   },
@@ -14340,7 +14344,7 @@
    "ko": "text",
    "publisher": "Atari",
    "major": false,
-   "reviews": 2284,
+   "reviews": 2292,
    "added": "2026-11-29",
    "sortedBy": "manual"
   },
@@ -14412,7 +14416,7 @@
    "ko": "text",
    "publisher": "Plan Dirty Games",
    "major": false,
-   "reviews": 1145,
+   "reviews": 1146,
    "added": "2026-11-29",
    "sortedBy": "manual"
   },
@@ -14435,7 +14439,7 @@
    "ko": "text",
    "publisher": "Neem Interactive",
    "major": false,
-   "reviews": 2504,
+   "reviews": 2506,
    "added": "2026-11-29",
    "sortedBy": "manual"
   },
@@ -14458,7 +14462,7 @@
    "ko": "none",
    "publisher": "ASI Games",
    "major": false,
-   "reviews": 1029,
+   "reviews": 1035,
    "added": "2026-11-29",
    "sortedBy": "manual"
   },
@@ -14480,7 +14484,7 @@
    "ko": "text",
    "publisher": "Relic Entertainment",
    "major": false,
-   "reviews": 1218,
+   "reviews": 1223,
    "added": "2026-11-29",
    "sortedBy": "manual"
   },
@@ -14503,7 +14507,7 @@
    "ko": "audio",
    "publisher": "Jatater Worldwide",
    "major": false,
-   "reviews": 6521,
+   "reviews": 6554,
    "added": "2026-11-29",
    "sortedBy": "manual",
    "finalPrice": 8400,
@@ -14528,7 +14532,7 @@
    "ko": "text",
    "publisher": "Xpercent Games",
    "major": false,
-   "reviews": 574,
+   "reviews": 575,
    "added": "2026-11-29",
    "sortedBy": "manual"
   },
@@ -14551,7 +14555,7 @@
    "ko": "text",
    "publisher": "Yolo Games Studio",
    "major": false,
-   "reviews": 1027,
+   "reviews": 1032,
    "added": "2026-11-29",
    "sortedBy": "manual"
   },
@@ -14573,7 +14577,7 @@
    "ko": "text",
    "publisher": "Jogamedev",
    "major": false,
-   "reviews": 4196,
+   "reviews": 4242,
    "added": "2026-11-29",
    "sortedBy": "manual"
   },
@@ -14595,7 +14599,7 @@
    "ko": "none",
    "publisher": "Activision",
    "major": true,
-   "reviews": 22446,
+   "reviews": 22451,
    "added": "2026-11-29",
    "sortedBy": "manual"
   },
@@ -14618,7 +14622,7 @@
    "ko": "none",
    "publisher": "Relic Entertainment",
    "major": false,
-   "reviews": 18742,
+   "reviews": 18747,
    "added": "2026-11-29",
    "sortedBy": "manual",
    "finalPrice": 10500,
@@ -14667,7 +14671,7 @@
    "ko": "text",
    "publisher": "BANDAI NAMCO Entertainment",
    "major": true,
-   "reviews": 33582,
+   "reviews": 33584,
    "added": "2026-11-29",
    "sortedBy": "manual"
   },
@@ -14690,7 +14694,7 @@
    "ko": "none",
    "publisher": "RuneStorm",
    "major": false,
-   "reviews": 18132,
+   "reviews": 18137,
    "added": "2026-11-29",
    "sortedBy": "manual"
   },
@@ -14735,7 +14739,7 @@
    "ko": "text",
    "publisher": "Mythwright",
    "major": false,
-   "reviews": 20758,
+   "reviews": 20759,
    "added": "2026-11-29",
    "sortedBy": "manual"
   },
@@ -14759,7 +14763,7 @@
    "ko": "none",
    "publisher": "Eleon Game Studios",
    "major": false,
-   "reviews": 29294,
+   "reviews": 29295,
    "added": "2026-11-29",
    "sortedBy": "manual"
   },
@@ -14781,7 +14785,7 @@
    "ko": "none",
    "publisher": "Digitalmindsoft",
    "major": false,
-   "reviews": 34213,
+   "reviews": 34229,
    "added": "2026-11-29",
    "sortedBy": "manual"
   },
@@ -14805,7 +14809,7 @@
    "ko": "text",
    "publisher": "Milkstone Studios",
    "major": false,
-   "reviews": 17661,
+   "reviews": 17660,
    "added": "2026-11-29",
    "sortedBy": "manual"
   },
@@ -14827,7 +14831,7 @@
    "ko": "text",
    "publisher": "505 Games",
    "major": false,
-   "reviews": 34791,
+   "reviews": 34803,
    "added": "2026-11-29",
    "sortedBy": "manual"
   },
@@ -14850,7 +14854,7 @@
    "ko": "text",
    "publisher": "Ubisoft",
    "major": true,
-   "reviews": 30501,
+   "reviews": 30516,
    "added": "2026-11-29",
    "sortedBy": "manual"
   },
@@ -14872,7 +14876,7 @@
    "ko": "text",
    "publisher": "NEOWIZ",
    "major": false,
-   "reviews": 30183,
+   "reviews": 30184,
    "added": "2026-11-29",
    "sortedBy": "manual"
   },
@@ -14894,7 +14898,7 @@
    "ko": "text",
    "publisher": "KRAFTON, Inc.",
    "major": false,
-   "reviews": 24805,
+   "reviews": 24802,
    "added": "2026-11-29",
    "sortedBy": "manual"
   },
@@ -14916,7 +14920,7 @@
    "ko": "text",
    "publisher": "BANDAI NAMCO Entertainment",
    "major": true,
-   "reviews": 17477,
+   "reviews": 17481,
    "added": "2026-11-29",
    "sortedBy": "manual"
   },
@@ -14938,7 +14942,7 @@
    "ko": "text",
    "publisher": "AnukenDev",
    "major": false,
-   "reviews": 25567,
+   "reviews": 25573,
    "added": "2026-11-29",
    "sortedBy": "manual"
   },
@@ -14961,7 +14965,7 @@
    "ko": "none",
    "publisher": "THQ Nordic",
    "major": false,
-   "reviews": 18025,
+   "reviews": 18030,
    "added": "2026-11-29",
    "sortedBy": "manual"
   },
@@ -14984,7 +14988,7 @@
    "ko": "text",
    "publisher": "Fair Games ApS",
    "major": false,
-   "reviews": 25039,
+   "reviews": 25046,
    "added": "2026-11-29",
    "sortedBy": "manual",
    "finalPrice": 10720,
@@ -15008,7 +15012,7 @@
    "ko": "none",
    "publisher": "Electronic Arts",
    "major": true,
-   "reviews": 31770,
+   "reviews": 31773,
    "added": "2026-11-29",
    "sortedBy": "manual"
   },
@@ -15031,7 +15035,7 @@
    "ko": "text",
    "publisher": "Bethesda Softworks",
    "major": true,
-   "reviews": 20005,
+   "reviews": 20008,
    "added": "2026-11-29",
    "sortedBy": "manual"
   },
@@ -15053,7 +15057,7 @@
    "ko": "none",
    "publisher": "Electronic Arts",
    "major": true,
-   "reviews": 26157,
+   "reviews": 26165,
    "added": "2026-11-29",
    "sortedBy": "manual"
   },
@@ -15075,7 +15079,7 @@
    "ko": "none",
    "publisher": "Electronic Arts",
    "major": true,
-   "reviews": 27922,
+   "reviews": 27937,
    "added": "2026-11-29",
    "sortedBy": "manual"
   },
@@ -15097,7 +15101,7 @@
    "ko": "none",
    "publisher": "Skywall Studios LLC",
    "major": false,
-   "reviews": 23706,
+   "reviews": 23703,
    "added": "2026-11-29",
    "sortedBy": "manual"
   },
@@ -15119,7 +15123,7 @@
    "ko": "text",
    "publisher": "Paradox Interactive",
    "major": false,
-   "reviews": 17698,
+   "reviews": 17704,
    "added": "2026-11-29",
    "sortedBy": "manual"
   },
@@ -15142,7 +15146,7 @@
    "ko": "text",
    "publisher": "Donkey Crew",
    "major": false,
-   "reviews": 20665,
+   "reviews": 20676,
    "added": "2026-11-29",
    "sortedBy": "manual",
    "finalPrice": 21120,
@@ -15166,7 +15170,7 @@
    "ko": "audio",
    "publisher": "Xbox Game Studios",
    "major": true,
-   "reviews": 21545,
+   "reviews": 21552,
    "added": "2026-11-29",
    "sortedBy": "manual"
   },
@@ -15188,7 +15192,7 @@
    "ko": "text",
    "publisher": "Vector3 Studio",
    "major": false,
-   "reviews": 20804,
+   "reviews": 20815,
    "added": "2026-11-29",
    "sortedBy": "manual"
   },
@@ -15210,7 +15214,7 @@
    "ko": "none",
    "publisher": "f13rce",
    "major": false,
-   "reviews": 219,
+   "reviews": 223,
    "added": "2026-11-29",
    "sortedBy": "manual"
   },
@@ -15233,7 +15237,7 @@
    "ko": "none",
    "publisher": "Deaf Tone Games",
    "major": false,
-   "reviews": 397,
+   "reviews": 402,
    "added": "2026-11-29",
    "sortedBy": "manual"
   },
@@ -15256,7 +15260,7 @@
    "ko": "text",
    "publisher": "Ubisoft Entertainment",
    "major": true,
-   "reviews": 33484,
+   "reviews": 33509,
    "added": "2026-11-29",
    "sortedBy": "manual"
   },
@@ -15278,7 +15282,7 @@
    "ko": "none",
    "publisher": "astragon Entertainment",
    "major": false,
-   "reviews": 510,
+   "reviews": 511,
    "added": "2026-11-29",
    "sortedBy": "manual"
   },
@@ -15301,7 +15305,7 @@
    "ko": "audio",
    "publisher": "Xbox Game Studios",
    "major": true,
-   "reviews": 23128,
+   "reviews": 23154,
    "added": "2026-11-29",
    "sortedBy": "manual"
   },
@@ -15347,7 +15351,7 @@
    "ko": "none",
    "publisher": "Sandy Dingo Games",
    "major": false,
-   "reviews": 287,
+   "reviews": 289,
    "added": "2026-11-29",
    "sortedBy": "manual"
   },
@@ -15369,7 +15373,7 @@
    "ko": "text",
    "publisher": "Qooland Games",
    "major": false,
-   "reviews": 18910,
+   "reviews": 18914,
    "added": "2026-11-29",
    "sortedBy": "manual",
    "finalPrice": 19200,
@@ -15394,7 +15398,7 @@
    "ko": "text",
    "publisher": "Ubisoft",
    "major": true,
-   "reviews": 26256,
+   "reviews": 26270,
    "added": "2026-11-29",
    "sortedBy": "manual"
   },
@@ -15440,7 +15444,7 @@
    "ko": "audio",
    "publisher": "BG Productions",
    "major": false,
-   "reviews": 16208,
+   "reviews": 16217,
    "added": "2026-11-29",
    "sortedBy": "manual"
   },
@@ -15464,7 +15468,7 @@
    "ko": "text",
    "publisher": "Hooded Horse",
    "major": false,
-   "reviews": 22475,
+   "reviews": 22495,
    "added": "2026-11-29",
    "sortedBy": "manual"
   },
@@ -15486,7 +15490,7 @@
    "ko": "text",
    "publisher": "Neos Corporation",
    "major": false,
-   "reviews": 239,
+   "reviews": 240,
    "added": "2026-11-29",
    "sortedBy": "manual"
   },
@@ -15509,7 +15513,7 @@
    "ko": "text",
    "publisher": "Paradox Interactive",
    "major": false,
-   "reviews": 29305,
+   "reviews": 29325,
    "added": "2026-11-29",
    "sortedBy": "manual"
   },
@@ -15556,7 +15560,7 @@
    "ko": "audio",
    "publisher": "Activision",
    "major": true,
-   "reviews": 28703,
+   "reviews": 28723,
    "added": "2026-11-29",
    "sortedBy": "manual"
   },
@@ -15578,7 +15582,7 @@
    "ko": "none",
    "publisher": "Beyond Worlds GmbH",
    "major": false,
-   "reviews": 177,
+   "reviews": 178,
    "added": "2026-11-29",
    "sortedBy": "manual"
   },
@@ -15601,7 +15605,7 @@
    "ko": "text",
    "publisher": "InSpades",
    "major": false,
-   "reviews": 210,
+   "reviews": 211,
    "added": "2026-11-29",
    "sortedBy": "manual"
   },
@@ -15624,7 +15628,7 @@
    "ko": "text",
    "publisher": "Blockage",
    "major": false,
-   "reviews": 252,
+   "reviews": 253,
    "added": "2026-11-29",
    "sortedBy": "manual"
   },
@@ -15693,7 +15697,7 @@
    "ko": "none",
    "publisher": "Malum Games",
    "major": false,
-   "reviews": 351,
+   "reviews": 352,
    "added": "2026-11-29",
    "sortedBy": "manual"
   },
@@ -15740,7 +15744,7 @@
    "ko": "none",
    "publisher": "Activision",
    "major": true,
-   "reviews": 15818,
+   "reviews": 15821,
    "added": "2026-11-30",
    "sortedBy": "manual"
   },
@@ -15763,7 +15767,7 @@
    "ko": "none",
    "publisher": "Activision",
    "major": true,
-   "reviews": 11215,
+   "reviews": 11216,
    "added": "2026-11-30",
    "sortedBy": "manual"
   },
@@ -15810,7 +15814,7 @@
    "ko": "none",
    "publisher": "Tripwire Presents",
    "major": false,
-   "reviews": 10973,
+   "reviews": 10975,
    "added": "2026-11-30",
    "sortedBy": "manual"
   },
@@ -15834,7 +15838,7 @@
    "ko": "text",
    "publisher": "Gamious",
    "major": false,
-   "reviews": 13255,
+   "reviews": 13254,
    "added": "2026-11-30",
    "sortedBy": "manual"
   },
@@ -15857,7 +15861,7 @@
    "ko": "text",
    "publisher": "CI Games",
    "major": false,
-   "reviews": 15307,
+   "reviews": 15311,
    "added": "2026-11-30",
    "sortedBy": "manual"
   },
@@ -15880,7 +15884,7 @@
    "ko": "none",
    "publisher": "LuGus Studios",
    "major": false,
-   "reviews": 14116,
+   "reviews": 14123,
    "added": "2026-11-30",
    "sortedBy": "manual"
   },
@@ -15904,7 +15908,7 @@
    "ko": "text",
    "publisher": "ColdGames",
    "major": false,
-   "reviews": 12777,
+   "reviews": 12781,
    "added": "2026-11-30",
    "sortedBy": "manual"
   },
@@ -15928,7 +15932,7 @@
    "ko": "none",
    "publisher": "Greens s.r.o.",
    "major": false,
-   "reviews": 21064,
+   "reviews": 21063,
    "added": "2026-11-30",
    "sortedBy": "manual"
   },
@@ -15951,7 +15955,7 @@
    "ko": "none",
    "publisher": "Devolver Digital",
    "major": false,
-   "reviews": 11504,
+   "reviews": 11506,
    "added": "2026-11-30",
    "sortedBy": "manual"
   },
@@ -15975,7 +15979,7 @@
    "ko": "text",
    "publisher": "New Blood Interactive",
    "major": false,
-   "reviews": 22248,
+   "reviews": 22249,
    "added": "2026-11-30",
    "sortedBy": "manual"
   },
@@ -15997,7 +16001,7 @@
    "ko": "text",
    "publisher": "Snail Games USA",
    "major": false,
-   "reviews": 11357,
+   "reviews": 11359,
    "added": "2026-11-30",
    "sortedBy": "manual"
   },
@@ -16020,7 +16024,7 @@
    "ko": "text",
    "publisher": "Nacon",
    "major": false,
-   "reviews": 12790,
+   "reviews": 12799,
    "added": "2026-11-30",
    "sortedBy": "manual"
   },
@@ -16043,7 +16047,7 @@
    "ko": "text",
    "publisher": "BANDAI NAMCO Entertainment",
    "major": true,
-   "reviews": 15483,
+   "reviews": 15482,
    "added": "2026-11-30",
    "sortedBy": "manual"
   },
@@ -16067,7 +16071,7 @@
    "ko": "none",
    "publisher": "Walternate Realities",
    "major": false,
-   "reviews": 12231,
+   "reviews": 12233,
    "added": "2026-11-30",
    "sortedBy": "manual"
   },
@@ -16090,7 +16094,7 @@
    "ko": "none",
    "publisher": "Team17",
    "major": false,
-   "reviews": 10503,
+   "reviews": 10504,
    "added": "2026-11-30",
    "sortedBy": "manual"
   },
@@ -16112,7 +16116,7 @@
    "ko": "text",
    "publisher": "Prime Matter",
    "major": false,
-   "reviews": 11796,
+   "reviews": 11798,
    "added": "2026-11-30",
    "sortedBy": "manual"
   },
@@ -16135,7 +16139,7 @@
    "ko": "text",
    "publisher": "Balor Games",
    "major": false,
-   "reviews": 12502,
+   "reviews": 12501,
    "added": "2026-11-30",
    "sortedBy": "manual"
   },
@@ -16183,7 +16187,7 @@
    "ko": "none",
    "publisher": "eduweb",
    "major": false,
-   "reviews": 11855,
+   "reviews": 11860,
    "added": "2026-11-30",
    "sortedBy": "manual"
   },
@@ -16206,7 +16210,7 @@
    "ko": "text",
    "publisher": "THQ Nordic",
    "major": false,
-   "reviews": 14563,
+   "reviews": 14564,
    "added": "2026-11-30",
    "sortedBy": "manual"
   },
@@ -16229,7 +16233,7 @@
    "ko": "text",
    "publisher": "CI Games",
    "major": false,
-   "reviews": 11153,
+   "reviews": 11157,
    "added": "2026-11-30",
    "sortedBy": "manual"
   },
@@ -16275,7 +16279,7 @@
    "ko": "text",
    "publisher": "BANDAI NAMCO Entertainment Inc.",
    "major": true,
-   "reviews": 11020,
+   "reviews": 11026,
    "added": "2026-11-30",
    "sortedBy": "manual"
   },
@@ -16297,7 +16301,7 @@
    "ko": "text",
    "publisher": "Focus Entertainment",
    "major": false,
-   "reviews": 10457,
+   "reviews": 10459,
    "added": "2026-11-30",
    "sortedBy": "manual"
   },
@@ -16319,7 +16323,7 @@
    "ko": "none",
    "publisher": "Reiza Studios",
    "major": false,
-   "reviews": 12450,
+   "reviews": 12453,
    "added": "2026-11-30",
    "sortedBy": "manual"
   },
@@ -16342,7 +16346,7 @@
    "ko": "none",
    "publisher": "CarX Technologies, LLC",
    "major": false,
-   "reviews": 18153,
+   "reviews": 18165,
    "added": "2026-11-30",
    "sortedBy": "manual"
   },
@@ -16365,7 +16369,7 @@
    "ko": "text",
    "publisher": "CAPCOM Co., Ltd.",
    "major": true,
-   "reviews": 11937,
+   "reviews": 11936,
    "added": "2026-11-30",
    "sortedBy": "manual",
    "finalPrice": 12450,
@@ -16390,7 +16394,7 @@
    "ko": "none",
    "publisher": "Corvostudio di Amadei Marco",
    "major": false,
-   "reviews": 15834,
+   "reviews": 15847,
    "added": "2026-11-30",
    "sortedBy": "manual"
   },
@@ -16458,7 +16462,7 @@
    "ko": "none",
    "publisher": "Eugen Systems",
    "major": false,
-   "reviews": 14935,
+   "reviews": 14938,
    "added": "2026-11-30",
    "sortedBy": "manual"
   },
@@ -16480,7 +16484,7 @@
    "ko": "text",
    "publisher": "indie.io",
    "major": false,
-   "reviews": 11981,
+   "reviews": 11984,
    "added": "2026-11-30",
    "sortedBy": "manual",
    "finalPrice": 13970,
@@ -16504,7 +16508,7 @@
    "ko": "none",
    "publisher": "Electronic Arts",
    "major": true,
-   "reviews": 10654,
+   "reviews": 10658,
    "added": "2026-11-30",
    "sortedBy": "manual"
   },
@@ -16527,7 +16531,7 @@
    "ko": "text",
    "publisher": "Electronic Arts",
    "major": true,
-   "reviews": 10683,
+   "reviews": 10684,
    "added": "2026-11-30",
    "sortedBy": "manual"
   },
@@ -16549,7 +16553,7 @@
    "ko": "audio",
    "publisher": "Activision",
    "major": true,
-   "reviews": 10492,
+   "reviews": 10499,
    "added": "2026-11-30",
    "sortedBy": "manual"
   },
@@ -16572,7 +16576,7 @@
    "ko": "none",
    "publisher": "Shockfront Studios",
    "major": false,
-   "reviews": 11422,
+   "reviews": 11435,
    "added": "2026-11-30",
    "sortedBy": "manual"
   },
@@ -16596,7 +16600,7 @@
    "ko": "text",
    "publisher": "Studio 397",
    "major": false,
-   "reviews": 16126,
+   "reviews": 16139,
    "added": "2026-11-30",
    "sortedBy": "manual"
   },
@@ -16618,7 +16622,7 @@
    "ko": "text",
    "publisher": "Xbox Game Studios",
    "major": true,
-   "reviews": 12388,
+   "reviews": 12392,
    "added": "2026-11-30",
    "sortedBy": "manual"
   },
@@ -16664,7 +16668,7 @@
    "ko": "none",
    "publisher": "LEVEL5 Inc.",
    "major": false,
-   "reviews": 11288,
+   "reviews": 11289,
    "added": "2026-11-30",
    "sortedBy": "manual"
   },
@@ -16686,7 +16690,7 @@
    "ko": "text",
    "publisher": "North Beach Games",
    "major": false,
-   "reviews": 10457,
+   "reviews": 10459,
    "added": "2026-11-30",
    "sortedBy": "manual"
   },
@@ -16704,11 +16708,11 @@
    "price": 20000,
    "kind": "gem",
    "release": "2026-11-06",
-   "header": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2950410/2810d3bd19673cf6b62796e673b15fd496bcefdd/header_alt_assets_0.jpg",
+   "header": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2950410/7334892463520e23118da6e91cbb789f3eb4e9dc/header.jpg",
    "ko": "audio",
    "publisher": "No Deadlines",
    "major": false,
-   "reviews": 122,
+   "reviews": 123,
    "added": "2026-11-30",
    "sortedBy": "manual"
   },
@@ -16730,7 +16734,7 @@
    "ko": "text",
    "publisher": "FuturLab",
    "major": false,
-   "reviews": 11347,
+   "reviews": 11353,
    "added": "2026-11-30",
    "sortedBy": "manual",
    "finalPrice": 20250,
@@ -16755,7 +16759,7 @@
    "ko": "text",
    "publisher": "Ubisoft",
    "major": true,
-   "reviews": 12961,
+   "reviews": 12968,
    "added": "2026-11-30",
    "sortedBy": "manual"
   },
@@ -16802,7 +16806,7 @@
    "ko": "none",
    "publisher": "Jackbox Games, Inc.",
    "major": false,
-   "reviews": 119,
+   "reviews": 120,
    "added": "2026-11-30",
    "sortedBy": "manual"
   },
@@ -16869,7 +16873,7 @@
    "ko": "text",
    "publisher": "Swiplay",
    "major": false,
-   "reviews": 143,
+   "reviews": 146,
    "added": "2026-11-30",
    "sortedBy": "manual"
   },
@@ -16914,7 +16918,7 @@
    "ko": "none",
    "publisher": "Paradox Interactive",
    "major": false,
-   "reviews": 9919,
+   "reviews": 9918,
    "added": "2026-11-30",
    "sortedBy": "manual"
   },
@@ -16937,7 +16941,7 @@
    "ko": "text",
    "publisher": "Monochrome, Inc",
    "major": false,
-   "reviews": 10059,
+   "reviews": 10058,
    "added": "2026-11-30",
    "sortedBy": "manual"
   },
@@ -16960,7 +16964,7 @@
    "ko": "none",
    "publisher": "BlackMill Games",
    "major": false,
-   "reviews": 28997,
+   "reviews": 28998,
    "added": "2026-11-30",
    "sortedBy": "manual",
    "finalPrice": 4300,
@@ -16985,7 +16989,7 @@
    "ko": "text",
    "publisher": "Beamdog",
    "major": false,
-   "reviews": 9615,
+   "reviews": 9617,
    "added": "2026-11-30",
    "sortedBy": "manual"
   },
@@ -17097,7 +17101,7 @@
    "ko": "text",
    "publisher": "Xbox Game Studios",
    "major": true,
-   "reviews": 8774,
+   "reviews": 8777,
    "added": "2026-11-30",
    "sortedBy": "manual"
   },
@@ -17120,7 +17124,7 @@
    "ko": "text",
    "publisher": "Ultimate Games S.A.",
    "major": false,
-   "reviews": 8375,
+   "reviews": 8376,
    "added": "2026-11-30",
    "sortedBy": "manual"
   },
@@ -17142,7 +17146,7 @@
    "ko": "none",
    "publisher": "Slitherine Ltd.",
    "major": false,
-   "reviews": 8227,
+   "reviews": 8228,
    "added": "2026-11-30",
    "sortedBy": "manual"
   },
@@ -17165,7 +17169,7 @@
    "ko": "text",
    "publisher": "Fluppisoft GmbH",
    "major": false,
-   "reviews": 54835,
+   "reviews": 54850,
    "added": "2026-11-30",
    "sortedBy": "manual",
    "finalPrice": 12600,
@@ -17189,7 +17193,7 @@
    "ko": "none",
    "publisher": "Geometa",
    "major": false,
-   "reviews": 55421,
+   "reviews": 55427,
    "added": "2026-11-30",
    "sortedBy": "manual"
   },
@@ -17211,7 +17215,7 @@
    "ko": "text",
    "publisher": "Total Mayhem Games",
    "major": false,
-   "reviews": 9159,
+   "reviews": 9161,
    "added": "2026-11-30",
    "sortedBy": "manual",
    "finalPrice": 2750,
@@ -17236,7 +17240,7 @@
    "ko": "text",
    "publisher": "KillHouse Games",
    "major": false,
-   "reviews": 8852,
+   "reviews": 8857,
    "added": "2026-11-30",
    "sortedBy": "manual"
   },
@@ -17259,7 +17263,7 @@
    "ko": "text",
    "publisher": "Rebellion",
    "major": false,
-   "reviews": 10348,
+   "reviews": 10351,
    "added": "2026-11-30",
    "sortedBy": "manual"
   },
@@ -17282,7 +17286,7 @@
    "ko": "text",
    "publisher": "Other Tales Interactive",
    "major": false,
-   "reviews": 10300,
+   "reviews": 10302,
    "added": "2026-11-30",
    "sortedBy": "manual"
   },
@@ -17305,7 +17309,7 @@
    "ko": "audio",
    "publisher": "Omeda Studios",
    "major": false,
-   "reviews": 8657,
+   "reviews": 8658,
    "added": "2026-11-30",
    "sortedBy": "manual"
   },
@@ -17328,7 +17332,7 @@
    "ko": "text",
    "publisher": "Enhance",
    "major": false,
-   "reviews": 8548,
+   "reviews": 8552,
    "added": "2026-11-30",
    "sortedBy": "manual",
    "finalPrice": 20500,
@@ -17376,7 +17380,7 @@
    "ko": "text",
    "publisher": "Monster Couch",
    "major": false,
-   "reviews": 10031,
+   "reviews": 10035,
    "added": "2026-11-30",
    "sortedBy": "manual"
   },
@@ -17399,7 +17403,7 @@
    "ko": "text",
    "publisher": "NEXT Studios",
    "major": false,
-   "reviews": 9210,
+   "reviews": 9215,
    "added": "2026-11-30",
    "sortedBy": "manual"
   },
@@ -17421,7 +17425,7 @@
    "ko": "text",
    "publisher": "HypeTrain Digital",
    "major": false,
-   "reviews": 8927,
+   "reviews": 8928,
    "added": "2026-11-30",
    "sortedBy": "manual",
    "finalPrice": 17000,
@@ -17445,7 +17449,7 @@
    "ko": "none",
    "publisher": "Milestone S.r.l.",
    "major": false,
-   "reviews": 9953,
+   "reviews": 9954,
    "added": "2026-11-30",
    "sortedBy": "manual",
    "finalPrice": 6720,
@@ -17470,7 +17474,7 @@
    "ko": "none",
    "publisher": "Electronic Arts",
    "major": true,
-   "reviews": 9534,
+   "reviews": 9540,
    "added": "2026-11-30",
    "sortedBy": "manual"
   },
@@ -17515,7 +17519,7 @@
    "ko": "none",
    "publisher": "Ravenhood Games",
    "major": false,
-   "reviews": 9445,
+   "reviews": 9446,
    "added": "2026-11-30",
    "sortedBy": "manual",
    "finalPrice": 4400,
@@ -17540,7 +17544,7 @@
    "ko": "text",
    "publisher": "Lasengle Inc.",
    "major": false,
-   "reviews": 9257,
+   "reviews": 9260,
    "added": "2026-11-30",
    "sortedBy": "manual"
   },
@@ -17562,7 +17566,7 @@
    "ko": "text",
    "publisher": "3D Realms",
    "major": false,
-   "reviews": 10274,
+   "reviews": 10281,
    "added": "2026-11-30",
    "sortedBy": "manual"
   },
@@ -17607,7 +17611,7 @@
    "ko": "text",
    "publisher": "Far From Home",
    "major": false,
-   "reviews": 8259,
+   "reviews": 8262,
    "added": "2026-11-30",
    "sortedBy": "manual",
    "finalPrice": 12800,
@@ -17632,7 +17636,7 @@
    "ko": "text",
    "publisher": "Dotemu",
    "major": false,
-   "reviews": 9862,
+   "reviews": 9867,
    "added": "2026-11-30",
    "sortedBy": "manual"
   },
@@ -17655,7 +17659,7 @@
    "ko": "text",
    "publisher": "Motion Twin",
    "major": false,
-   "reviews": 9263,
+   "reviews": 9265,
    "added": "2026-11-30",
    "sortedBy": "manual",
    "finalPrice": 16800,
@@ -17680,7 +17684,7 @@
    "ko": "none",
    "publisher": "VECTOR INTERACTIVE PTY LTD",
    "major": false,
-   "reviews": 9619,
+   "reviews": 9633,
    "added": "2026-11-30",
    "sortedBy": "manual"
   },
@@ -17703,7 +17707,7 @@
    "ko": "text",
    "publisher": "Games Of Tomorrow GmbH",
    "major": false,
-   "reviews": 9286,
+   "reviews": 9299,
    "added": "2026-11-30",
    "sortedBy": "manual"
   },
@@ -17726,7 +17730,7 @@
    "ko": "text",
    "publisher": "Samar Studio",
    "major": false,
-   "reviews": 9494,
+   "reviews": 9493,
    "added": "2026-11-30",
    "sortedBy": "manual"
   },
@@ -17750,7 +17754,7 @@
    "ko": "text",
    "publisher": "Sunblink",
    "major": false,
-   "reviews": 10326,
+   "reviews": 10334,
    "added": "2026-11-30",
    "sortedBy": "manual"
   },
@@ -17773,7 +17777,7 @@
    "ko": "text",
    "publisher": "No Ceiling Games",
    "major": false,
-   "reviews": 8927,
+   "reviews": 8930,
    "added": "2026-11-30",
    "sortedBy": "manual"
   },
@@ -17796,7 +17800,7 @@
    "ko": "text",
    "publisher": "505 Games",
    "major": false,
-   "reviews": 10095,
+   "reviews": 10096,
    "added": "2026-11-30",
    "sortedBy": "manual"
   },
@@ -17911,7 +17915,7 @@
    "ko": "text",
    "publisher": "Shiro Games",
    "major": false,
-   "reviews": 9365,
+   "reviews": 9369,
    "added": "2026-11-30",
    "sortedBy": "manual",
    "finalPrice": 16000,
@@ -18006,7 +18010,7 @@
    "ko": "none",
    "publisher": "Barji",
    "major": false,
-   "reviews": 106,
+   "reviews": 107,
    "added": "2026-11-30",
    "sortedBy": "manual"
   },
@@ -18028,7 +18032,7 @@
    "ko": "text",
    "publisher": "Sykes Games",
    "major": false,
-   "reviews": 518,
+   "reviews": 538,
    "added": "2026-11-30",
    "sortedBy": "manual"
   },
@@ -18051,7 +18055,7 @@
    "ko": "text",
    "publisher": "Capcom",
    "major": true,
-   "reviews": 6294,
+   "reviews": 6296,
    "added": "2026-12-01",
    "sortedBy": "manual",
    "finalPrice": 6200,
@@ -18076,7 +18080,7 @@
    "ko": "text",
    "publisher": "SNK CORPORATION",
    "major": false,
-   "reviews": 7028,
+   "reviews": 7030,
    "added": "2026-12-01",
    "sortedBy": "manual"
   },
@@ -18098,7 +18102,7 @@
    "ko": "none",
    "publisher": "BANDAI NAMCO Entertainment",
    "major": true,
-   "reviews": 7286,
+   "reviews": 7287,
    "added": "2026-12-01",
    "sortedBy": "manual"
   },
@@ -18122,7 +18126,7 @@
    "ko": "none",
    "publisher": "Frozenbyte",
    "major": false,
-   "reviews": 7316,
+   "reviews": 7319,
    "added": "2026-12-01",
    "sortedBy": "manual"
   },
@@ -18145,7 +18149,7 @@
    "ko": "none",
    "publisher": "Coredumping",
    "major": false,
-   "reviews": 7683,
+   "reviews": 7685,
    "added": "2026-12-01",
    "sortedBy": "manual"
   },
@@ -18164,15 +18168,13 @@
    "price": 32000,
    "kind": "gem",
    "release": "2018-11-29",
-   "header": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/453090/c87df8de5758e3c88aa882736f9d6adfec4e12df/header_alt_assets_8.jpg",
+   "header": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/453090/header.jpg",
    "ko": "text",
    "publisher": "Texel Raptor",
    "major": false,
-   "reviews": 6872,
+   "reviews": 6873,
    "added": "2026-12-01",
-   "sortedBy": "manual",
-   "finalPrice": 8000,
-   "discount": 75
+   "sortedBy": "manual"
   },
   {
    "appid": 491540,
@@ -18216,7 +18218,7 @@
    "ko": "text",
    "publisher": "Arc System Works",
    "major": false,
-   "reviews": 8052,
+   "reviews": 8053,
    "added": "2026-12-01",
    "sortedBy": "manual"
   },
@@ -18288,7 +18290,7 @@
    "ko": "text",
    "publisher": "Hooded Horse",
    "major": false,
-   "reviews": 6245,
+   "reviews": 6250,
    "added": "2026-12-01",
    "sortedBy": "manual"
   },
@@ -18333,7 +18335,7 @@
    "ko": "none",
    "publisher": "Bethesda Softworks",
    "major": true,
-   "reviews": 6365,
+   "reviews": 6364,
    "added": "2026-12-01",
    "sortedBy": "manual"
   },
@@ -18423,7 +18425,7 @@
    "ko": "text",
    "publisher": "KOEI TECMO GAMES CO., LTD.",
    "major": true,
-   "reviews": 6601,
+   "reviews": 6602,
    "added": "2026-12-01",
    "sortedBy": "manual"
   },
@@ -18445,7 +18447,7 @@
    "ko": "text",
    "publisher": "Max Ent Games Ltd",
    "major": false,
-   "reviews": 8224,
+   "reviews": 8228,
    "added": "2026-12-01",
    "sortedBy": "manual",
    "finalPrice": 7500,
@@ -18515,7 +18517,7 @@
    "ko": "text",
    "publisher": "BANDAI NAMCO Entertainment",
    "major": true,
-   "reviews": 7795,
+   "reviews": 7797,
    "added": "2026-12-01",
    "sortedBy": "manual"
   },
@@ -18537,7 +18539,7 @@
    "ko": "none",
    "publisher": "Eugen Systems",
    "major": false,
-   "reviews": 8100,
+   "reviews": 8101,
    "added": "2026-12-01",
    "sortedBy": "manual"
   },
@@ -18628,7 +18630,7 @@
    "ko": "text",
    "publisher": "Twin Sails Interactive",
    "major": false,
-   "reviews": 6142,
+   "reviews": 6145,
    "added": "2026-12-01",
    "sortedBy": "manual"
   },
@@ -18675,7 +18677,7 @@
    "ko": "text",
    "publisher": "Nezon Production",
    "major": false,
-   "reviews": 7253,
+   "reviews": 7255,
    "added": "2026-12-01",
    "sortedBy": "manual"
   },
@@ -18721,7 +18723,7 @@
    "ko": "text",
    "publisher": "Nacon",
    "major": false,
-   "reviews": 6737,
+   "reviews": 6739,
    "added": "2026-12-01",
    "sortedBy": "manual",
    "finalPrice": 10200,
@@ -18745,7 +18747,7 @@
    "ko": "text",
    "publisher": "Team17",
    "major": false,
-   "reviews": 7270,
+   "reviews": 7271,
    "added": "2026-12-01",
    "sortedBy": "manual"
   },
@@ -18767,7 +18769,7 @@
    "ko": "text",
    "publisher": "Eggcode",
    "major": false,
-   "reviews": 7430,
+   "reviews": 7431,
    "added": "2026-12-01",
    "sortedBy": "manual"
   },
@@ -18812,9 +18814,11 @@
    "ko": "none",
    "publisher": "Avalanche Studios",
    "major": false,
-   "reviews": 6166,
+   "reviews": 6168,
    "added": "2026-12-01",
-   "sortedBy": "manual"
+   "sortedBy": "manual",
+   "finalPrice": 6200,
+   "discount": 80
   },
   {
    "appid": 1477590,
@@ -18835,7 +18839,7 @@
    "ko": "text",
    "publisher": "Neonovice Co., Ltd.",
    "major": false,
-   "reviews": 6055,
+   "reviews": 6056,
    "added": "2026-12-01",
    "sortedBy": "manual"
   },
@@ -18857,7 +18861,7 @@
    "ko": "text",
    "publisher": "Stardock Entertainment",
    "major": false,
-   "reviews": 7324,
+   "reviews": 7325,
    "added": "2026-12-01",
    "sortedBy": "manual"
   },
@@ -18903,7 +18907,7 @@
    "ko": "audio",
    "publisher": "PlayStation Publishing LLC",
    "major": true,
-   "reviews": 6772,
+   "reviews": 6775,
    "added": "2026-12-01",
    "sortedBy": "manual"
   },
@@ -18948,7 +18952,7 @@
    "ko": "text",
    "publisher": "Toplitz Productions",
    "major": false,
-   "reviews": 6742,
+   "reviews": 6744,
    "added": "2026-12-01",
    "sortedBy": "manual",
    "finalPrice": 16000,
@@ -18966,15 +18970,13 @@
    ],
    "desc": "타락한 숲의 짐승을 사냥하며 장비를 키우는 클레이의 협동 액션",
    "price": 31000,
-   "finalPrice": 20460,
-   "discount": 34,
    "kind": "gem",
    "release": "2026-03-03",
    "header": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2015270/bc61ba6b2b9c8614f4a1b4e638dde5fcd50be5e0/header_alt_assets_3.jpg",
    "ko": "none",
    "publisher": "Klei Entertainment",
    "major": false,
-   "reviews": 7632,
+   "reviews": 7634,
    "added": "2026-12-01",
    "sortedBy": "manual"
   },
@@ -18997,7 +18999,7 @@
    "ko": "text",
    "publisher": "Focus Entetainment",
    "major": false,
-   "reviews": 6687,
+   "reviews": 6690,
    "added": "2026-12-01",
    "sortedBy": "manual"
   },
@@ -19020,7 +19022,7 @@
    "ko": "none",
    "publisher": "Aether Studios",
    "major": false,
-   "reviews": 7221,
+   "reviews": 7224,
    "added": "2026-12-01",
    "sortedBy": "manual",
    "finalPrice": 16000,
@@ -19045,7 +19047,7 @@
    "ko": "audio",
    "publisher": "D3PUBLISHER",
    "major": false,
-   "reviews": 6300,
+   "reviews": 6301,
    "added": "2026-12-01",
    "sortedBy": "manual"
   },
@@ -19071,7 +19073,7 @@
    "ko": "audio",
    "publisher": "Weakfish Interactive",
    "major": false,
-   "reviews": 7151,
+   "reviews": 7156,
    "added": "2026-12-01",
    "sortedBy": "manual"
   },
@@ -19094,7 +19096,7 @@
    "ko": "audio",
    "publisher": "Netmarble",
    "major": false,
-   "reviews": 7938,
+   "reviews": 7943,
    "added": "2026-12-01",
    "sortedBy": "manual"
   },
@@ -19116,7 +19118,7 @@
    "ko": "text",
    "publisher": "Ultimate Games S.A.",
    "major": false,
-   "reviews": 6682,
+   "reviews": 6689,
    "added": "2026-12-01",
    "sortedBy": "manual"
   },
@@ -19139,7 +19141,7 @@
    "ko": "none",
    "publisher": "Devotion Interactive",
    "major": false,
-   "reviews": 6297,
+   "reviews": 6305,
    "added": "2026-12-01",
    "sortedBy": "manual"
   },
@@ -19161,7 +19163,7 @@
    "ko": "text",
    "publisher": "GG Publishing",
    "major": false,
-   "reviews": 7010,
+   "reviews": 7013,
    "added": "2026-12-01",
    "sortedBy": "manual"
   },
@@ -19206,7 +19208,7 @@
    "ko": "none",
    "publisher": "iRacing.com Motorsport Simulations",
    "major": false,
-   "reviews": 6299,
+   "reviews": 6301,
    "added": "2026-12-01",
    "sortedBy": "manual"
   },
@@ -19300,7 +19302,7 @@
    "ko": "none",
    "publisher": "Jackbox Games, Inc.",
    "major": false,
-   "reviews": 5184,
+   "reviews": 5185,
    "added": "2026-12-01",
    "sortedBy": "manual"
   },
@@ -19323,7 +19325,7 @@
    "ko": "none",
    "publisher": "Superboss Games",
    "major": false,
-   "reviews": 5458,
+   "reviews": 5459,
    "added": "2026-12-01",
    "sortedBy": "manual"
   },
@@ -19345,7 +19347,7 @@
    "ko": "text",
    "publisher": "a2z Interactive",
    "major": false,
-   "reviews": 4885,
+   "reviews": 4886,
    "added": "2026-12-01",
    "sortedBy": "manual"
   },
@@ -19368,7 +19370,7 @@
    "ko": "text",
    "publisher": "Capcom",
    "major": true,
-   "reviews": 4811,
+   "reviews": 4812,
    "added": "2026-12-01",
    "sortedBy": "manual",
    "finalPrice": 7360,
@@ -19393,7 +19395,7 @@
    "ko": "none",
    "publisher": "SEGA",
    "major": true,
-   "reviews": 4691,
+   "reviews": 4692,
    "added": "2026-12-01",
    "sortedBy": "manual"
   },
@@ -19416,7 +19418,7 @@
    "ko": "none",
    "publisher": "Facepunch Studios",
    "major": false,
-   "reviews": 5944,
+   "reviews": 5968,
    "added": "2026-12-01",
    "sortedBy": "manual"
   },
@@ -19441,7 +19443,7 @@
    "ko": "text",
    "publisher": "Team17",
    "major": false,
-   "reviews": 5931,
+   "reviews": 5933,
    "added": "2026-12-01",
    "sortedBy": "manual"
   },
@@ -19465,7 +19467,7 @@
    "ko": "none",
    "publisher": "Destructive Creations",
    "major": false,
-   "reviews": 5832,
+   "reviews": 5835,
    "added": "2026-12-01",
    "sortedBy": "manual"
   },
@@ -19576,7 +19578,7 @@
    "ko": "text",
    "publisher": "Bandai Namco Entertainment",
    "major": true,
-   "reviews": 4919,
+   "reviews": 4920,
    "added": "2026-12-01",
    "sortedBy": "manual"
   },
@@ -19622,7 +19624,7 @@
    "ko": "text",
    "publisher": "Midjiwan AB",
    "major": false,
-   "reviews": 4858,
+   "reviews": 4860,
    "added": "2026-12-01",
    "sortedBy": "manual"
   },
@@ -19644,7 +19646,7 @@
    "ko": "none",
    "publisher": "Beamdog",
    "major": false,
-   "reviews": 4865,
+   "reviews": 4866,
    "added": "2026-12-01",
    "sortedBy": "manual"
   },
@@ -19714,7 +19716,7 @@
    "ko": "text",
    "publisher": "BANDAI NAMCO Entertainment",
    "major": true,
-   "reviews": 5014,
+   "reviews": 5013,
    "added": "2026-12-01",
    "sortedBy": "manual"
   },
@@ -19736,7 +19738,7 @@
    "ko": "none",
    "publisher": "Beawesome Games",
    "major": false,
-   "reviews": 6317,
+   "reviews": 6321,
    "added": "2026-12-01",
    "sortedBy": "manual",
    "finalPrice": 13650,
@@ -19828,7 +19830,7 @@
    "ko": "none",
    "publisher": "THQ Nordic",
    "major": false,
-   "reviews": 5926,
+   "reviews": 5927,
    "added": "2026-12-01",
    "sortedBy": "manual"
   },
@@ -19873,7 +19875,7 @@
    "ko": "text",
    "publisher": "Milestone S.r.l.",
    "major": false,
-   "reviews": 5484,
+   "reviews": 5483,
    "added": "2026-12-01",
    "sortedBy": "manual"
   },
@@ -19895,7 +19897,7 @@
    "ko": "text",
    "publisher": "Bandai Namco Entertainment",
    "major": true,
-   "reviews": 5033,
+   "reviews": 5034,
    "added": "2026-12-01",
    "sortedBy": "manual"
   },
@@ -19939,7 +19941,7 @@
    "ko": "text",
    "publisher": "Slitherine Ltd.",
    "major": false,
-   "reviews": 5152,
+   "reviews": 5155,
    "added": "2026-12-01",
    "sortedBy": "manual"
   },
@@ -19961,7 +19963,7 @@
    "ko": "text",
    "publisher": "Dreambyte Games",
    "major": false,
-   "reviews": 5072,
+   "reviews": 5071,
    "added": "2026-12-01",
    "sortedBy": "manual"
   },
@@ -19985,7 +19987,7 @@
    "ko": "audio",
    "publisher": "TFL Games",
    "major": false,
-   "reviews": 5648,
+   "reviews": 5651,
    "added": "2026-12-01",
    "sortedBy": "manual"
   },
@@ -20007,7 +20009,7 @@
    "ko": "text",
    "publisher": "Bandai Namco Entertainment Inc.",
    "major": true,
-   "reviews": 5001,
+   "reviews": 5004,
    "added": "2026-12-01",
    "sortedBy": "manual"
   },
@@ -20030,7 +20032,7 @@
    "ko": "none",
    "publisher": "The Arcade Crew",
    "major": false,
-   "reviews": 5227,
+   "reviews": 5229,
    "added": "2026-12-01",
    "sortedBy": "manual"
   },
@@ -20053,7 +20055,7 @@
    "ko": "text",
    "publisher": "Devolver Digital",
    "major": false,
-   "reviews": 4857,
+   "reviews": 4862,
    "added": "2026-12-01",
    "sortedBy": "manual"
   },
@@ -20075,7 +20077,7 @@
    "ko": "text",
    "publisher": "Gearbox Publishing",
    "major": true,
-   "reviews": 5481,
+   "reviews": 5482,
    "added": "2026-12-01",
    "sortedBy": "manual"
   },
@@ -20121,7 +20123,7 @@
    "ko": "text",
    "publisher": "Laminar Research",
    "major": false,
-   "reviews": 6706,
+   "reviews": 6708,
    "added": "2026-12-01",
    "sortedBy": "manual"
   },
@@ -20188,7 +20190,7 @@
    "ko": "text",
    "publisher": "Rebellion",
    "major": false,
-   "reviews": 5323,
+   "reviews": 5330,
    "added": "2026-12-01",
    "sortedBy": "manual"
   },
@@ -20210,7 +20212,7 @@
    "ko": "text",
    "publisher": "FiftyEight Studios",
    "major": false,
-   "reviews": 5823,
+   "reviews": 5826,
    "added": "2026-12-01",
    "sortedBy": "manual",
    "finalPrice": 5500,
@@ -20234,7 +20236,7 @@
    "ko": "text",
    "publisher": "Ubisoft",
    "major": true,
-   "reviews": 4771,
+   "reviews": 4773,
    "added": "2026-12-01",
    "sortedBy": "manual"
   },
@@ -20302,7 +20304,7 @@
    "ko": "text",
    "publisher": "Demon Max",
    "major": false,
-   "reviews": 4975,
+   "reviews": 4976,
    "added": "2026-12-01",
    "sortedBy": "manual"
   },
@@ -20324,7 +20326,7 @@
    "ko": "none",
    "publisher": "Sparpweed",
    "major": false,
-   "reviews": 4069,
+   "reviews": 4068,
    "added": "2026-12-02",
    "sortedBy": "manual"
   },
@@ -20460,7 +20462,7 @@
    "ko": "text",
    "publisher": "BANDAI NAMCO Entertainment",
    "major": true,
-   "reviews": 3754,
+   "reviews": 3756,
    "added": "2026-12-02",
    "sortedBy": "manual"
   },
@@ -20485,7 +20487,7 @@
    "ko": "none",
    "publisher": "Frozenbyte",
    "major": false,
-   "reviews": 4150,
+   "reviews": 4152,
    "added": "2026-12-02",
    "sortedBy": "manual"
   },
@@ -20507,7 +20509,7 @@
    "ko": "text",
    "publisher": "XSEED Games",
    "major": false,
-   "reviews": 4251,
+   "reviews": 4252,
    "added": "2026-12-02",
    "sortedBy": "manual"
   },
@@ -20574,7 +20576,7 @@
    "ko": "text",
    "publisher": "astragon Entertainment",
    "major": false,
-   "reviews": 4029,
+   "reviews": 4030,
    "added": "2026-12-02",
    "sortedBy": "manual"
   },
@@ -20596,7 +20598,7 @@
    "ko": "text",
    "publisher": "Slitherine Ltd.",
    "major": false,
-   "reviews": 3974,
+   "reviews": 3973,
    "added": "2026-12-02",
    "sortedBy": "manual"
   },
@@ -20618,7 +20620,7 @@
    "ko": "text",
    "publisher": "Bandai Namco Entertainment",
    "major": true,
-   "reviews": 4149,
+   "reviews": 4150,
    "added": "2026-12-02",
    "sortedBy": "manual"
   },
@@ -20663,7 +20665,7 @@
    "ko": "text",
    "publisher": "Ginormocorp Incorporated",
    "major": false,
-   "reviews": 4117,
+   "reviews": 4119,
    "added": "2026-12-02",
    "sortedBy": "manual"
   },
@@ -20709,7 +20711,7 @@
    "ko": "audio",
    "publisher": "NEXON",
    "major": false,
-   "reviews": 3685,
+   "reviews": 3686,
    "added": "2026-12-02",
    "sortedBy": "manual"
   },
@@ -20731,7 +20733,7 @@
    "ko": "text",
    "publisher": "Soda Den",
    "major": false,
-   "reviews": 3836,
+   "reviews": 3838,
    "added": "2026-12-02",
    "sortedBy": "manual"
   },
@@ -20756,7 +20758,7 @@
    "ko": "text",
    "publisher": "Burst2Flame Games",
    "major": false,
-   "reviews": 3557,
+   "reviews": 3561,
    "added": "2026-12-02",
    "sortedBy": "manual"
   },
@@ -20779,7 +20781,7 @@
    "ko": "text",
    "publisher": "Square Enix",
    "major": true,
-   "reviews": 3895,
+   "reviews": 3896,
    "added": "2026-12-02",
    "sortedBy": "manual"
   },
@@ -20801,7 +20803,7 @@
    "ko": "text",
    "publisher": "astragon Entertainment",
    "major": false,
-   "reviews": 3994,
+   "reviews": 3995,
    "added": "2026-12-02",
    "sortedBy": "manual"
   },
@@ -20895,7 +20897,7 @@
    "ko": "text",
    "publisher": "Infogrames",
    "major": false,
-   "reviews": 4275,
+   "reviews": 4276,
    "added": "2026-12-02",
    "sortedBy": "manual"
   },
@@ -20939,7 +20941,7 @@
    "ko": "text",
    "publisher": "Team17",
    "major": false,
-   "reviews": 3896,
+   "reviews": 3897,
    "added": "2026-12-02",
    "sortedBy": "manual",
    "finalPrice": 6750,
@@ -20985,7 +20987,7 @@
    "ko": "text",
    "publisher": "Nacon",
    "major": false,
-   "reviews": 3614,
+   "reviews": 3616,
    "added": "2026-12-02",
    "sortedBy": "manual"
   },
@@ -21007,7 +21009,7 @@
    "ko": "text",
    "publisher": "Twin Sails Interactive",
    "major": false,
-   "reviews": 4267,
+   "reviews": 4268,
    "added": "2026-12-02",
    "sortedBy": "manual"
   },
@@ -21029,7 +21031,7 @@
    "ko": "text",
    "publisher": "Activision",
    "major": true,
-   "reviews": 4335,
+   "reviews": 4340,
    "added": "2026-12-02",
    "sortedBy": "manual"
   },
@@ -21074,7 +21076,7 @@
    "ko": "text",
    "publisher": "Bohemia Interactive",
    "major": false,
-   "reviews": 3935,
+   "reviews": 3936,
    "added": "2026-12-02",
    "sortedBy": "manual"
   },
@@ -21141,7 +21143,7 @@
    "ko": "text",
    "publisher": "Breaker Games",
    "major": false,
-   "reviews": 4673,
+   "reviews": 4672,
    "added": "2026-12-02",
    "sortedBy": "manual",
    "finalPrice": 5500,
@@ -21168,7 +21170,7 @@
    "ko": "text",
    "publisher": "2K",
    "major": true,
-   "reviews": 4021,
+   "reviews": 4022,
    "added": "2026-12-02",
    "sortedBy": "manual"
   },
@@ -21191,7 +21193,7 @@
    "ko": "text",
    "publisher": "SNK CORPORATION",
    "major": false,
-   "reviews": 3595,
+   "reviews": 3604,
    "added": "2026-12-02",
    "sortedBy": "manual"
   },
@@ -21214,7 +21216,7 @@
    "ko": "text",
    "publisher": "Xbox Game Studios",
    "major": true,
-   "reviews": 4270,
+   "reviews": 4274,
    "added": "2026-12-02",
    "sortedBy": "manual"
   },
@@ -21238,7 +21240,7 @@
    "ko": "text",
    "publisher": "HypeTrain Digital",
    "major": false,
-   "reviews": 3725,
+   "reviews": 3727,
    "added": "2026-12-02",
    "sortedBy": "manual"
   },
@@ -21262,7 +21264,7 @@
    "ko": "text",
    "publisher": "TECOPARK",
    "major": false,
-   "reviews": 4146,
+   "reviews": 4148,
    "added": "2026-12-02",
    "sortedBy": "manual"
   },
@@ -21306,7 +21308,7 @@
    "ko": "text",
    "publisher": "Alcedo Games",
    "major": false,
-   "reviews": 4467,
+   "reviews": 4470,
    "added": "2026-12-02",
    "sortedBy": "manual",
    "finalPrice": 6600,
@@ -21354,7 +21356,7 @@
    "ko": "text",
    "publisher": "Big Distraction",
    "major": false,
-   "reviews": 4425,
+   "reviews": 4424,
    "added": "2026-12-02",
    "sortedBy": "manual"
   },
@@ -21376,7 +21378,7 @@
    "ko": "text",
    "publisher": "V12 Studio",
    "major": false,
-   "reviews": 3981,
+   "reviews": 3982,
    "added": "2026-12-02",
    "sortedBy": "manual"
   },
@@ -21399,7 +21401,7 @@
    "ko": "text",
    "publisher": "Activision",
    "major": true,
-   "reviews": 4537,
+   "reviews": 4538,
    "added": "2026-12-02",
    "sortedBy": "manual"
   },
@@ -21424,7 +21426,7 @@
    "ko": "text",
    "publisher": "Oro Interactive",
    "major": false,
-   "reviews": 4673,
+   "reviews": 4675,
    "added": "2026-12-02",
    "sortedBy": "manual"
   },
@@ -21447,7 +21449,7 @@
    "ko": "text",
    "publisher": "Quad Head",
    "major": false,
-   "reviews": 3818,
+   "reviews": 3822,
    "added": "2026-12-02",
    "sortedBy": "manual",
    "finalPrice": 6300,
@@ -21495,7 +21497,7 @@
    "ko": "text",
    "publisher": "Capcom",
    "major": true,
-   "reviews": 2762,
+   "reviews": 2765,
    "added": "2026-12-02",
    "sortedBy": "manual",
    "finalPrice": 6200,
@@ -21522,7 +21524,7 @@
    "ko": "none",
    "publisher": "New World Interactive",
    "major": false,
-   "reviews": 86236,
+   "reviews": 86244,
    "added": "2026-12-02",
    "sortedBy": "manual"
   },
@@ -21593,7 +21595,7 @@
    "ko": "text",
    "publisher": "XSEED Games",
    "major": false,
-   "reviews": 5025,
+   "reviews": 5026,
    "added": "2026-12-02",
    "sortedBy": "manual"
   },
@@ -21842,7 +21844,7 @@
    "ko": "text",
    "publisher": "Skystone Games",
    "major": false,
-   "reviews": 3393,
+   "reviews": 3394,
    "added": "2026-12-02",
    "sortedBy": "manual"
   },
@@ -21910,7 +21912,7 @@
    "ko": "text",
    "publisher": "Nacon",
    "major": false,
-   "reviews": 3927,
+   "reviews": 3931,
    "added": "2026-12-02",
    "sortedBy": "manual",
    "finalPrice": 3100,
@@ -21935,7 +21937,7 @@
    "ko": "none",
    "publisher": "Paradox Interactive",
    "major": false,
-   "reviews": 2994,
+   "reviews": 2995,
    "added": "2026-12-02",
    "sortedBy": "manual"
   },
@@ -21957,7 +21959,7 @@
    "ko": "none",
    "publisher": "Electronic Arts",
    "major": true,
-   "reviews": 3015,
+   "reviews": 3017,
    "added": "2026-12-02",
    "sortedBy": "manual"
   },
@@ -21979,7 +21981,7 @@
    "ko": "text",
    "publisher": "Rockstar Games",
    "major": true,
-   "reviews": 59809,
+   "reviews": 59810,
    "added": "2026-12-02",
    "sortedBy": "manual"
   },
@@ -22047,7 +22049,7 @@
    "ko": "text",
    "publisher": "PlayStation Publishing LLC",
    "major": true,
-   "reviews": 2940,
+   "reviews": 2944,
    "added": "2026-12-02",
    "sortedBy": "manual"
   },
@@ -22069,7 +22071,7 @@
    "ko": "none",
    "publisher": "Milestone S.r.l.",
    "major": false,
-   "reviews": 3472,
+   "reviews": 3475,
    "added": "2026-12-02",
    "sortedBy": "manual"
   },
@@ -22113,7 +22115,7 @@
    "ko": "audio",
    "publisher": "Studio Amateur",
    "major": false,
-   "reviews": 3272,
+   "reviews": 3275,
    "added": "2026-12-02",
    "sortedBy": "manual"
   },
@@ -22135,7 +22137,7 @@
    "ko": "text",
    "publisher": "Bandai Namco Entertainment Inc.",
    "major": true,
-   "reviews": 3102,
+   "reviews": 3103,
    "added": "2026-12-02",
    "sortedBy": "manual"
   },
@@ -22182,7 +22184,7 @@
    "ko": "text",
    "publisher": "Ubisoft",
    "major": true,
-   "reviews": 2912,
+   "reviews": 2913,
    "added": "2026-12-02",
    "sortedBy": "manual"
   },
@@ -22204,7 +22206,7 @@
    "ko": "text",
    "publisher": "Focus Entertainment",
    "major": false,
-   "reviews": 3074,
+   "reviews": 3076,
    "added": "2026-12-02",
    "sortedBy": "manual"
   },
@@ -22227,7 +22229,7 @@
    "ko": "text",
    "publisher": "Exbyte Studios",
    "major": false,
-   "reviews": 2992,
+   "reviews": 2993,
    "added": "2026-12-02",
    "sortedBy": "manual"
   },
@@ -22273,7 +22275,7 @@
    "ko": "none",
    "publisher": "Gaijin Network Ltd",
    "major": false,
-   "reviews": 2909,
+   "reviews": 2910,
    "added": "2026-12-02",
    "sortedBy": "manual"
   },
@@ -22296,7 +22298,7 @@
    "ko": "text",
    "publisher": "Raccoon Logic Studios Inc.",
    "major": false,
-   "reviews": 2914,
+   "reviews": 2915,
    "added": "2026-12-02",
    "sortedBy": "manual"
   },
@@ -22320,7 +22322,7 @@
    "ko": "text",
    "publisher": "Warner Bros. Games",
    "major": false,
-   "reviews": 2857,
+   "reviews": 2858,
    "added": "2026-12-02",
    "sortedBy": "manual"
   },
@@ -22342,7 +22344,7 @@
    "ko": "text",
    "publisher": "SEGA",
    "major": true,
-   "reviews": 3037,
+   "reviews": 3044,
    "added": "2026-12-02",
    "sortedBy": "manual"
   },
@@ -22388,7 +22390,7 @@
    "ko": "none",
    "publisher": "Sarunas",
    "major": false,
-   "reviews": 564,
+   "reviews": 566,
    "added": "2026-12-02",
    "sortedBy": "manual"
   },
@@ -22458,7 +22460,7 @@
    "ko": "text",
    "publisher": "The Sledding Corporation",
    "major": false,
-   "reviews": 3891,
+   "reviews": 3892,
    "added": "2026-12-02",
    "sortedBy": "manual"
   },
@@ -22480,7 +22482,7 @@
    "ko": "text",
    "publisher": "Wild Dog",
    "major": false,
-   "reviews": 2964,
+   "reviews": 2965,
    "added": "2026-12-02",
    "sortedBy": "manual"
   },
@@ -22505,7 +22507,7 @@
    "ko": "none",
    "publisher": "MalumGames",
    "major": false,
-   "reviews": 142,
+   "reviews": 143,
    "added": "2026-12-02",
    "sortedBy": "manual"
   },
@@ -22529,7 +22531,7 @@
    "ko": "text",
    "publisher": "LightTriadGames",
    "major": false,
-   "reviews": 4742,
+   "reviews": 5027,
    "added": "2026-12-02",
    "sortedBy": "manual"
   },
@@ -22551,7 +22553,7 @@
    "ko": "text",
    "publisher": "PlayWay S.A.",
    "major": false,
-   "reviews": 149,
+   "reviews": 151,
    "added": "2026-12-02",
    "sortedBy": "manual"
   },
@@ -22575,7 +22577,7 @@
    "ko": "text",
    "publisher": "Unruled Games",
    "major": false,
-   "reviews": 3436,
+   "reviews": 3601,
    "added": "2026-12-02",
    "sortedBy": "manual"
   },
@@ -22600,7 +22602,7 @@
    "ko": "none",
    "publisher": "Frozenbyte",
    "major": false,
-   "reviews": 12889,
+   "reviews": 12892,
    "added": "2026-12-03",
    "sortedBy": "manual"
   },
@@ -22623,7 +22625,7 @@
    "ko": "none",
    "publisher": "Prime Matter",
    "major": false,
-   "reviews": 2967,
+   "reviews": 2968,
    "added": "2026-12-03",
    "sortedBy": "manual"
   },
@@ -22646,7 +22648,7 @@
    "ko": "text",
    "publisher": "Rebellion",
    "major": false,
-   "reviews": 8349,
+   "reviews": 8350,
    "added": "2026-12-03",
    "sortedBy": "manual"
   },
@@ -22692,7 +22694,7 @@
    "ko": "text",
    "publisher": "Cellar Door Games",
    "major": false,
-   "reviews": 2130,
+   "reviews": 2133,
    "added": "2026-12-03",
    "sortedBy": "manual"
   },
@@ -22738,7 +22740,7 @@
    "ko": "none",
    "publisher": "Jackbox Games, Inc.",
    "major": false,
-   "reviews": 2499,
+   "reviews": 2498,
    "added": "2026-12-03",
    "sortedBy": "manual"
   },
@@ -22829,7 +22831,7 @@
    "ko": "none",
    "publisher": "Jackbox Games, Inc.",
    "major": false,
-   "reviews": 2191,
+   "reviews": 2192,
    "added": "2026-12-03",
    "sortedBy": "manual"
   },
@@ -22898,7 +22900,7 @@
    "ko": "text",
    "publisher": "SEGA",
    "major": true,
-   "reviews": 2419,
+   "reviews": 2420,
    "added": "2026-12-03",
    "sortedBy": "manual"
   },
@@ -22920,7 +22922,7 @@
    "ko": "text",
    "publisher": "Misc Games",
    "major": false,
-   "reviews": 2564,
+   "reviews": 2566,
    "added": "2026-12-03",
    "sortedBy": "manual"
   },
@@ -23012,7 +23014,7 @@
    "ko": "text",
    "publisher": "HowlingRain",
    "major": false,
-   "reviews": 2501,
+   "reviews": 2502,
    "added": "2026-12-03",
    "sortedBy": "manual"
   },
@@ -23035,7 +23037,7 @@
    "ko": "text",
    "publisher": "THQ Nordic",
    "major": false,
-   "reviews": 2581,
+   "reviews": 2583,
    "added": "2026-12-03",
    "sortedBy": "manual"
   },
@@ -23057,7 +23059,7 @@
    "ko": "text",
    "publisher": "Nacon",
    "major": false,
-   "reviews": 2882,
+   "reviews": 2884,
    "added": "2026-12-03",
    "sortedBy": "manual",
    "finalPrice": 5100,
@@ -23082,7 +23084,7 @@
    "ko": "text",
    "publisher": "Kalypso Media",
    "major": false,
-   "reviews": 2436,
+   "reviews": 2437,
    "added": "2026-12-03",
    "sortedBy": "manual"
   },
@@ -23173,7 +23175,7 @@
    "ko": "audio",
    "publisher": "Xbox Game Studios",
    "major": true,
-   "reviews": 2637,
+   "reviews": 2638,
    "added": "2026-12-03",
    "sortedBy": "manual"
   },
@@ -23220,7 +23222,7 @@
    "ko": "text",
    "publisher": "Cat Play Studio",
    "major": false,
-   "reviews": 7059,
+   "reviews": 7060,
    "added": "2026-12-03",
    "sortedBy": "manual"
   },
@@ -23242,7 +23244,7 @@
    "ko": "text",
    "publisher": "Eleven Puzzles",
    "major": false,
-   "reviews": 2414,
+   "reviews": 2415,
    "added": "2026-12-03",
    "sortedBy": "manual",
    "finalPrice": 3350,
@@ -23335,7 +23337,7 @@
    "ko": "text",
    "publisher": "Bandai Namco Entertainment Inc.",
    "major": true,
-   "reviews": 2349,
+   "reviews": 2350,
    "added": "2026-12-03",
    "sortedBy": "manual"
   },
@@ -23406,7 +23408,7 @@
    "ko": "text",
    "publisher": "Crema",
    "major": false,
-   "reviews": 2546,
+   "reviews": 2547,
    "added": "2026-12-03",
    "sortedBy": "manual",
    "finalPrice": 8040,
@@ -23431,7 +23433,7 @@
    "ko": "text",
    "publisher": "Osaris Games",
    "major": false,
-   "reviews": 2718,
+   "reviews": 2719,
    "added": "2026-12-03",
    "sortedBy": "manual",
    "finalPrice": 12900,
@@ -23456,7 +23458,7 @@
    "ko": "text",
    "publisher": "Square Glade Games",
    "major": false,
-   "reviews": 2109,
+   "reviews": 2110,
    "added": "2026-12-03",
    "sortedBy": "manual",
    "finalPrice": 19460,
@@ -23481,7 +23483,7 @@
    "ko": "none",
    "publisher": "Cozy Cabin Studios",
    "major": false,
-   "reviews": 2183,
+   "reviews": 2184,
    "added": "2026-12-03",
    "sortedBy": "manual"
   },
@@ -23528,7 +23530,7 @@
    "ko": "text",
    "publisher": "Dotemu",
    "major": false,
-   "reviews": 2509,
+   "reviews": 2510,
    "added": "2026-12-03",
    "sortedBy": "manual"
   },
@@ -23551,7 +23553,7 @@
    "ko": "text",
    "publisher": "Team Samoyed",
    "major": false,
-   "reviews": 2532,
+   "reviews": 2533,
    "added": "2026-12-03",
    "sortedBy": "manual"
   },
@@ -23574,7 +23576,7 @@
    "ko": "text",
    "publisher": "WaveBox Labs",
    "major": false,
-   "reviews": 2686,
+   "reviews": 2687,
    "added": "2026-12-03",
    "sortedBy": "manual"
   },
@@ -23620,7 +23622,7 @@
    "ko": "none",
    "publisher": "Friend Shaped Games",
    "major": false,
-   "reviews": 2636,
+   "reviews": 2637,
    "added": "2026-12-03",
    "sortedBy": "manual"
   },
@@ -23642,7 +23644,7 @@
    "ko": "none",
    "publisher": "2K",
    "major": true,
-   "reviews": 2767,
+   "reviews": 2772,
    "added": "2026-12-03",
    "sortedBy": "manual",
    "finalPrice": 26330,
@@ -23666,7 +23668,7 @@
    "ko": "text",
    "publisher": "Bonus Stage Publishing",
    "major": false,
-   "reviews": 242,
+   "reviews": 247,
    "added": "2026-12-03",
    "sortedBy": "manual"
   },
@@ -23689,7 +23691,7 @@
    "ko": "text",
    "publisher": "PMF Top Joy Games",
    "major": false,
-   "reviews": 139,
+   "reviews": 143,
    "added": "2026-12-03",
    "sortedBy": "manual"
   },
@@ -23707,15 +23709,13 @@
    "desc": "직장을 잃고 뉴욕 뒷골목에서 강도와 장사로 먹고사는 범죄 생존",
    "group": "noinfo",
    "price": 8950,
-   "finalPrice": 7160,
-   "discount": 20,
    "kind": "gem",
    "release": "2026-11-27",
    "header": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5165390/791314f1b6f027b35f649b453ce93cf249e93bd5/header.jpg",
    "ko": "text",
    "publisher": "AOZ",
    "major": false,
-   "reviews": 717,
+   "reviews": 788,
    "added": "2026-12-03",
    "sortedBy": "manual"
   },
@@ -23783,7 +23783,7 @@
    "ko": "none",
    "publisher": "Erik Asmussen",
    "major": false,
-   "reviews": 2290,
+   "reviews": 2289,
    "added": "2026-12-03",
    "sortedBy": "manual"
   },
@@ -23829,7 +23829,7 @@
    "ko": "none",
    "publisher": "Akupara Games",
    "major": false,
-   "reviews": 2019,
+   "reviews": 2020,
    "added": "2026-12-03",
    "sortedBy": "manual",
    "finalPrice": 3870,
@@ -23853,7 +23853,7 @@
    "ko": "audio",
    "publisher": "Awesome Games Studio",
    "major": false,
-   "reviews": 2030,
+   "reviews": 2033,
    "added": "2026-12-03",
    "sortedBy": "manual"
   },
@@ -23943,7 +23943,7 @@
    "ko": "none",
    "publisher": "Nightdive Studios",
    "major": false,
-   "reviews": 1886,
+   "reviews": 1887,
    "added": "2026-12-03",
    "sortedBy": "manual"
   },
@@ -24127,7 +24127,7 @@
    "ko": "none",
    "publisher": "Fireshine Games",
    "major": false,
-   "reviews": 1894,
+   "reviews": 1895,
    "added": "2026-12-03",
    "sortedBy": "manual"
   },
@@ -24242,7 +24242,7 @@
    "ko": "text",
    "publisher": "Proxy Studios",
    "major": false,
-   "reviews": 1935,
+   "reviews": 1938,
    "added": "2026-12-03",
    "sortedBy": "manual",
    "finalPrice": 11970,
@@ -24267,7 +24267,7 @@
    "ko": "text",
    "publisher": "Annapurna Interactive",
    "major": false,
-   "reviews": 1988,
+   "reviews": 1991,
    "added": "2026-12-03",
    "sortedBy": "manual"
   },
@@ -24290,7 +24290,7 @@
    "ko": "text",
    "publisher": "Maximum Entertainment",
    "major": false,
-   "reviews": 1873,
+   "reviews": 1874,
    "added": "2026-12-03",
    "sortedBy": "manual"
   },
@@ -24338,7 +24338,7 @@
    "ko": "text",
    "publisher": "Kwalee",
    "major": false,
-   "reviews": 1824,
+   "reviews": 1825,
    "added": "2026-12-03",
    "sortedBy": "manual"
   },
@@ -24360,7 +24360,7 @@
    "ko": "none",
    "publisher": "Illwinter Game Design",
    "major": false,
-   "reviews": 2018,
+   "reviews": 2019,
    "added": "2026-12-03",
    "sortedBy": "manual"
   },
@@ -24405,7 +24405,7 @@
    "ko": "none",
    "publisher": "CarX Technologies, LLC",
    "major": false,
-   "reviews": 1683,
+   "reviews": 1687,
    "added": "2026-12-03",
    "sortedBy": "manual"
   },
@@ -24475,7 +24475,7 @@
    "ko": "text",
    "publisher": "Daedalic Entertainment",
    "major": false,
-   "reviews": 1858,
+   "reviews": 1859,
    "added": "2026-12-03",
    "sortedBy": "manual"
   },
@@ -24590,7 +24590,7 @@
    "ko": "text",
    "publisher": "CAPCOM Co., Ltd.",
    "major": true,
-   "reviews": 1688,
+   "reviews": 1689,
    "added": "2026-12-03",
    "sortedBy": "manual",
    "finalPrice": 12140,
@@ -24615,7 +24615,7 @@
    "ko": "none",
    "publisher": "Illwinter Game Design",
    "major": false,
-   "reviews": 1775,
+   "reviews": 1776,
    "added": "2026-12-03",
    "sortedBy": "manual"
   },
@@ -24684,7 +24684,7 @@
    "ko": "none",
    "publisher": "Bug Inventors",
    "major": false,
-   "reviews": 1841,
+   "reviews": 1842,
    "added": "2026-12-03",
    "sortedBy": "manual"
   },
@@ -24730,7 +24730,7 @@
    "ko": "text",
    "publisher": "Polden Publishing",
    "major": false,
-   "reviews": 1700,
+   "reviews": 1702,
    "added": "2026-12-03",
    "sortedBy": "manual"
   },
@@ -24775,7 +24775,7 @@
    "ko": "none",
    "publisher": "CreepyToad",
    "major": false,
-   "reviews": 1827,
+   "reviews": 1829,
    "added": "2026-12-03",
    "sortedBy": "manual"
   },
@@ -24843,7 +24843,7 @@
    "ko": "text",
    "publisher": "ShaneGame",
    "major": false,
-   "reviews": 1709,
+   "reviews": 1710,
    "added": "2026-12-03",
    "sortedBy": "manual"
   },
@@ -24891,7 +24891,7 @@
    "ko": "text",
    "publisher": "Rockstar Games",
    "major": true,
-   "reviews": 56142,
+   "reviews": 56160,
    "added": "2026-12-04",
    "sortedBy": "manual"
   },
@@ -24960,7 +24960,7 @@
    "ko": "none",
    "publisher": "THQ Nordic",
    "major": false,
-   "reviews": 2184,
+   "reviews": 2185,
    "added": "2026-12-04",
    "sortedBy": "manual"
   },
@@ -24983,7 +24983,7 @@
    "ko": "none",
    "publisher": "H2 Interactive Co., Ltd.",
    "major": false,
-   "reviews": 1391,
+   "reviews": 1393,
    "added": "2026-12-04",
    "sortedBy": "manual"
   },
@@ -25097,7 +25097,7 @@
    "ko": "text",
    "publisher": "Blindflug Studios AG",
    "major": false,
-   "reviews": 1926,
+   "reviews": 1925,
    "added": "2026-12-04",
    "sortedBy": "manual"
   },
@@ -25119,7 +25119,7 @@
    "ko": "none",
    "publisher": "Sastrei Studios, LLC",
    "major": false,
-   "reviews": 8521,
+   "reviews": 8524,
    "added": "2026-12-04",
    "sortedBy": "manual"
   },
@@ -25303,7 +25303,7 @@
    "ko": "none",
    "publisher": "META Publishing",
    "major": false,
-   "reviews": 233,
+   "reviews": 276,
    "added": "2026-12-04",
    "sortedBy": "manual"
   },
@@ -25327,7 +25327,7 @@
    "ko": "none",
    "publisher": "Atomic Elbow",
    "major": false,
-   "reviews": 1350,
+   "reviews": 1349,
    "added": "2026-12-04",
    "sortedBy": "manual"
   },
@@ -25350,7 +25350,7 @@
    "ko": "text",
    "publisher": "tinyBuild",
    "major": false,
-   "reviews": 4001,
+   "reviews": 4003,
    "added": "2026-12-04",
    "sortedBy": "manual"
   },
@@ -25372,7 +25372,7 @@
    "ko": "none",
    "publisher": "Electronic Arts",
    "major": true,
-   "reviews": 1375,
+   "reviews": 1377,
    "added": "2026-12-04",
    "sortedBy": "manual"
   },
@@ -25395,7 +25395,7 @@
    "ko": "text",
    "publisher": "2K Games",
    "major": true,
-   "reviews": 17036,
+   "reviews": 17051,
    "added": "2026-12-04",
    "sortedBy": "manual"
   },
@@ -25443,7 +25443,7 @@
    "ko": "none",
    "publisher": "GOOD FUN CORP",
    "major": false,
-   "reviews": 1958,
+   "reviews": 2444,
    "added": "2026-12-04",
    "sortedBy": "manual"
   },
@@ -25466,7 +25466,7 @@
    "ko": "none",
    "publisher": "Team17",
    "major": false,
-   "reviews": 1416,
+   "reviews": 1417,
    "added": "2026-12-04",
    "sortedBy": "manual"
   },
@@ -25489,7 +25489,7 @@
    "ko": "none",
    "publisher": "Saber Interactive",
    "major": false,
-   "reviews": 1509,
+   "reviews": 1511,
    "added": "2026-12-04",
    "sortedBy": "manual"
   },
@@ -25511,7 +25511,7 @@
    "ko": "text",
    "publisher": "Kwalee",
    "major": false,
-   "reviews": 1512,
+   "reviews": 1513,
    "added": "2026-12-04",
    "sortedBy": "manual"
   },
@@ -25533,7 +25533,7 @@
    "ko": "none",
    "publisher": "Klei Publishing",
    "major": false,
-   "reviews": 1546,
+   "reviews": 1547,
    "added": "2026-12-04",
    "sortedBy": "manual"
   },
@@ -25601,7 +25601,7 @@
    "ko": "text",
    "publisher": "DMNT Interactive",
    "major": false,
-   "reviews": 1423,
+   "reviews": 1426,
    "added": "2026-12-04",
    "sortedBy": "manual"
   },
@@ -25624,7 +25624,7 @@
    "ko": "text",
    "publisher": "Avalanche Studios",
    "major": false,
-   "reviews": 1470,
+   "reviews": 1472,
    "added": "2026-12-04",
    "sortedBy": "manual"
   },
@@ -25646,7 +25646,7 @@
    "ko": "text",
    "publisher": "Bandai Namco Entertainment Inc.",
    "major": true,
-   "reviews": 1342,
+   "reviews": 1343,
    "added": "2026-12-04",
    "sortedBy": "manual"
   },
@@ -25669,7 +25669,7 @@
    "ko": "text",
    "publisher": "Cygames, Inc.",
    "major": false,
-   "reviews": 1477,
+   "reviews": 1478,
    "added": "2026-12-04",
    "sortedBy": "manual"
   },
@@ -25692,9 +25692,11 @@
    "ko": "text",
    "publisher": "Nexile",
    "major": false,
-   "reviews": 1360,
+   "reviews": 1361,
    "added": "2026-12-04",
-   "sortedBy": "manual"
+   "sortedBy": "manual",
+   "finalPrice": 9070,
+   "discount": 45
   },
   {
    "appid": 2738630,
@@ -25762,7 +25764,7 @@
    "ko": "text",
    "publisher": "Resolution Games",
    "major": false,
-   "reviews": 1388,
+   "reviews": 1391,
    "added": "2026-12-04",
    "sortedBy": "manual"
   },
@@ -25785,7 +25787,7 @@
    "ko": "text",
    "publisher": "Kodansha",
    "major": false,
-   "reviews": 1512,
+   "reviews": 1514,
    "added": "2026-12-04",
    "sortedBy": "manual"
   },
@@ -25831,7 +25833,7 @@
    "ko": "text",
    "publisher": "GameDev.ist",
    "major": false,
-   "reviews": 1353,
+   "reviews": 1355,
    "added": "2026-12-04",
    "sortedBy": "manual",
    "finalPrice": 3070,
@@ -25880,7 +25882,7 @@
    "ko": "text",
    "publisher": "Kusa Games",
    "major": false,
-   "reviews": 183,
+   "reviews": 197,
    "added": "2026-12-04",
    "sortedBy": "manual"
   },
@@ -25905,7 +25907,7 @@
    "ko": "text",
    "publisher": "Oro Interactive",
    "major": false,
-   "reviews": 133,
+   "reviews": 134,
    "added": "2026-12-04",
    "sortedBy": "manual"
   },
@@ -25928,7 +25930,7 @@
    "ko": "text",
    "publisher": "Trevor Games",
    "major": false,
-   "reviews": 269,
+   "reviews": 285,
    "added": "2026-12-04",
    "sortedBy": "manual"
   },
@@ -25953,7 +25955,7 @@
    "ko": "text",
    "publisher": "cnsgames",
    "major": false,
-   "reviews": 333,
+   "reviews": 370,
    "added": "2026-12-04",
    "sortedBy": "manual"
   },
@@ -25975,7 +25977,7 @@
    "ko": "none",
    "publisher": "Horseman Interactive",
    "major": false,
-   "reviews": 113,
+   "reviews": 114,
    "added": "2026-12-04",
    "sortedBy": "manual"
   },
@@ -25997,7 +25999,7 @@
    "ko": "text",
    "publisher": "Zaaif Games Studio",
    "major": false,
-   "reviews": 125,
+   "reviews": 130,
    "added": "2026-12-04",
    "sortedBy": "manual"
   },
@@ -26019,7 +26021,7 @@
    "ko": "text",
    "publisher": "GIANTS Software",
    "major": false,
-   "reviews": 1256,
+   "reviews": 1258,
    "added": "2026-12-04",
    "sortedBy": "manual"
   },
@@ -26161,7 +26163,7 @@
    "ko": "text",
    "publisher": "Mana Games",
    "major": false,
-   "reviews": 1184,
+   "reviews": 1186,
    "added": "2026-12-04",
    "sortedBy": "manual"
   },
@@ -26300,7 +26302,7 @@
    "ko": "none",
    "publisher": "Team Fray",
    "major": false,
-   "reviews": 1310,
+   "reviews": 1312,
    "added": "2026-12-04",
    "sortedBy": "manual"
   },
@@ -26348,7 +26350,7 @@
    "ko": "text",
    "publisher": "Nacon",
    "major": false,
-   "reviews": 1143,
+   "reviews": 1145,
    "added": "2026-12-04",
    "sortedBy": "manual"
   },
@@ -26441,7 +26443,7 @@
    "ko": "none",
    "publisher": "Milestone S.r.l.",
    "major": false,
-   "reviews": 1203,
+   "reviews": 1206,
    "added": "2026-12-04",
    "sortedBy": "manual"
   },
@@ -26488,7 +26490,7 @@
    "ko": "text",
    "publisher": "34BigThings srl",
    "major": false,
-   "reviews": 1215,
+   "reviews": 1216,
    "added": "2026-12-04",
    "sortedBy": "manual"
   },
@@ -26512,7 +26514,7 @@
    "ko": "none",
    "publisher": "Porcelain Fortress",
    "major": false,
-   "reviews": 1308,
+   "reviews": 1309,
    "added": "2026-12-04",
    "sortedBy": "manual"
   },
@@ -26536,7 +26538,7 @@
    "ko": "text",
    "publisher": "Nacon",
    "major": false,
-   "reviews": 1035,
+   "reviews": 1046,
    "added": "2026-12-04",
    "sortedBy": "manual"
   },
@@ -26561,7 +26563,7 @@
    "ko": "none",
    "publisher": "Milestone S.r.l.",
    "major": false,
-   "reviews": 1002,
+   "reviews": 1003,
    "added": "2026-12-04",
    "sortedBy": "manual"
   },
@@ -26767,7 +26769,7 @@
    "ko": "none",
    "publisher": "3D Realms",
    "major": false,
-   "reviews": 1260,
+   "reviews": 1262,
    "added": "2026-12-04",
    "sortedBy": "manual"
   },
@@ -26790,7 +26792,7 @@
    "ko": "text",
    "publisher": "Balor Games",
    "major": false,
-   "reviews": 1154,
+   "reviews": 1155,
    "added": "2026-12-04",
    "sortedBy": "manual"
   },
@@ -26815,7 +26817,7 @@
    "ko": "none",
    "publisher": "Polden Publishing",
    "major": false,
-   "reviews": 1245,
+   "reviews": 1246,
    "added": "2026-12-04",
    "sortedBy": "manual"
   },
@@ -26863,7 +26865,7 @@
    "ko": "none",
    "publisher": "Marmalade Game Studio Ltd",
    "major": false,
-   "reviews": 1096,
+   "reviews": 1099,
    "added": "2026-12-04",
    "sortedBy": "manual"
   },
@@ -26907,7 +26909,7 @@
    "ko": "none",
    "publisher": "Slitherine Ltd.",
    "major": false,
-   "reviews": 1301,
+   "reviews": 1304,
    "added": "2026-12-04",
    "sortedBy": "manual"
   },
@@ -26930,7 +26932,7 @@
    "ko": "text",
    "publisher": "Gaijin Network Ltd",
    "major": false,
-   "reviews": 1201,
+   "reviews": 1203,
    "added": "2026-12-04",
    "sortedBy": "manual"
   },
@@ -26953,7 +26955,7 @@
    "ko": "text",
    "publisher": "Interactive Wave Studio",
    "major": false,
-   "reviews": 1105,
+   "reviews": 1109,
    "added": "2026-12-04",
    "sortedBy": "manual",
    "finalPrice": 6820,
@@ -27001,7 +27003,7 @@
    "ko": "text",
    "publisher": "Milestone S.r.l.",
    "major": false,
-   "reviews": 1205,
+   "reviews": 1206,
    "added": "2026-12-04",
    "sortedBy": "manual"
   },
@@ -27047,7 +27049,7 @@
    "ko": "none",
    "publisher": "SIMTECH SOLUTIONS",
    "major": false,
-   "reviews": 1039,
+   "reviews": 1040,
    "added": "2026-12-04",
    "sortedBy": "manual"
   },
@@ -27140,7 +27142,7 @@
    "ko": "none",
    "publisher": "Aggro Crab",
    "major": false,
-   "reviews": 1244,
+   "reviews": 1245,
    "added": "2026-12-04",
    "sortedBy": "manual"
   },
@@ -27166,7 +27168,9 @@
    "major": false,
    "reviews": 1341,
    "added": "2026-12-04",
-   "sortedBy": "manual"
+   "sortedBy": "manual",
+   "finalPrice": 1960,
+   "discount": 26
   },
   {
    "appid": 235620,
@@ -27418,7 +27422,7 @@
    "ko": "none",
    "publisher": "Focus Entertainment",
    "major": false,
-   "reviews": 945,
+   "reviews": 946,
    "added": "2026-12-05",
    "sortedBy": "manual"
   },
@@ -27488,7 +27492,7 @@
    "ko": "text",
    "publisher": "DeGenerals S.A.",
    "major": false,
-   "reviews": 941,
+   "reviews": 946,
    "added": "2026-12-05",
    "sortedBy": "manual"
   },
@@ -27510,7 +27514,7 @@
    "ko": "text",
    "publisher": "indienova",
    "major": false,
-   "reviews": 886,
+   "reviews": 887,
    "added": "2026-12-05",
    "sortedBy": "manual"
   },
@@ -27557,7 +27561,7 @@
    "ko": "text",
    "publisher": "Noodlecake",
    "major": false,
-   "reviews": 997,
+   "reviews": 998,
    "added": "2026-12-05",
    "sortedBy": "manual"
   },
@@ -27696,7 +27700,7 @@
    "ko": "none",
    "publisher": "Chewa",
    "major": false,
-   "reviews": 728,
+   "reviews": 729,
    "added": "2026-12-05",
    "sortedBy": "manual"
   },
@@ -27719,7 +27723,7 @@
    "ko": "text",
    "publisher": "StreumOn Studio",
    "major": false,
-   "reviews": 746,
+   "reviews": 747,
    "added": "2026-12-05",
    "sortedBy": "manual"
   },
@@ -27742,7 +27746,7 @@
    "ko": "none",
    "publisher": "Eleven Puzzles",
    "major": false,
-   "reviews": 762,
+   "reviews": 763,
    "added": "2026-12-05",
    "sortedBy": "manual"
   },
@@ -27765,7 +27769,7 @@
    "ko": "none",
    "publisher": "GameMill Entertainment",
    "major": false,
-   "reviews": 1033,
+   "reviews": 1034,
    "added": "2026-12-05",
    "sortedBy": "manual"
   },
@@ -27789,7 +27793,7 @@
    "ko": "none",
    "publisher": "Milestone S.r.l.",
    "major": false,
-   "reviews": 757,
+   "reviews": 759,
    "added": "2026-12-05",
    "sortedBy": "manual"
   },
@@ -27836,7 +27840,7 @@
    "ko": "text",
    "publisher": "Bandai Namco Entertainment Inc.",
    "major": true,
-   "reviews": 829,
+   "reviews": 830,
    "added": "2026-12-05",
    "sortedBy": "manual"
   },
@@ -27859,7 +27863,7 @@
    "ko": "text",
    "publisher": "Enhance",
    "major": false,
-   "reviews": 877,
+   "reviews": 878,
    "added": "2026-12-05",
    "sortedBy": "manual"
   },
@@ -27930,7 +27934,7 @@
    "ko": "text",
    "publisher": "Big Cheese Studio",
    "major": false,
-   "reviews": 883,
+   "reviews": 884,
    "added": "2026-12-05",
    "sortedBy": "manual"
   },
@@ -27953,7 +27957,7 @@
    "ko": "none",
    "publisher": "Deluded Games",
    "major": false,
-   "reviews": 842,
+   "reviews": 844,
    "added": "2026-12-05",
    "sortedBy": "manual"
   },
@@ -27970,15 +27974,13 @@
    ],
    "desc": "눈 덮인 산을 스키로 내려가며 함께 달리거나 경주하는 게임",
    "price": 26900,
-   "finalPrice": 16140,
-   "discount": 40,
    "kind": "gem",
    "release": "2025-01-21",
    "header": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2545360/header.jpg",
    "ko": "text",
    "publisher": "Megagon Industries",
    "major": false,
-   "reviews": 773,
+   "reviews": 774,
    "added": "2026-12-05",
    "sortedBy": "manual"
   },
@@ -28069,7 +28071,7 @@
    "ko": "text",
    "publisher": "Kalypso Media",
    "major": false,
-   "reviews": 735,
+   "reviews": 739,
    "added": "2026-12-05",
    "sortedBy": "manual"
   },
@@ -28163,7 +28165,7 @@
    "ko": "text",
    "publisher": "Hypercent Inc.",
    "major": false,
-   "reviews": 938,
+   "reviews": 942,
    "added": "2026-12-05",
    "sortedBy": "manual",
    "finalPrice": 7920,
@@ -28212,7 +28214,7 @@
    "ko": "text",
    "publisher": "Game Star",
    "major": false,
-   "reviews": 865,
+   "reviews": 864,
    "added": "2026-12-05",
    "sortedBy": "manual"
   },
@@ -28237,7 +28239,7 @@
    "ko": "text",
    "publisher": "Free Lives",
    "major": false,
-   "reviews": 914,
+   "reviews": 915,
    "added": "2026-12-05",
    "sortedBy": "manual"
   },
@@ -28254,15 +28256,13 @@
    ],
    "desc": "고전 공포 FPS 블러드를 다듬은 리마스터, 협동과 데스매치 지원",
    "price": 32000,
-   "finalPrice": 16000,
-   "discount": 50,
    "kind": "gem",
    "release": "2025-12-04",
    "header": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3884520/7940af12d851eff6449264daf5bf084813841242/header.jpg",
    "ko": "none",
    "publisher": "Warner Bros. Games",
    "major": false,
-   "reviews": 837,
+   "reviews": 838,
    "added": "2026-12-05",
    "sortedBy": "manual"
   },
@@ -28284,7 +28284,7 @@
    "ko": "text",
    "publisher": "Bluespy Studios",
    "major": false,
-   "reviews": 810,
+   "reviews": 809,
    "added": "2026-12-05",
    "sortedBy": "manual"
   },
@@ -28306,7 +28306,7 @@
    "ko": "text",
    "publisher": "KONAMI",
    "major": true,
-   "reviews": 982,
+   "reviews": 989,
    "added": "2026-12-05",
    "sortedBy": "manual"
   },
@@ -28331,7 +28331,7 @@
    "ko": "text",
    "publisher": "Order Of Meta",
    "major": false,
-   "reviews": 881,
+   "reviews": 884,
    "added": "2026-12-05",
    "sortedBy": "manual"
   },
@@ -28401,7 +28401,7 @@
    "ko": "text",
    "publisher": "Wired Productions",
    "major": false,
-   "reviews": 3714,
+   "reviews": 3716,
    "added": "2026-12-05",
    "sortedBy": "manual"
   },
@@ -28424,7 +28424,7 @@
    "ko": "none",
    "publisher": "Neon Doctrine",
    "major": false,
-   "reviews": 18486,
+   "reviews": 18488,
    "added": "2026-12-05",
    "sortedBy": "manual"
   },
@@ -28515,7 +28515,7 @@
    "ko": "none",
    "publisher": "Microids",
    "major": false,
-   "reviews": 10522,
+   "reviews": 10521,
    "added": "2026-12-05",
    "sortedBy": "manual"
   },
@@ -28583,7 +28583,7 @@
    "ko": "none",
    "publisher": "Milestone S.r.l.",
    "major": false,
-   "reviews": 716,
+   "reviews": 717,
    "added": "2026-12-05",
    "sortedBy": "manual"
   },
@@ -28677,7 +28677,7 @@
    "ko": "text",
    "publisher": "Tripwire Interactive",
    "major": false,
-   "reviews": 16893,
+   "reviews": 16910,
    "added": "2026-12-05",
    "sortedBy": "manual"
   },
@@ -28702,7 +28702,7 @@
    "ko": "text",
    "publisher": "Secret Mode",
    "major": false,
-   "reviews": 1678,
+   "reviews": 1679,
    "added": "2026-12-05",
    "sortedBy": "manual"
   },
@@ -28747,7 +28747,7 @@
    "ko": "none",
    "publisher": "Mugzone",
    "major": false,
-   "reviews": 661,
+   "reviews": 663,
    "added": "2026-12-05",
    "sortedBy": "manual"
   },
@@ -28771,7 +28771,7 @@
    "ko": "none",
    "publisher": "Funcom",
    "major": false,
-   "reviews": 11656,
+   "reviews": 11658,
    "added": "2026-12-05",
    "sortedBy": "manual"
   },
@@ -28817,7 +28817,7 @@
    "ko": "text",
    "publisher": "SEGA",
    "major": true,
-   "reviews": 610,
+   "reviews": 611,
    "added": "2026-12-05",
    "sortedBy": "manual"
   },
@@ -28911,7 +28911,7 @@
    "ko": "none",
    "publisher": "FUMES team",
    "major": false,
-   "reviews": 3004,
+   "reviews": 3009,
    "added": "2026-12-05",
    "sortedBy": "manual"
   },
@@ -28936,7 +28936,7 @@
    "ko": "text",
    "publisher": "Fictions",
    "major": false,
-   "reviews": 1155,
+   "reviews": 1157,
    "added": "2026-12-05",
    "sortedBy": "manual"
   },
@@ -29006,7 +29006,7 @@
    "ko": "text",
    "publisher": "Element Studios",
    "major": false,
-   "reviews": 713,
+   "reviews": 714,
    "added": "2026-12-05",
    "sortedBy": "manual"
   },
@@ -29164,7 +29164,7 @@
    "ko": "text",
    "publisher": "FiftyEight Studios",
    "major": false,
-   "reviews": 213,
+   "reviews": 224,
    "added": "2026-12-05",
    "sortedBy": "manual"
   },
@@ -29233,7 +29233,7 @@
    "ko": "text",
    "publisher": "UBISOFT",
    "major": true,
-   "reviews": 595,
+   "reviews": 597,
    "added": "2026-12-05",
    "sortedBy": "manual"
   },
@@ -29301,7 +29301,7 @@
    "ko": "audio",
    "publisher": "Bonfire Studios",
    "major": false,
-   "reviews": 299,
+   "reviews": 312,
    "added": "2026-12-05",
    "sortedBy": "manual"
   },
@@ -29323,7 +29323,7 @@
    "ko": "none",
    "publisher": "Nacon",
    "major": false,
-   "reviews": 662,
+   "reviews": 663,
    "added": "2026-12-05",
    "sortedBy": "manual"
   },
@@ -29394,7 +29394,7 @@
    "ko": "text",
    "publisher": "Black Lantern Collective",
    "major": false,
-   "reviews": 111,
+   "reviews": 115,
    "added": "2026-12-05",
    "sortedBy": "manual"
   },
@@ -29419,7 +29419,7 @@
    "ko": "none",
    "publisher": "DEEP INTERACTIVE",
    "major": false,
-   "reviews": 670,
+   "reviews": 772,
    "added": "2026-12-05",
    "sortedBy": "manual"
   },
@@ -29444,7 +29444,7 @@
    "ko": "text",
    "publisher": "Polden Publishing",
    "major": false,
-   "reviews": 157,
+   "reviews": 163,
    "added": "2026-12-05",
    "sortedBy": "manual"
   },
@@ -29469,7 +29469,7 @@
    "ko": "text",
    "publisher": "Skyturns",
    "major": false,
-   "reviews": 660,
+   "reviews": 1081,
    "added": "2026-12-05",
    "sortedBy": "manual"
   },
@@ -29516,7 +29516,7 @@
    "ko": "text",
    "publisher": "Culture Select",
    "major": false,
-   "reviews": 528,
+   "reviews": 529,
    "added": "2026-12-06",
    "sortedBy": "manual"
   },
@@ -29608,7 +29608,7 @@
    "ko": "audio",
    "publisher": "Coatsink",
    "major": false,
-   "reviews": 562,
+   "reviews": 563,
    "added": "2026-12-06",
    "sortedBy": "manual",
    "finalPrice": 2050,
@@ -29728,7 +29728,7 @@
    "ko": "text",
    "publisher": "Nacon",
    "major": false,
-   "reviews": 491,
+   "reviews": 492,
    "added": "2026-12-06",
    "sortedBy": "manual"
   },
@@ -29796,7 +29796,7 @@
    "ko": "audio",
    "publisher": "Wargaming Group Limited",
    "major": false,
-   "reviews": 543,
+   "reviews": 544,
    "added": "2026-12-06",
    "sortedBy": "manual"
   },
@@ -29841,7 +29841,7 @@
    "ko": "text",
    "publisher": "Bandai Namco Entertainment",
    "major": true,
-   "reviews": 455,
+   "reviews": 456,
    "added": "2026-12-06",
    "sortedBy": "manual"
   },
@@ -29866,7 +29866,7 @@
    "ko": "text",
    "publisher": "Team17",
    "major": false,
-   "reviews": 479,
+   "reviews": 481,
    "added": "2026-12-06",
    "sortedBy": "manual"
   },
@@ -29937,7 +29937,7 @@
    "ko": "none",
    "publisher": "ThirdPixel Interactive",
    "major": false,
-   "reviews": 528,
+   "reviews": 529,
    "added": "2026-12-06",
    "sortedBy": "manual"
   },
@@ -29960,7 +29960,7 @@
    "ko": "none",
    "publisher": "Jackbox Games, Inc.",
    "major": false,
-   "reviews": 420,
+   "reviews": 421,
    "added": "2026-12-06",
    "sortedBy": "manual"
   },
@@ -30050,7 +30050,7 @@
    "ko": "none",
    "publisher": "Milestone S.r.l.",
    "major": false,
-   "reviews": 534,
+   "reviews": 535,
    "added": "2026-12-06",
    "sortedBy": "manual"
   },
@@ -30072,7 +30072,7 @@
    "ko": "text",
    "publisher": "Wired Productions",
    "major": false,
-   "reviews": 508,
+   "reviews": 511,
    "added": "2026-12-06",
    "sortedBy": "manual",
    "finalPrice": 8200,
@@ -30214,7 +30214,7 @@
    "ko": "text",
    "publisher": "First Break Labs",
    "major": false,
-   "reviews": 592,
+   "reviews": 594,
    "added": "2026-12-06",
    "sortedBy": "manual"
   },
@@ -30238,7 +30238,7 @@
    "ko": "none",
    "publisher": "Marmalade Game Studio Ltd",
    "major": false,
-   "reviews": 531,
+   "reviews": 533,
    "added": "2026-12-06",
    "sortedBy": "manual"
   },
@@ -30261,7 +30261,7 @@
    "ko": "text",
    "publisher": "Isolated Games Publishing",
    "major": false,
-   "reviews": 526,
+   "reviews": 527,
    "added": "2026-12-06",
    "sortedBy": "manual",
    "finalPrice": 7420,
@@ -30520,7 +30520,7 @@
    "ko": "none",
    "publisher": "Jackbox Games, Inc.",
    "major": false,
-   "reviews": 427,
+   "reviews": 428,
    "added": "2026-12-06",
    "sortedBy": "manual"
   },
@@ -30543,7 +30543,7 @@
    "ko": "text",
    "publisher": "TruePlayers",
    "major": false,
-   "reviews": 581,
+   "reviews": 583,
    "added": "2026-12-06",
    "sortedBy": "manual"
   },
@@ -30660,7 +30660,7 @@
    "ko": "none",
    "publisher": "Sean O'Connor",
    "major": false,
-   "reviews": 350,
+   "reviews": 351,
    "added": "2026-12-06",
    "sortedBy": "manual"
   },
@@ -30685,7 +30685,7 @@
    "ko": "text",
    "publisher": "Raw Fury",
    "major": false,
-   "reviews": 410,
+   "reviews": 412,
    "added": "2026-12-06",
    "sortedBy": "manual"
   },
@@ -30708,7 +30708,7 @@
    "ko": "none",
    "publisher": "PiBoSo",
    "major": false,
-   "reviews": 500,
+   "reviews": 501,
    "added": "2026-12-06",
    "sortedBy": "manual"
   },
@@ -30725,15 +30725,13 @@
    ],
    "desc": "사무라이 쇼다운 네오지오 시리즈를 모아 온라인 대전을 붙인 컬렉션",
    "price": 44500,
-   "finalPrice": 6670,
-   "discount": 85,
    "kind": "gem",
    "release": "2020-06-18",
    "header": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/999660/header.jpg",
    "ko": "none",
    "publisher": "SNK CORPORATION",
    "major": false,
-   "reviews": 382,
+   "reviews": 385,
    "added": "2026-12-06",
    "sortedBy": "manual"
   },
@@ -30752,7 +30750,7 @@
    "price": 44800,
    "kind": "gem",
    "release": "2022-07-20",
-   "header": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1013220/header_koreana.jpg",
+   "header": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1013220/header.jpg",
    "ko": "text",
    "publisher": "Arc System Works",
    "major": false,
@@ -30777,11 +30775,11 @@
    "discount": 80,
    "kind": "gem",
    "release": "2020-12-01",
-   "header": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1186040/header_koreana.jpg",
+   "header": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1186040/header.jpg",
    "ko": "text",
    "publisher": "Team17 Digital Ltd",
    "major": false,
-   "reviews": 1702,
+   "reviews": 1703,
    "added": "2026-12-06",
    "sortedBy": "manual"
   },
@@ -30806,7 +30804,7 @@
    "ko": "text",
    "publisher": "Headup",
    "major": false,
-   "reviews": 103,
+   "reviews": 104,
    "added": "2026-12-06",
    "sortedBy": "manual"
   },
@@ -30830,7 +30828,9 @@
    "major": false,
    "reviews": 265,
    "added": "2026-12-06",
-   "sortedBy": "manual"
+   "sortedBy": "manual",
+   "finalPrice": 2320,
+   "discount": 85
   },
   {
    "appid": 1469170,
@@ -30844,15 +30844,13 @@
    ],
    "desc": "특공대원을 조종해 2차대전 전장을 잠입 돌파하는 실시간 전술 리마스터",
    "price": 23600,
-   "finalPrice": 9440,
-   "discount": 60,
    "kind": "gem",
    "release": "2022-08-30",
    "header": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1469170/header.jpg",
    "ko": "text",
    "publisher": "Kalypso Media",
    "major": false,
-   "reviews": 339,
+   "reviews": 340,
    "added": "2026-12-06",
    "sortedBy": "manual"
   },
@@ -30899,7 +30897,7 @@
    "ko": "none",
    "publisher": "Entalto Publishing",
    "major": false,
-   "reviews": 259,
+   "reviews": 260,
    "added": "2026-12-06",
    "sortedBy": "manual"
   },
@@ -30967,7 +30965,7 @@
    "ko": "none",
    "publisher": "Armchair Interactive",
    "major": false,
-   "reviews": 282,
+   "reviews": 283,
    "added": "2026-12-06",
    "sortedBy": "manual"
   },
@@ -31085,7 +31083,7 @@
    "ko": "text",
    "publisher": "Comuesp",
    "major": false,
-   "reviews": 307,
+   "reviews": 311,
    "added": "2026-12-06",
    "sortedBy": "manual"
   },
@@ -31104,7 +31102,7 @@
    "price": 23500,
    "kind": "gem",
    "release": "2023-01-14",
-   "header": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2216600/header_koreana.jpg",
+   "header": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2216600/header.jpg",
    "ko": "audio",
    "publisher": "Happy Daram Inc.",
    "major": false,
@@ -31125,8 +31123,6 @@
    ],
    "desc": "지구 한 명이 재앙을 내리고 나머지는 인류가 되어 살아남는 비대칭 파티 게임",
    "price": 27000,
-   "finalPrice": 10800,
-   "discount": 60,
    "kind": "gem",
    "release": "2023-09-25",
    "header": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2224610/fbdbcf8bd64a7f14c9b7e903477102df9495526e/header.jpg",
@@ -31156,7 +31152,7 @@
    "ko": "text",
    "publisher": "ExamlGuy",
    "major": false,
-   "reviews": 1146,
+   "reviews": 1147,
    "added": "2026-12-06",
    "sortedBy": "manual"
   },
@@ -31181,7 +31177,7 @@
    "ko": "text",
    "publisher": "IndieArk",
    "major": false,
-   "reviews": 11348,
+   "reviews": 11352,
    "added": "2026-12-06",
    "sortedBy": "manual"
   },
@@ -31204,7 +31200,7 @@
    "ko": "none",
    "publisher": "Chicken Launcher",
    "major": false,
-   "reviews": 342,
+   "reviews": 344,
    "added": "2026-12-06",
    "sortedBy": "manual"
   },
@@ -31297,7 +31293,7 @@
    "ko": "none",
    "publisher": "SNK CORPORATION",
    "major": false,
-   "reviews": 389,
+   "reviews": 390,
    "added": "2026-12-06",
    "sortedBy": "manual"
   },
@@ -31389,7 +31385,7 @@
    "ko": "none",
    "publisher": "PLAYISM",
    "major": false,
-   "reviews": 351,
+   "reviews": 352,
    "added": "2026-12-06",
    "sortedBy": "manual"
   },
@@ -31411,7 +31407,7 @@
    "ko": "text",
    "publisher": "DS SOFT",
    "major": false,
-   "reviews": 411,
+   "reviews": 413,
    "added": "2026-12-06",
    "sortedBy": "manual"
   },
@@ -31480,7 +31476,7 @@
    "ko": "text",
    "publisher": "Ultimate Games S.A.",
    "major": false,
-   "reviews": 287,
+   "reviews": 290,
    "added": "2026-12-06",
    "sortedBy": "manual"
   },
@@ -31501,11 +31497,11 @@
    "discount": 60,
    "kind": "gem",
    "release": "2025-01-21",
-   "header": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3077020/e152ff795f1bcb2b9f4fccc48d5033f2248e6985/header_koreana.jpg",
+   "header": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3077020/ef90a05b12a6c81df6184d770371decfae86f521/header.jpg",
    "ko": "text",
    "publisher": "Sting",
    "major": false,
-   "reviews": 365,
+   "reviews": 366,
    "added": "2026-12-06",
    "sortedBy": "manual"
   },
@@ -31529,7 +31525,7 @@
    "ko": "text",
    "publisher": "Iceberg Interactive",
    "major": false,
-   "reviews": 305,
+   "reviews": 306,
    "added": "2026-12-06",
    "sortedBy": "manual"
   },
@@ -31574,7 +31570,7 @@
    "ko": "none",
    "publisher": "Atari",
    "major": false,
-   "reviews": 259,
+   "reviews": 263,
    "added": "2026-12-06",
    "sortedBy": "manual"
   },
@@ -31596,7 +31592,7 @@
    "ko": "none",
    "publisher": "Meerkatt Studio",
    "major": false,
-   "reviews": 404,
+   "reviews": 407,
    "added": "2026-12-06",
    "sortedBy": "manual"
   },
@@ -31667,7 +31663,7 @@
    "ko": "audio",
    "publisher": "Dreamhaven",
    "major": false,
-   "reviews": 5065,
+   "reviews": 5069,
    "added": "2026-12-06",
    "sortedBy": "manual"
   },
@@ -31692,7 +31688,7 @@
    "ko": "none",
    "publisher": "Massive Rex",
    "major": false,
-   "reviews": 394,
+   "reviews": 397,
    "added": "2026-12-06",
    "sortedBy": "manual"
   },
@@ -31711,11 +31707,11 @@
    "price": 6000,
    "kind": "gem",
    "release": "2026-01-15",
-   "header": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3700760/c7bf3efc95da6a562ce86eba7a23d82d4acb3ee2/header_koreana.jpg",
+   "header": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3700760/9ef0509ec3b516f2cee292c91b16d3089cb1454b/header.jpg",
    "ko": "audio",
    "publisher": "天赋一饼 Meme Crepe",
    "major": false,
-   "reviews": 460,
+   "reviews": 461,
    "added": "2026-12-06",
    "sortedBy": "manual"
   },
@@ -31738,9 +31734,11 @@
    "ko": "audio",
    "publisher": "Young Buffalo",
    "major": false,
-   "reviews": 313,
+   "reviews": 315,
    "added": "2026-12-06",
-   "sortedBy": "manual"
+   "sortedBy": "manual",
+   "finalPrice": 5520,
+   "discount": 38
   },
   {
    "appid": 3875050,
@@ -31760,7 +31758,7 @@
    "ko": "none",
    "publisher": "Milestone S.r.l.",
    "major": false,
-   "reviews": 292,
+   "reviews": 294,
    "added": "2026-12-06",
    "sortedBy": "manual"
   },
@@ -31783,7 +31781,7 @@
    "ko": "text",
    "publisher": "Articho Games",
    "major": false,
-   "reviews": 376,
+   "reviews": 378,
    "added": "2026-12-06",
    "sortedBy": "manual"
   },
@@ -31893,7 +31891,7 @@
    "price": 0,
    "kind": "gem",
    "release": "2020-04-15",
-   "header": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/544810/f4b4ea36a7100dab324ec6ef1e662c91de115444/header_koreana.jpg",
+   "header": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/544810/b5bf4fd20d4f366a68af0c35c12ef84e09f07982/header.jpg",
    "ko": "audio",
    "publisher": "1939 Games",
    "major": false,
@@ -31920,7 +31918,7 @@
    "ko": "text",
    "publisher": "WAYONE GAMES",
    "major": false,
-   "reviews": 232,
+   "reviews": 233,
    "added": "2026-12-07",
    "sortedBy": "manual"
   },
@@ -32058,7 +32056,7 @@
    "ko": "text",
    "publisher": "Double Fine Productions",
    "major": false,
-   "reviews": 168,
+   "reviews": 169,
    "added": "2026-12-07",
    "sortedBy": "manual"
   },
@@ -32167,8 +32165,6 @@
    ],
    "desc": "하늘을 날며 신기한 비행 생물을 찾아 무리에 모으는 협동 게임",
    "price": 24000,
-   "finalPrice": 12000,
-   "discount": 50,
    "kind": "gem",
    "release": "2024-07-16",
    "header": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1472930/header.jpg",
@@ -32261,8 +32257,6 @@
    ],
    "desc": "지진과 화재 같은 재난 현장에서 사람들을 구하는 협동 게임",
    "price": 12000,
-   "finalPrice": 6000,
-   "discount": 50,
    "kind": "gem",
    "release": "2022-01-13",
    "header": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1662570/header.jpg",
@@ -32355,7 +32349,7 @@
    "price": 39800,
    "kind": "gem",
    "release": "2023-10-11",
-   "header": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2090370/header_koreana.jpg",
+   "header": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2090370/header.jpg",
    "ko": "text",
    "publisher": "Arc System Works",
    "major": false,
@@ -32375,15 +32369,13 @@
    ],
    "desc": "슈렉과 쿵푸팬더 등 드림웍스 캐릭터로 달리는 카트 레이싱",
    "price": 42000,
-   "finalPrice": 10500,
-   "discount": 75,
    "kind": "gem",
    "release": "2023-11-03",
    "header": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2224740/header.jpg",
    "ko": "none",
    "publisher": "GameMill Entertainment",
    "major": false,
-   "reviews": 164,
+   "reviews": 165,
    "added": "2026-12-07",
    "sortedBy": "manual"
   },
@@ -32426,7 +32418,7 @@
    "price": 66000,
    "kind": "gem",
    "release": "2024-09-26",
-   "header": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2370170/header_koreana.jpg",
+   "header": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2370170/header.jpg",
    "ko": "audio",
    "publisher": "D3PUBLISHER",
    "major": false,
@@ -32478,7 +32470,7 @@
    "ko": "none",
    "publisher": "Dire Wolf",
    "major": false,
-   "reviews": 217,
+   "reviews": 219,
    "added": "2026-12-07",
    "sortedBy": "manual"
   },
@@ -32615,11 +32607,11 @@
    "price": 26680,
    "kind": "gem",
    "release": "2024-10-23",
-   "header": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2936030/dab3a0f0c986158504424a2468733936f4a0f427/header_koreana.jpg",
+   "header": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2936030/58193d750a376ce202b8d614a299e6ff7ff758bb/header.jpg",
    "ko": "text",
    "publisher": "Featherweight Games",
    "major": false,
-   "reviews": 288,
+   "reviews": 291,
    "added": "2026-12-07",
    "sortedBy": "manual"
   },
@@ -32643,7 +32635,7 @@
    "ko": "none",
    "publisher": "CriticalLeap",
    "major": false,
-   "reviews": 228,
+   "reviews": 231,
    "added": "2026-12-07",
    "sortedBy": "manual"
   },
@@ -32781,7 +32773,7 @@
    "ko": "text",
    "publisher": "BonkersLab",
    "major": false,
-   "reviews": 203,
+   "reviews": 204,
    "added": "2026-12-07",
    "sortedBy": "manual"
   },
@@ -32872,9 +32864,11 @@
    "ko": "none",
    "publisher": "SNEG",
    "major": false,
-   "reviews": 217,
+   "reviews": 218,
    "added": "2026-12-07",
-   "sortedBy": "manual"
+   "sortedBy": "manual",
+   "finalPrice": 10890,
+   "discount": 34
   },
   {
    "appid": 4575390,
