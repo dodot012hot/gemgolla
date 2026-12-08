@@ -1,0 +1,42 @@
+name: 사용 통계 가져오기
+
+# 사이트(Cloudflare Pages)에 쌓인 익명 사용 횟수를 data/stats.json으로 저장한다.
+# 주간 관리 작업이 이 파일을 읽고 어떤 기능이 쓰이는지 분석한다.
+on:
+  schedule:
+    - cron: "47 13 * * 0" # 한국 시간 일요일 밤 10시 47분
+  workflow_dispatch: {}
+
+permissions:
+  contents: write
+
+concurrency:
+  group: stats
+  cancel-in-progress: false
+
+jobs:
+  fetch:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v5
+
+      - name: 최근 90일 통계 받기
+        run: |
+          curl -fsS --max-time 60 "https://gemgolla.pages.dev/api/stats?days=90" -o /tmp/stats.json
+          node -e '
+            const s = JSON.parse(require("fs").readFileSync("/tmp/stats.json", "utf8"));
+            if (!s.ready) { console.log("::warning title=통계 준비 안 됨::" + (s.note || "")); }
+            s.fetchedAt = new Date().toISOString();
+            require("fs").writeFileSync("data/stats.json", JSON.stringify(s, null, 1) + "\n");
+            console.log("행 수:", (s.rows || []).length);
+          '
+
+      - name: 저장
+        run: |
+          git config user.name "gemgolla-bot"
+          git config user.email "gemgolla-bot@users.noreply.github.com"
+          git add data/stats.json
+          git diff --cached --quiet || git commit -m "사용 통계 갱신 $(TZ=Asia/Seoul date +%F)"
+          git pull --rebase -q origin main
+          git push

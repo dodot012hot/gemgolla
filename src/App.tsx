@@ -4,6 +4,7 @@ import {
   fromParams, headerUrl, inGroup, isBig, kindOf, onSale, parse, recommend, summary, toParams, won,
   SORTS, sortGames, type SortKey,
 } from "./logic";
+import { condTokens, track } from "./track";
 
 const EXAMPLES = [
   "3명이서 할 신작 협동", "유명한 거 말고 4명 공포", "둘이서 할 스토리 협동 게임",
@@ -40,7 +41,7 @@ function Card({ g, want }: { g: Game; want: number }) {
     LEN[g.len], ...g.tags.slice(0, 3).map((t) => TAGN[t])];
   return (
     <li className="card">
-      <a className="cover" href={url} target="_blank" rel="noopener noreferrer" tabIndex={-1} aria-hidden="true">
+      <a className="cover" href={url} target="_blank" rel="noopener noreferrer" tabIndex={-1} aria-hidden="true" onClick={() => track("open:" + g.appid)}>
         {imgOk
           ? <img src={headerUrl(g)} alt="" loading="lazy" onError={() => setImgOk(false)} />
           : <span className="noimg">{g.name}</span>}
@@ -50,7 +51,7 @@ function Card({ g, want }: { g: Game; want: number }) {
       </a>
       <div className="body">
         <div className="top">
-          <h2><a href={url} target="_blank" rel="noopener noreferrer">{g.name}</a></h2>
+          <h2><a href={url} target="_blank" rel="noopener noreferrer" onClick={() => track("open:" + g.appid)}>{g.name}</a></h2>
           <div className={"price" + (hasSale ? " sale-on" : "")}>
             {hasSale && <span className="sale">-{g.discount}%</span>}
             <span className="amt">
@@ -100,6 +101,7 @@ export default function App() {
   }, [q]);
 
   const share = async () => {
+    track("share");
     const url = window.location.href;
     const title = `겜골라 · ${summary(q) || "친구랑 할 게임"}`;
     // 폰에서는 카톡 등으로 바로 보내는 공유창을 띄움
@@ -119,11 +121,23 @@ export default function App() {
   useEffect(() => {
     fetch("/games.json")
       .then((r) => { if (!r.ok) throw new Error(); return r.json(); })
-      .then((d) => { setGames(d.games); setUpdatedAt(d.updatedAt); })
+      .then((d) => { setGames(d.games); setUpdatedAt(d.updatedAt); track("visit", ...(shared ? ["visit:shared"] : [])); })
       .catch(() => setError("게임 목록을 불러오지 못했어요. 새로고침해 주세요."));
   }, []);
 
   const result = useMemo(() => recommend(games, q), [games, q]);
+
+  // 사용 통계: 조건을 바꾸고 4초 동안 그대로 두면 "이 조건으로 봤다"로 한 번 셈 (중간에 바꾼 건 안 셈)
+  const resultRef = useRef(result);
+  resultRef.current = result;
+  useEffect(() => {
+    if (!games.length) return;
+    const id = window.setTimeout(() => {
+      const t = condTokens(q), r = resultRef.current;
+      track(...(t.length ? t.map((x) => "q:" + x) : ["q:none"]), ...(r.list.length ? [] : ["zero"]), ...(r.note ? ["relax"] : []));
+    }, 4000);
+    return () => window.clearTimeout(id);
+  }, [q, games.length]);
 
   // 페이지 나누기: 한 페이지에 12개 (3열 4줄). 조건이 바뀌면 1페이지로
   const [sortKey, setSortKey] = useState<SortKey>("rec");
@@ -142,11 +156,13 @@ export default function App() {
   const pickRandom = () => {
     const pool = result.list.length > 1 && pick ? result.list.filter((g) => g.appid !== pick.appid) : result.list;
     if (!pool.length) return;
+    track("pick");
     setPick(pool[Math.floor(Math.random() * pool.length)]);
     window.setTimeout(() => pickRef.current?.scrollIntoView({ behavior: "smooth", block: "start" }), 0);
   };
   const goPage = (p: number) => {
     setPage(Math.min(Math.max(1, p), pageCount));
+    track("page");
     resultsTop.current?.scrollIntoView({ behavior: "smooth", block: "start" });
   };
   // 페이지 번호는 현재 페이지 주변만: 1 … 4 5 [6] 7 8 … 20
@@ -165,6 +181,8 @@ export default function App() {
   const ask = (t: string) => {
     const r = parse(t);
     const any = r.players || r.price !== null || r.mode || r.len || r.tags.length || r.disc || r.ko || r.sale || r.big || r.group;
+    // 검색 문장 자체는 보내지 않고, 읽어낸 조건만 셈. 아무 조건도 못 읽었으면 nocond
+    if (t.trim()) track("search", ...(any ? condTokens(r).map((x) => "ask:" + x) : ["search:nocond"]));
     setHint(any ? "문장에서 읽은 조건을 채웠어요. 직접 바꿔도 돼요." : "조건을 못 찾았어요. 아래에서 직접 골라 주세요.");
     setQ(r);
   };
@@ -252,7 +270,7 @@ export default function App() {
           <div className="resbar-actions">
             <label className="sort">
               <span className="sr-only">정렬</span>
-              <select id="sort" value={sortKey} onChange={(e) => setSortKey(e.target.value as SortKey)}>
+              <select id="sort" value={sortKey} onChange={(e) => { setSortKey(e.target.value as SortKey); track("sort:" + e.target.value); }}>
                 {SORTS.map(([k, t]) => <option key={k} value={k}>{t}</option>)}
               </select>
             </label>
