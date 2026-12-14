@@ -12548,15 +12548,14 @@
   {
    "appid": 244210,
    "name": "아세토 코르사 Assetto Corsa",
-   "min": 0,
-   "max": 0,
+   "min": 1,
+   "max": 16,
    "mode": "pvp",
    "len": "mid",
    "tags": [
     "skill"
    ],
    "desc": "실제 차량과 서킷을 사실적으로 달리는 레이싱 시뮬레이션",
-   "group": "noinfo",
    "price": 20500,
    "kind": "gem",
    "release": "2014-12-19",
@@ -12596,15 +12595,14 @@
   {
    "appid": 281990,
    "name": "Stellaris",
-   "min": 0,
-   "max": 0,
+   "min": 1,
+   "max": 32,
    "mode": "both",
    "len": "long",
    "tags": [
     "strategy"
    ],
    "desc": "은하를 탐험하며 우주 제국을 키우는 대전략",
-   "group": "noinfo",
    "price": 55000,
    "kind": "gem",
    "release": "2016-05-09",
@@ -12781,8 +12779,8 @@
   {
    "appid": 1158310,
    "name": "Crusader Kings III",
-   "min": 0,
-   "max": 0,
+   "min": 1,
+   "max": 64,
    "mode": "pvp",
    "len": "long",
    "tags": [
@@ -12790,7 +12788,6 @@
     "rpg"
    ],
    "desc": "중세 가문을 이끌며 결혼과 음모로 왕조를 키우는 전략",
-   "group": "noinfo",
    "price": 55000,
    "kind": "gem",
    "release": "2020-09-01",
