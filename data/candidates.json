@@ -51,7 +51,7 @@
   "name": "Football Manager 26",
   "url": "https://store.steampowered.com/app/3551340/",
   "found": "2026-10-28",
-  "tried": "2026-12-09",
+  "tried": "2026-12-16",
   "why": "출시 전 또는 가격 없음",
   "info": {
    "short": "지금 필드로 향해, 축구 클럽 경영의 미래를 경험해 보세요.",
@@ -82,7 +82,7 @@
    "ko": "text",
    "publisher": "SEGA",
    "major": true,
-   "reviews": 21980
+   "reviews": 21990
   }
  },
  {
@@ -240,8 +240,8 @@
   "name": "STAGE TOUR",
   "url": "https://store.steampowered.com/app/4452700/",
   "found": "2026-12-09",
-  "tried": "2026-12-09",
-  "why": "출시 전 또는 가격 없음",
+  "tried": "2026-12-16",
+  "why": "정리 대기",
   "info": {
    "short": "Build your band, hit the stage, and go on tour in Stage Tour, the next evolution of music rhythm games. Rock over 90 officially licensed tracks, unlock over 180 authentic Gibson®, Epiphone® and Kramer® guitars, and experience five game modes, including the all-new roguelite Tour Mode.",
    "text": "BUILD YOUR BAND. HIT THE STAGE. GO ON TOUR. Stage Tour is a new rhythm-action game featuring 90+ officially licensed songs spanning six decades, 180+ authentic Gibson®, Epiphone® and Kramer® guitars, 50+ bandmates, and new ways to play. Play your way with Lead Guitar, Groove Guitar/Bass, Drums, Vocals, PC Keyboard or gamepad , including 4-Lane and 5-Lane Arcade Mode. Choose from Easy, Medium, Hard and Expert difficulties along with Expert Plus on Drums , and take the stage with the official lineup of Stage Tour hardware. LAUNCHING DECEMBER 10, 2026. 90+ OFFICIALLY LICENSED SONGS \nRock out to a launch setlist spanning six decades of music, featuring Metallica, The Rolling Stones, Red Hot Chili Peppers, Olivia Rodrigo, blink-182, Paramore, Slipknot, Muse and more! 180+ COLLECTIBLE GUITARS \nDiscover, unlock and collect more than 180 authentic in-game Gibson®, Epiphone® and Kramer® guitars throughout Stage Tour  PLAY YOUR WAY \nSupports Lead Guitar, Groove Guitar/Bass, Drums, Vocals, PC Keyboard, and gamepad for 4-Lane and 5-Lane Arcade Mode. Pick up your instrument of choice and choose from Easy, Medium, Hard, or Expert difficulties. Or, Expert Plus on Drums.  GO ON TOUR \nTake on the all-new roguelite Tour Mode, where every run brings new choices, challenges and opportunities for your band, creating an endlessly replayable experience.  PLAY TOGETHER \nTake the stage solo or with a band in cooperative multiplayer with local or online play, including cross-platform play. Mix and mat",
@@ -255,9 +255,11 @@
     "온라인 협동",
     "스크린 공유 및 분할 협동",
     "공유 및 분할 화면",
+    "Steam 도전 과제",
     "컨트롤러 완벽 지원",
     "DualSense 컨트롤러 지원",
     "DualSense 컨트롤러 지원",
+    "Steam Cloud",
     "Remote Play Together",
     "가족 공유"
    ],
@@ -265,13 +267,12 @@
     "액션"
    ],
    "price": 45000,
-   "finalPrice": 40500,
-   "discount": 10,
-   "release": "2026-12-10",
+   "release": "2026-12-09",
    "header": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4452700/7074777401ca32c928e7702567ee08c282ff7393/header.jpg",
    "ko": "none",
    "publisher": "RedOctane Games",
-   "major": false
+   "major": false,
+   "reviews": 2191
   }
  },
  {
@@ -381,6 +382,1025 @@
    "ko": "text",
    "publisher": "Subpath Laboratory",
    "major": false
+  }
+ },
+ {
+  "appid": 4929280,
+  "name": "Act Normal",
+  "url": "https://store.steampowered.com/app/4929280/",
+  "found": "2026-12-16",
+  "tried": "2026-12-16",
+  "why": "정리 대기",
+  "info": {
+   "short": "모두가 NPC처럼 보입니다. 하지만 그중 일부는 진짜 플레이어입니다. 군중 속에 자연스럽게 섞여 다른 플레이어를 찾아내고, 혼란스러운 다양한 멀티플레이어 게임 모드에서 상대의 허를 찌르세요. 단 한 가지만 기억하세요. Act Normal.",
+   "text": "모두 평범해 보인다. 하지만 평범한 사람은 아무도 없다. Act Normal 은 속임수, 잠입, 그리고 의심으로 가득한 멀티플레이어 게임입니다. 플레이어들은 NPC로 가득한 군중 속에 섞여 모두의 눈앞에서 자신의 정체를 숨깁니다. 모두 똑같이 생겼습니다. 진짜 플레이어와 NPC를 구별할 수 있는 유일한 단서는 바로 행동입니다. 군중 속에 자연스럽게 섞이세요 자연스럽게 움직이고, 눈에 띄지 않도록 행동하며, 군중을 유리하게 활용하세요. 평소와 다른 행동, 수상한 움직임, 그리고 플레이어의 정체를 드러낼 수 있는 사소한 실수를 놓치지 마세요. 하지만 조심하세요. 누가 진짜 플레이어인지 알아내려는 동안, 누군가 이미 당신을 지켜보고 있을지도 모릅니다. 다양한 모드. 다양한 규칙. 각 게임 모드는 동일한 간단한 콘셉트에 서로 다른 변화를 더합니다. 때로는 숨어야 하고, 때로는 누군가를 찾아야 합니다. 그리고 전혀 예상하지 못한 순간에 역할이 바뀔 수도 있습니다. 규칙에 적응하고, 다른 플레이어보다 한 수 앞서 생각하며, 정체가 들키지 않도록 조심하세요. 아무도 믿지 마세요 바로 옆에 서 있는 캐릭터는 평범한 NPC일 수도 있습니다. 아니면 NPC인 척하는 진짜 플레이어일 수도 있죠. 누구를 믿어야 할지, 누구를 피해야 할지, 누가 당신을 지켜보고 있는지 항상 알 수 있는 것은 아닙니다. 무슨 일이 일어나더라도, 평소처럼 행동하세요. Act Normal.",
+   "cats": [
+    "멀티플레이어",
+    "PvP",
+    "온라인 PvP",
+    "가족 공유"
+   ],
+   "genres": [
+    "캐주얼",
+    "인디"
+   ],
+   "price": 6700,
+   "finalPrice": 5360,
+   "discount": 20,
+   "release": "2026-12-15",
+   "header": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4929280/5a38c46e5de8414198f73b86836e8bf4b179b137/header.jpg",
+   "ko": "text",
+   "publisher": "Signal-Null",
+   "major": false
+  }
+ },
+ {
+  "appid": 5515960,
+  "name": "라스트 콜 마켓",
+  "url": "https://store.steampowered.com/app/5515960/",
+  "found": "2026-12-16",
+  "tried": "2026-12-16",
+  "why": "정리 대기",
+  "info": {
+   "short": "최대 3명의 친구와 함께 망해 가는 슈퍼마켓에서 야간 근무를 서자. 근무가 끝나기 전에 쇼핑 목록의 모든 물건을 스캔해야 한다. 그사이 앞을 못 보는 괴물이 소리로 당신을 사냥한다. 발소리와 근접 음성 채팅 속 속삭임 하나까지 당신의 위치를 알려 줄 수 있다. 근무는 갈수록 어려워지고, 밤마다 새로운 괴물이 나타난다.",
+   "text": "야간 근무자 모집 중. \nBrightway Market은 밤새 문을 열고, 당신들은 임시 알바생이다. 근무마다 쇼핑 목록이 주어진다. 모든 물건을 찾아 카트에 싣고, 시간이 다 되기 전에 계산대에서 전부 스캔하면 끝. 쉬운 돈벌이다. 밤에 일하는 게 당신들뿐이 아니라는 점만 빼면. 그것은 볼 수 없다. 하지만 들을 수 있다. \n창고에는 앞을 못 보는 무언가가 살고 있고, 그것은 소리로 사냥한다. 발소리, 덜컹거리는 카트, 떨어뜨린 병, 음성 채팅 속 외침. 그것은 전부 듣는다. 살금살금 걸으면 바로 옆을 그냥 지나간다. 뛰면 달려온다. 옆 통로로 캔을 던지면 몇 초는 벌 수 있다. 잡히면 그것이 코앞에 있다.\n 일은 다 같이 \n최대 3명의 친구와 온라인으로, 또는 혼자 플레이하자. 흩어져서 매장을 훑거나, 뭉쳐서 살아남거나. 근접 음성 채팅이라 동료들은 당신이 서 있는 위치에서 목소리를 듣고, 괴물도 마찬가지다. 속삭이면 못 듣지만, 패닉에 빠지면 들킨다. 잡힌 플레이어는 남은 동료를 관전하며 계속 말할 수 있으니, 죽은 사람은 늘 할 말이 많다. 근무가 끝날 때마다 영수증이 나온다. 누가 가장 많이 계산했는지, 누가 그것을 비명 지르게 했는지, 누구 발소리가 가장 시끄러웠는지.\n 4번의 밤. 10번의 근무. 갈수록 심해진다. \n 밤 1: Brightway Market. 거대하고 어두컴컴한 슈퍼마켓, 그리고 창고 속 앞을 못 보는 그것. 그러다 소총을 든 남자가 하역장으로 걸어 들어오는데, 그는 눈으로 사냥한다.\n 밤 2: Brightway Depot. 주황색 조명 아래의 팔레트 랙, 밤새 단 하나뿐인 손전등 배터리, 어둠 속에서 우는 무언가, 그리고 전기가 나갈 때만 나타나는 무언가.\n 밤 3: 방이 있는 마켓. 16개의 방, 68개의 스윙 도어. 노크 소리가 나는 문은 절대 열지 마라. 도와 달라고 부르는 동료에게는 절대 다가가지 마라.\n 밤 4: 탈출. 목록은 없다. 모든 괴물이 한꺼번에, 1분마다 꺼져 가는 조명, 그리고 단 하나의 출구. 귀로 찾아내라. 특징 \n 1–4인 온라인 협동 또는 솔로 플레이\n 괴물도 들을 수 있는 근접 음성 채팅\n 소리 기반 잠입: 모든 소음은 위험이고, 모든 투척은 미끼다\n 매 판마다 새로 섞이는 매장과 새로운 쇼핑 목록\n 다양한 괴물, 각자 익혀야 할 단순한 규칙 하나씩\n 15종 이상의 도구, 능력, 업그레이드: 카트, 손전등, 호루라기, 삑삑이 장난감, 야광봉, 문 고정 쐐기, 에어혼 등\n 근무 사이사이 급여로 기름칠한 바퀴, 더 좋은 배터리, 에너지 드링크 등을 구입\n 근무 2나 3을 망쳤다고? 밤을 처음부터 다시 할 필요 없이 그 근무만 다시 도전하자",
+   "cats": [
+    "싱글 플레이어",
+    "멀티플레이어",
+    "협동",
+    "온라인 협동",
+    "Steam 도전 과제",
+    "컨트롤러 일부 지원",
+    "가족 공유"
+   ],
+   "genres": [
+    "액션",
+    "인디",
+    "시뮬레이션"
+   ],
+   "price": 6700,
+   "finalPrice": 4690,
+   "discount": 30,
+   "release": "2026-12-15",
+   "header": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5515960/d02d09d2731a5db68428e3d0bda803e5e64f30fe/header.jpg",
+   "ko": "text",
+   "publisher": "NewGen",
+   "major": false
+  }
+ },
+ {
+  "appid": 5593450,
+  "name": "DAN DAN THE TIER LIST TOGETHER!",
+  "url": "https://store.steampowered.com/app/5593450/",
+  "found": "2026-12-16",
+  "tried": "2026-12-16",
+  "why": "정리 대기",
+  "info": {
+   "short": "티어표를 주제로 한 협동 멀티플레이어 파티 게임이에요. 한 명만 구매하면 돼요. 나머지는 스마트폰이나 PC 브라우저로 무료 참여할 수 있어요(최대 111명). 친구들과 왁자지껄 즐기고, 시청자 참여형 방송으로 분위기를 띄우고, 다른 사람의 티어표에도 도전해 보세요. 티어표가 점점 넓어져요.",
+   "text": "티어표를 만드는 협동 파티 게임! 점점 넓어지는 티어표를 다 함께 키워 보세요! 1명만 구매하면 최대 111명 참여 게임은 호스트 한 명만 구매하면 돼요. 나머지는 앱 설치 없이 스마트폰이나 PC 브라우저로 무료 참여할 수 있어요. 호스트 PC에 표시된 로비 코드를 입력하기만 하면 돼요. 호스트 외에 최대 111명의 게스트가 하나의 티어표를 둘러싸고 함께 즐길 수 있어요.\nSteam 버전이 있는 게스트는 게임으로 참여할 수도 있어요. 더 큰 화면으로 티어표를 보고, 연출과 모두의 움직임을 즐기며, 채팅과 스탬프도 보낼 수 있어요. 비밀 랭크를 함께 맞히는 협동 게임 주제를 정해요. 게임이 제안하는 주제를 쓰거나, 우리끼리만 통하는 농담부터 좋아하는 게임의 캐릭터 순위까지 직접 입력할 수 있어요.\n 한 명의 화면에만 비밀 랭크 (S, A, B, C...)가 표시돼요. 그 사람은 말을 하지 않고 그 랭크에 어울린다고 생각하는 단어나 이미지를 하나 내요.\n 나머지 사람들은 의논해서 랭크 하나를 정해요. 비밀 랭크와 같으면 정답! 설정한 횟수만큼 연속으로 맞히면 승리해요. 규칙은 간단해요. “왜 그게 C야?!” “누가 봐도 SSS지!” 같은 말이 오가요. 처음 하는 사람도, 늘 모이는 멤버도 함께 즐길 수 있어요. 3가지 모드 DAN DAN THE TIER LIST TOGETHER! (2~111명) : 비밀 랭크를 맞히는 본편이에요. “다 같이 모드”에서는 차례로 답변자가 돌아가며, “나의 모드”에서는 선택한 한 명이 매 턴 답변해요. “다 같이 투표”를 고르면 투표로 랭크를 정할 수 있어서 교실이나 행사에서도 많은 사람이 함께 즐길 수 있어요. 해금 조건을 채우면 여러 결말 중 하나가 담긴 엔딩 크레딧을 볼 수 있어요.\n Tier Together! (1~111명) : 비밀 랭크 없이 다 함께 하나의 티어표를 만들어요. 혼자서 나만의 티어표를 만들 수도 있어요.\n 나만의 티어! (1인 전용) : 다른 사람이 만든 티어표에서 각 단어가 어느 랭크에 놓였는지 맞혀 보세요. 직접 퀴즈를 만들 수도 있고, 공개하면 6자리 코드가 발급돼요. 코드가 있으면 친구의 티어표나, 스트리머나 유명인이 공개한 티어표로도 즐길 수 있어요. 완성한 티어표는 한 장의 이미지로 저장할 수 있어요. 영상·방송 안내 플레이 영상과 방송을 환영하며, 수익 창출도 가능해요. 다음 두 가지만 부탁드려요.\n 제목이나 설명란에 “DAN DAN THE TIER LIST TOGETHER!”를 넣어 주세요(필수).\n 설명란에 Steam 상점 페이지의 URL을 적어 주시면 기쁘겠습니다(선택). 방송에서 시청자와 함께 쉽게 즐길 수 있도록 스트리머용 기능을 준비했어요.\n 로비 코드와 QR 코드 숨기기: 초대하지 않은 사람이 들어오지 못하게 해요.\n 금칙어 필터: 부적절한 단어가 화면에 나오지 않게 해요.\n 승인 후 표시: 게스트의 단어와 이미지가 승인된 뒤에만 화면에 나타나요. 승인은 호스트가 해도 되고, 게스트 중에서 고른 진행 도우미에게 맡길 수도 있어요.\n 게스트 내보내기: 방해가 되는",
+   "cats": [
+    "싱글 플레이어",
+    "멀티플레이어",
+    "협동",
+    "온라인 협동",
+    "스크린 공유 및 분할 협동",
+    "공유 및 분할 화면",
+    "Steam 도전 과제",
+    "Steam Cloud",
+    "가족 공유"
+   ],
+   "genres": [
+    "캐주얼",
+    "인디"
+   ],
+   "price": 5600,
+   "finalPrice": 5040,
+   "discount": 10,
+   "release": "2026-12-14",
+   "header": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5593450/ebd22173e3b147cc13d9251b97a76920509b69f9/header.jpg",
+   "ko": "text",
+   "publisher": "Qdan Inc.",
+   "major": false
+  }
+ },
+ {
+  "appid": 2743450,
+  "name": "Robot Trivia Funtime",
+  "url": "https://store.steampowered.com/app/2743450/",
+  "found": "2026-12-16",
+  "tried": "2026-12-16",
+  "why": "정리 대기",
+  "info": {
+   "short": "Robot Trivia Funtime is a multiplayer trivia game for PC. Play in lobbies with up to 6 people or against bots, and use the built-in editor to create, download, and select question packs, for a custom multiplayer trivia experience!",
+   "text": "Robot Trivia Funtime is a multiplayer trivia game for PC. Play in lobbies with up to 6 people or against bots, and use the built-in editor to create, download, and select question packs, for a custom multiplayer trivia experience! There is no paid DLC; the question packs and editor come as standard. Robot Trivia Funtime comes with several hundred questions by default, with free expansions planned. Robot Trivia Funtime is designed for people who want to play trivia with their friends without any complicated setup. It uses Steam Matchmaking for a classic multiplayer experience. No mobile phones, paid DLC, or additional accounts required. Play trivia quiz games with groups of up to 6 Create your own questions with the included question editor tool Extend the game by downloading player-made question packs from the Steam Workshop Add NPC bots to games from a selection of 6 varieties each with their own play style Hundreds of included questions, each with 6 possible answers Enable and disable question packs to suit your tastes and interests Personalise your robot with a variety of hat and chamber cosmetics Set in a peaceful, colorful cartoon world Robot Trivia Funtime makes starting multiplayer quizzes fast and easy. Just launch the game and join public lobbies, or start your own. Steam Matchmaking makes playing with others a breeze, whether you want to play with your friends or open a public lobby. What's more, when adding custom question packs, only the host needs to have them in",
+   "cats": [
+    "싱글 플레이어",
+    "멀티플레이어",
+    "PvP",
+    "온라인 PvP",
+    "크로스 플랫폼 멀티플레이어",
+    "Steam 도전 과제",
+    "Steam 창작마당",
+    "레벨 에디터 포함",
+    "가족 공유"
+   ],
+   "genres": [
+    "캐주얼",
+    "인디"
+   ],
+   "price": 5600,
+   "finalPrice": 1400,
+   "discount": 75,
+   "release": "2024-11-05",
+   "header": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2743450/e8e4423cc90ec4d55be502568802ef0588bd147a/header.jpg",
+   "ko": "none",
+   "publisher": "Silicon Kiwi",
+   "major": false
+  }
+ },
+ {
+  "appid": 5556050,
+  "name": "Spot the Symbol",
+  "url": "https://store.steampowered.com/app/5556050/",
+  "found": "2026-12-16",
+  "tried": "2026-12-16",
+  "why": "정리 대기",
+  "info": {
+   "short": "A calm, colorful collection of quick brain games about seeing what’s hidden. Race your friends to the answer, and sneak in a little sabotage when they pull ahead.",
+   "text": "Spot the Symbol is a collection of brain training games. Each round gives you a quick puzzle to solve: something to find, match or work out. You get a few seconds, and the faster you answer, the better you score. Play solo and pick a difficulty from Easy to Insane. You can also set the length of your run, play an endless one, or let Random surprise you with a different game each round. Want to play it with your group? Open a lobby for up to eight players and race to the answer first. A streak earns you sabotage to slow the others down, and the winner gets a victory party that everyone can join.",
+   "cats": [
+    "싱글 플레이어",
+    "멀티플레이어",
+    "PvP",
+    "온라인 PvP",
+    "음량 개별 조절",
+    "난이도 조정",
+    "퀵타임 이벤트 없이 플레이 가능",
+    "수시 저장",
+    "HDR 사용 가능",
+    "가족 공유"
+   ],
+   "genres": [
+    "캐주얼",
+    "인디",
+    "전략"
+   ],
+   "price": 2250,
+   "finalPrice": 1350,
+   "discount": 40,
+   "release": "2026-12-05",
+   "header": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5556050/454eb7d56fbcc46549be96e2285f8e694ae27393/header.jpg",
+   "ko": "text",
+   "publisher": "Melihşah Yıldız",
+   "major": false
+  }
+ },
+ {
+  "appid": 3734220,
+  "name": "Guns of Eschaton",
+  "url": "https://store.steampowered.com/app/3734220/",
+  "found": "2026-12-16",
+  "tried": "2026-12-16",
+  "why": "정리 대기",
+  "info": {
+   "short": "소울라이크 FPS와 함께 전설적인 빅토르 안토노프가 그려낸 서부의 아포칼립스 세계에 빠져 보세요. 이곳은 먼지와 피, 그리고 오컬트적 공포로 가득한 땅입니다. 적을 연구하고, 총알을 관리하고, 화약에서 기도에 이르기까지 자신만의 스타일을 만들어 보세요. 총잡이여, 혼자서든 다른 이들과 협동해서든, 서부로 나아가 이 땅을 위해 목숨을 바치세요.",
+   "text": "올드 사우스는 불타올랐지만, 그 전설은 아직 완전히 죽지는 않았습니다. «Guns of Eschaton»은 전설적인 아트 디렉터 빅토르 안토노프(「하프라이프 2」, 「디스아너드」, 「프레이」, 「폴아웃 4」, 「울펜슈타인: 더 뉴 오더」)가 그려낸 서부의 아포칼립스를 배경으로 하는 1인칭 소울라이크 슈터 게임입니다.이 서부의 땅에는 먼지와 피, 거짓 성자, 잊힌 역사, 그리고 오컬트적 공포가 가득합니다.이 황무지에서 구원으로 향하는 길은 지독히 좁으며, 다 쓴 탄피와 당신의 이름을 기억하는 시체들로 뒤덮여 있습니다.e. 여러분은 그저 평범한 인간일 뿐입니다. 연약하고 무력하며, 괴물들로 가득한 죽어가는 땅에 서 있습니다. 하지만 그 불타는 세계에서 살아남기 위해 필요한 모든 것을 가지고 있습니다. 콜트 권총, 살인의 본능, 그리고 길이 아무리 험난하더라도 집으로 돌아가고야 말겠다는 의지까지. 이 게임은 단순히 반사 신경만으로 승리를 쟁취할 수 있는 빠른 페이스의 슈터가 아닙니다. 총알 하나하나가 소중합니다. 모든 총은 저마다의 특징을 가지고 있으며, 모든 괴물에게는 저마다의 약점이 존재합니다. 익숙한 사격 감각에만 의지할 수는 없습니다. 총을 쏘는 법을 처음부터 다시 배워야 할 겁니다. 적을 연구하세요. 적의 약점을 파악하세요. 그리고 매 순간 신중하게 움직이세요. 이 개척지에서 살아남기 위해서는 흔들림 없는 조준만으로는 충분하지 않습니다. 총알 종류에 따라 전략을 바꾸고, 모든 패링과 대시의 타이밍을 계산하며, 주술을 통한 신비한 능력을 활용하는 등 생존을 위해 수단과 방법을 가리지 마세요. 그리고 혼자 하는 여정이 너무 벅차다고 느껴질 때에는 동료를 모으세요. 이 이야기는 전 세계를 덮친 대재앙 속에서 펼쳐지는 한 남자의 여정을 다룹니다. 모든 것을 잃고, 남은 것마저 빼앗기기 전에 집으로 돌아가려는 한 남자의 이야기입니다. 일명 '올드 사우스'라 불리는 미국 남부를 가로지르는 길은 마치 저주를 받은 듯 일그러져 있습니다. 무너진 정착지, 기묘한 길, 불가사의한 기계, 잔혹한 세력, 그리고 역사 속 인물들이 전설과 지옥, 그 사이에 놓여 있습니다. 이것은 단순한 미국의 종말이 아닙니다. 훨씬 더 끔찍한 무언가의 시작입니다. 무기: 19세기 총기의 감각, 한계, 그리고 잔혹성을 고스란히 살려낸 20가지 이상의 다양한 무기를 만나 보세요. 말들이 으레 그렇듯, 모든 무기는 저마다의 특성을 가지고 있습니다. 그 특성을 제대로 다루지 못한다면, 손에 든 무기가 당신의 목숨을 먼저 앗아갈 것입니다. 빌드: 액티브 및 패시브 능력, 커스텀 총알, 부적, 방어구, 소모품, 그리고 세 가지 신성한 길의 힘을 활용하여 나만의 플레이 스타일을 만들어 보세요. 거친 서부 시대의 전설적인 총잡이와 유명인사들로부터 기술을 배우고, 나만의 방식대로 싸워 보세요! 총알: 상대하는 적에 따라 적절한 총알을 선택하세요. 리볼버의 실린더를 단순한 소모품처럼 소비할 수도, 치밀한 전투 계획의 핵심 단계로 활용할 수도 있습니다.  혼자가 아닌 여정: 홀로가 아닌, 함께",
+   "cats": [
+    "싱글 플레이어",
+    "멀티플레이어",
+    "PvP",
+    "온라인 PvP",
+    "협동",
+    "온라인 협동",
+    "Steam 도전 과제",
+    "컨트롤러 완벽 지원",
+    "Steam 트레이딩 카드",
+    "음량 개별 조절",
+    "퀵타임 이벤트 없이 플레이 가능",
+    "DUALSHOCK 컨트롤러 지원",
+    "DUALSHOCK 컨트롤러 지원",
+    "DualSense 컨트롤러 지원",
+    "DualSense 컨트롤러 지원",
+    "스테레오 사운드",
+    "서라운드 사운드",
+    "Steam Cloud",
+    "가족 공유"
+   ],
+   "genres": [
+    "액션",
+    "RPG"
+   ],
+   "price": 43500,
+   "finalPrice": 39150,
+   "discount": 10,
+   "release": "2026-12-07",
+   "header": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3734220/d1506ed1c83ae8b6df13c5ea86f68f6a5ec04b2f/header.jpg",
+   "ko": "text",
+   "publisher": "4Divinity",
+   "major": false,
+   "reviews": 600
+  }
+ },
+ {
+  "appid": 3447800,
+  "name": "Recycle Rivals",
+  "url": "https://store.steampowered.com/app/3447800/",
+  "found": "2026-12-16",
+  "tried": "2026-12-16",
+  "why": "정리 대기",
+  "info": {
+   "short": "A multiplayer junkyard game for 1 to 4 players, as a team or as rivals. Smash junk with a sledgehammer, sort it, bale it and sell it in town. Invent machines and vehicles, build a line that runs itself, and turn a pile of scrap into a machine empire",
+   "text": "Start with a sledgehammer. Finish with a machine empire. Recycle Rivals is a multiplayer junkyard game for 1 to 4 players. Team up and build one workshop together, or run your own and race your rivals for every piece of junk in the yard. Fresh Junk Every Day Every morning a delivery helicopter drops fresh junk in the middle of the yard, and more drops come through the day. At dusk the helicopters stop, and a new day brings new junk. Smash It, Sort It, Bale It Swing your sledgehammer at a microwave, a bent pipe or an old radiator and it breaks into scrap. Carry it to your workshop, sort it into metal, plastic, rubber, wood, glass and fiber, and press it into bales. Sell It in Town Load your bales onto your cargo trike and drive them into town. Every material has its own buyer, and the cash arrives the moment you hand a bale over. Contracts: First to Deliver Gets Paid Every morning the contract board in town fills with new orders. A contract pays far more than a buyer does, and every team can see every order. There is no sign-up. The first team to deliver gets paid, and the order is gone for everyone else. Spot the right order, and get there first. Invent Your Way Up Money and bales buy new blueprints. Each new machine turns junk you used to walk past into income: tires, window frames, old mattresses. Build a Line That Runs Itself Place shredders and presses, link them with conveyors and let a scrap arm pick materials off the belt. Your line keeps working while you are out on t",
+   "cats": [
+    "싱글 플레이어",
+    "멀티플레이어",
+    "PvP",
+    "온라인 PvP",
+    "협동",
+    "온라인 협동",
+    "Steam 도전 과제",
+    "Steam Cloud",
+    "가족 공유"
+   ],
+   "genres": [
+    "시뮬레이션"
+   ],
+   "price": 7600,
+   "finalPrice": 5320,
+   "discount": 30,
+   "release": "2026-12-14",
+   "header": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3447800/f17227803f57281d2746ec12b5231d2eb74f49b2/header.jpg",
+   "ko": "text",
+   "publisher": "Creedon Games",
+   "major": false
+  }
+ },
+ {
+  "appid": 1238020,
+  "name": "Mass Effect™ 3 N7 디지털 디럭스 에디션 (2012)",
+  "url": "https://store.steampowered.com/app/1238020/",
+  "found": "2026-12-16",
+  "tried": "2026-12-16",
+  "why": "정리 대기",
+  "info": {
+   "short": "지구가 불타오르고 있습니다. 리퍼가 장악하여 다른 문명은 급격히 무너지고 있습니다. 이 무서운 기계로부터 인류를 구하고 지구를 되찾기 위한 마지막 전투를 이끄세요, 셰퍼드 사령관님.",
+   "text": "지구가 불타오르고 있습니다. 리퍼가 장악하여 다른 문명은 급격히 무너지고 있습니다. 이 무서운 기계로부터 인류를 구하고 지구를 되찾기 위한 마지막 전투를 이끄세요, 셰퍼드 사령관님. 이 전투에는 많은 지원이 필요합니다. 다행히 은하에는 다양한 종족이 있습니다. 도움을 줄 세력을 모아 새로운 동맹을 만드세요. 이 전투에서는 엄청난 희생을 할 파트너가 필요한 만큼 항상 마음의 준비를 해야 합니다. 셰퍼드 사령관이 은하계를 되찾을 시간입니다. 부담은 갖지 마세요, 사령관님.\n 보다 스마트하게 싸우세요. 새로운 힘과 전투 기술을 활용하세요. 셰퍼드는 이제 보이지 않는 적에게 포를 쏘고 보다 강력한 근접 공격을 할 수 있습니다. 팀으로 전투할 때 새로운 파워를 결합하여 파괴적인 파워 콤보를 생성할 수 있습니다.\n 팀을 이루세요. 다양한 외계 종족으로 팀을 이루고 스킬을 결합하여 성공으로 이끄세요. 경험 많은 군인인 제임스 베가와 신뢰할 수 있는 인공지능인 EDI와 같은 새 캐릭터를 만날 수 있습니다. 사랑하는 친구가 등장할 수 있지만 조심하세요. 일부는 이 전투에서 살아남지 못할 겁니다...\n 함께 플레이하세요. 온라인에서 협동 멀티플레이어 모드를 즐기고 친구를 상대로 플레이하여 치열한 적의 주요 분쟁 구역을 해방하세요. 싱글 플레이어 캠페인에서 전사를 커스터마이즈하고 새로운 무기, 갑옷, 어빌리티를 얻어 플레이어 스탯을 부스트하세요.\n Mass Effect 3 (2012 에디션)에는 이전에 출시된 DLC가 모두 포함됩니다: \n 싱글 플레이어 확장팩 \n From Ashes\n Leviathan\n Omega\n Citadel\n Mass Effect 3: 확장판 엔딩 멀티플레이어 확장팩 \n Resurgence 팩\n Rebellion\n Earth\n Retaliation\n Reckoning 팩 \n N7 컬렉터스 에디션 팩: 4가지 신규 무기, 대체 의상, KEI-9 강아지 로봇 포함.\n N7 Warfare Gear: N7 Valkyrie, M-55 Argus 어설트 라이플, N7 Defender 아머 포함.\n Firefight 팩: 싱글 플레이어 캠페인에서 사용할 7가지 특별한 무기 포함.\n Groundside Resistance 팩: 싱글 플레이어 캠페인에서 사용할 7가지 특별한 무기 포함.\n Alternate Appearance 팩: Garrus, Liara, EDI, Shepard의 신규 의상 포함.",
+   "cats": [
+    "싱글 플레이어",
+    "멀티플레이어",
+    "협동",
+    "온라인 협동",
+    "Steam 도전 과제"
+   ],
+   "genres": [
+    "액션",
+    "RPG",
+    "전략"
+   ],
+   "price": 33000,
+   "release": "2020-06-11",
+   "header": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1238020/header.jpg",
+   "ko": "none",
+   "publisher": "Electronic Arts",
+   "major": true,
+   "reviews": 2176
+  }
+ },
+ {
+  "appid": 2585860,
+  "name": "Ruins To Fortress",
+  "url": "https://store.steampowered.com/app/2585860/",
+  "found": "2026-12-16",
+  "tried": "2026-12-16",
+  "why": "정리 대기",
+  "info": {
+   "short": "포스트 아포칼립스 섬에 발을 디디세요. 자원을 모으고 제작해 판잣집을 요새로 키우고, 당신처럼 습격하는 플레이어와 봇으로부터 지켜내며, 벙커의 보스에 도전하세요. 친구와 함께하는 협동 주말에 딱 맞으며, 솔로, PvE, PvP, 데스매치로도 즐길 수 있습니다.",
+   "text": "Ruins to Fortress는 대형 레이드 생존 게임의 정신을 이은 2D 픽셀 아트 생존 게임입니다. 스폰 드론이 당신을 포스트 아포칼립스 섬에 내려놓으면 나무와 돌을 모으고, 도구와 무기를 제작하고, 기지를 짓고, 누군가 문을 두드려 올 때 끝까지 지켜내세요. 요새를 건설하라 기지를 나무에서 돌, 금속으로 키우세요 - 토대, 벽, 바닥, 지붕까지, 높이 지을수록 하늘도 함께 높아집니다\n 셔터 벽, 차고 문, 해치, 흉벽, 포탑, 태양광 발전, 화분\n 클랜이 함께 쓰는 보관함과 작업대, 드래그로 한 줄씩 건설 습격하거나, 습격당하거나 C4, 로켓, 파이프 런처 - 그리고 정말 작정한 이들을 위한 핵폭탄\n 지지대가 날아가면 건물이 무너집니다\n 갈고리와 풍선 점프로 벽을 넘어가세요 플레이어처럼 플레이하는 봇 봇은 걸어서 또는 드론을 타고 도착해 클랜을 만들고, 집을 짓고 업그레이드하며, 유적을 약탈하고, 보트를 몰고, PvE와 PvP 모두에서 습격합니다. 빈 서버는 없습니다. 섬을 탐험하라 부스트 보트, 드론, 드론 스테이션으로 I~IV 등급 섬 사이를 오가세요\n 모든 유적의 자판기, 낚시, 들개 길들이기, 망원경 벙커의 보스와 싸워라 두 벙커는 지하 깊숙이 이어지며, 가장 깊은 홀마다 보스가 기다립니다: 고철 군주, 그리고 감시자 AI-01. 쓰러뜨리고 전리품을 챙기세요 - 고철 군주는 항상 런처 본체를, 감시자는 항상 핵 코어를 떨어뜨립니다. 원하는 방식으로 플레이 솔로, 협동 또는 친구들과 클랜으로; PvE(플레이어끼리 습격 불가) 또는 완전한 PvP\n 봇과 함께하는 데스매치 아레나\n 샌드박스 모드: 평화로운 봇, 배고픔 없음 - 자유롭게 건설하세요\n Steam 서버 브라우저, Linux 전용 서버, 서버 플러그인",
+   "cats": [
+    "싱글 플레이어",
+    "멀티플레이어",
+    "PvP",
+    "온라인 PvP",
+    "LAN PvP",
+    "협동",
+    "온라인 협동",
+    "LAN 협동",
+    "Steam 도전 과제",
+    "컨트롤러 완벽 지원",
+    "음량 개별 조절",
+    "난이도 조정",
+    "#category_playable_at_your_own_pace",
+    "퀵타임 이벤트 없이 플레이 가능",
+    "DUALSHOCK 컨트롤러 지원",
+    "DUALSHOCK 컨트롤러 지원",
+    "수시 저장",
+    "스테레오 사운드",
+    "가족 공유"
+   ],
+   "genres": [
+    "액션",
+    "인디",
+    "대규모 멀티플레이어"
+   ],
+   "price": 7800,
+   "finalPrice": 7020,
+   "discount": 10,
+   "release": "2026-12-14",
+   "header": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2585860/46ec59b65e1c26842518c7200e7f53a3f75c7b35/header.jpg",
+   "ko": "text",
+   "publisher": "NimbleBeasts",
+   "major": false
+  }
+ },
+ {
+  "appid": 3782840,
+  "name": "Mingle",
+  "url": "https://store.steampowered.com/app/3782840/",
+  "found": "2026-12-16",
+  "tried": "2026-12-16",
+  "why": "정리 대기",
+  "info": {
+   "short": "밍글(Mingle)은 군중 속을 누비며 똑같이 생긴 쌍둥이를 찾는 숨은그림찾기 퍼즐 게임입니다. 짝을 맞출 때마다 새로운 모습으로 변신하며, 수백 명의 수다스러운 꼬마 캐릭터들과 기발한 반전이 있는 레벨들을 만나볼 수 있습니다.",
+   "text": "쌍둥이를 찾으세요. 합치세요. 그리고 반복하세요. 밍글은 군중 속을 돌아다니며 쌍둥이를 찾는 캐릭터 매칭 퍼즐 게임입니다. 짝을 찾아 합치면 새로운 누군가로 변신하게 되며, 모두가 짝을 찾을 때까지 이 탐색은 계속됩니다. 수백 명의 밍글러(Mingler)들과의 만남 저마다 신기한 이야기를 들려주고 싶어 안달 난 수백 명의 수다스러운 꼬마 캐릭터들을 만나보세요. 400개가 넘는 캐릭터를 수집할 수 있습니다! 레벨마다 등장하는 새로운 반전 레벨마다 규칙이 뒤바뀝니다. 어떤 캐릭터는 엄청나게 빨리 움직이고, 어떤 캐릭터는 작아지며, 또 어떤 캐릭터는 나무로 자라나거나 심지어 여러분의 모든 움직임을 똑같이 따라 하기도 합니다. 친구와 함께 플레이하기 친구를 불러 2인 로컬 협동 플레이를 즐겨보세요. 힘을 합쳐 별 3개 만점을 노리는 동시에, 누가 더 많이 캐릭터를 합치는지 경쟁해 보세요. 게임 특징 • 1~2인용 카우치(로컬) 협동 플레이 • 400개 이상의 잠금 해제 가능한 캐릭터 • 잠금 해제 가능한 배경화면과 도전 과제 • 3성 평점 시스템 기반, 배우기는 쉽지만 마스터하기는 어려움 • 숨은그림찾기 및 타일 매칭 게임 팬들에게 강력 추천",
+   "cats": [
+    "싱글 플레이어",
+    "멀티플레이어",
+    "PvP",
+    "스크린 공유 및 분할 PvP",
+    "협동",
+    "스크린 공유 및 분할 협동",
+    "공유 및 분할 화면",
+    "Steam 도전 과제",
+    "컨트롤러 완벽 지원",
+    "키보드 전용 옵션",
+    "퀵타임 이벤트 없이 플레이 가능",
+    "DUALSHOCK 컨트롤러 지원",
+    "DUALSHOCK 컨트롤러 지원",
+    "DualSense 컨트롤러 지원",
+    "DualSense 컨트롤러 지원",
+    "Steam Cloud",
+    "Remote Play Together",
+    "가족 공유"
+   ],
+   "genres": [
+    "캐주얼",
+    "인디"
+   ],
+   "price": 6700,
+   "finalPrice": 5690,
+   "discount": 15,
+   "release": "2026-12-14",
+   "header": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3782840/44b25fb121892b5d24bba594adbffd8190cf5f77/header.jpg",
+   "ko": "text",
+   "publisher": "Cookiecrayon",
+   "major": false
+  }
+ },
+ {
+  "appid": 3860370,
+  "name": "Handymen Together",
+  "url": "https://store.steampowered.com/app/3860370/",
+  "found": "2026-12-16",
+  "tried": "2026-12-16",
+  "why": "정리 대기",
+  "info": {
+   "short": "1–4인 협동 시뮬레이터에서 친구들과 만능 수리팀이 되어보세요. 의뢰를 받고, 수리하고, 칠하고, 옮기고, 청소하며 고객의 집에 퍼진 혼란을 해결하세요. 어려울수록 더 재미있습니다!",
+   "text": "만능 수리팀 출동 여러분의 팀, 여러분의 도구, 그리고 혼돈으로 가득한 집들. 1–4인 협동 시뮬레이터에서 만능 수리팀이 되어 함께 수리하고, 페인트칠하고, 옮기고, 청소하며 고객을 곤경에서 구해보세요. 물론 가끔은 더 큰 혼란을 만들 수도 있습니다. 협동 몇몇 일은 혼자서도 할 수 있지만 진짜 재미는 함께할 때 시작됩니다. 도구를 건네고, 무거운 가구를 함께 옮기고, 여러 작업을 동시에 처리하고, 일이 꼬였을 때 서로 구해주세요. 이 일에는 소통, 협동, 그리고… 유머 감각이 필수입니다. 작업 모든 집은 새로운 도전입니다: 벽 칠하기, 바닥 교체, 배관 수리, 쓰레기 치우기, 가구 재배치, 사고 뒤 정리, 너무 많은 일을 겪은 방 되살리기까지. 시간이 지나면 마법의 편지, 숨겨진 방, 수상한 고객처럼 더 기묘한 작업도 만나게 됩니다. 물리와 혼돈 둘이서 욕조 옮기기? 물론이죠. 냉장고를 계단 위로 나르기? 행운을 빕니다. 모든 것이 물리 효과를 기반으로 움직이므로 한 걸음마다 웃음, 재앙, 혹은 둘 다 터질 수 있습니다. 이 게임에서는 가장 단순한 작업도 악몽으로 변할 수 있습니다. 특징 • 1–4인 온라인 협동 플레이 • 물리 효과를 이용한 물건과 도구 운반 • 수리, 리모델링, 청소, 복구 등 다양한 작업 • 상호작용 요소와 놀라움이 가득한 집 • 개성 있게 꾸며진 장소, 아파트, 주택, 그리고 더 기묘한 공간 • 캐릭터 커스터마이징 • 물리와 협동에서 나오는 유머 • “평범한” 고객과… 그다지 평범하지 않은 고객의 의뢰",
+   "cats": [
+    "싱글 플레이어",
+    "멀티플레이어",
+    "협동",
+    "온라인 협동",
+    "스테레오 사운드",
+    "가족 공유"
+   ],
+   "genres": [
+    "액션",
+    "인디",
+    "시뮬레이션"
+   ],
+   "price": 10500,
+   "finalPrice": 8400,
+   "discount": 20,
+   "release": "2026-12-14",
+   "header": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3860370/84584819d67ea37cb33b42aa08a02c39ea32e041/header.jpg",
+   "ko": "text",
+   "publisher": " PlayWay S.A.",
+   "major": false
+  }
+ },
+ {
+  "appid": 251060,
+  "name": "Wargame: Red Dragon",
+  "url": "https://store.steampowered.com/app/251060/",
+  "found": "2026-12-16",
+  "tried": "2026-12-16",
+  "why": "정리 대기",
+  "info": {
+   "short": "The new reference in RTS at its best! The Wargame series returns to duty, larger, richer and more spectacular than ever before. In Wargame Red Dragon, you are engaged in a large-scale conflict where Western forces clash against the Communist bloc.",
+   "text": "Check out our new real-time strategy World War III battle simulator \n 게임 정보 The new reference in RTS at its best! \nThe Wargame series returns to duty, larger, richer and more spectacular than ever before. In Wargame Red Dragon, you are engaged in a large-scale conflict where Western forces clash against the Communist bloc.\n 1991: the two blocs confront each other in a new theater of war, Asia, joined by various other countries: Japan, China, North Korea, South Korea, Australia and New Zealand. \nYou command the military resources of all 17 nations involved, assembling your fighting force from a phenomenal selection of 1,450 units that have been meticulously reproduced from their source ! Command tanks, planes, helicopters, new warships and amphibious units in intense battles of unequaled tactical depth. Master the relief of varied, ultra realistic battlefields, dominate the new maritime areas and rewrite history in a conflict that has been directed and designed in stunning detail by development studio Eugen Systems.\nWargame Red Dragon is thrilling in single-player mode with its new dynamic campaign system , and also offers an extensive multiplayer mode where up to 20 players can compete against each other simultaneously.",
+   "cats": [
+    "싱글 플레이어",
+    "멀티플레이어",
+    "PvP",
+    "온라인 PvP",
+    "협동",
+    "온라인 협동",
+    "Steam 트레이딩 카드",
+    "Steam Cloud",
+    "가족 공유"
+   ],
+   "genres": [
+    "인디",
+    "시뮬레이션",
+    "전략"
+   ],
+   "price": 32900,
+   "release": "2014-04-17",
+   "header": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/251060/header.jpg",
+   "ko": "text",
+   "publisher": "Eugen Systems",
+   "major": false,
+   "reviews": 15830
+  }
+ },
+ {
+  "appid": 5093720,
+  "name": "BATTLE HAREM",
+  "url": "https://store.steampowered.com/app/5093720/",
+  "found": "2026-12-16",
+  "tried": "2026-12-16",
+  "why": "정리 대기",
+  "info": {
+   "short": "발키리 영웅 78명을 모아 나만의 덱을 꾸리고, 보석을 맞춰 싸우세요. 캠페인 하렘 퀘스트와 다른 플레이어와의 실시간 1:1 아레나 대전을 즐기는 판타지 퍼즐 카드 배틀.",
+   "text": "보석을 맞춰 공격하세요 \n같은 색 보석을 3개 이상 맞추면 그 속성의 영웅에게 힘이 모이고, 영웅이 상대에게 공격을 날립니다. 연쇄를 이어 갈수록 전투가 빠르게 뒤집힙니다. \n 발키리 영웅 78명 \n다섯 속성의 영웅을 모으고 키워 5명으로 덱을 꾸리세요. 하렘에서 모은 영웅의 일러스트와 이야기를 볼 수 있습니다. \n 하렘 퀘스트 \n스테이지를 하나씩 돌파하며 새 영웅과 보상을 얻는 캠페인입니다. 인터넷 연결 없이 싱글 플레이로도 즐길 수 있습니다. \n 아레나 — 실시간 1:1 대전 \nSteam 계정으로 로그인해 다른 플레이어와 실시간으로 맞붙고 랭킹에 도전하세요. Steam 친구와 직접 대전할 수도 있습니다. 게임 내 결제 없음 \n한 번 구매하면 모든 콘텐츠를 즐길 수 있습니다. 뽑기·확률형 아이템·현금 결제가 없습니다. 지원 언어: 한국어, English, 日本語, 繁體中文, Español, Deutsch",
+   "cats": [
+    "싱글 플레이어",
+    "멀티플레이어",
+    "PvP",
+    "온라인 PvP",
+    "가족 공유"
+   ],
+   "genres": [
+    "캐주얼"
+   ],
+   "price": 11000,
+   "finalPrice": 8800,
+   "discount": 20,
+   "release": "2026-12-14",
+   "header": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5093720/5e3a190a339551bfb58f1e4280386fe9d5e5568d/header_koreana.jpg",
+   "ko": "text",
+   "publisher": "Mini Cube Games",
+   "major": false
+  }
+ },
+ {
+  "appid": 1557990,
+  "name": "Retail Royale",
+  "url": "https://store.steampowered.com/app/1557990/",
+  "found": "2026-12-16",
+  "tried": "2026-12-16",
+  "why": "정리 대기",
+  "info": {
+   "short": "A chaotic Battle Royale inside a furniture store where everything is a weapon.",
+   "text": "Join the Playtesting Community \n 게임 정보 Welcome to IDEA! Inside this vast furniture store, 16 players will take part in a battle to the death using anything at hand to secure a kill - from guns to literal couches. Melee Combat \nRock, Paper, Scissors! Retail Royale brings back the long forgotten melee combat of one of the first battle royale games ever Throw Anything \nIf you see it, you can throw it Loot, Recycle, Craft \nRecycle stuff you don't want, and use the materials to craft your chosen items Embrace CHAOS \nNo two fights are the same Other Features \n Meatballs Voice Chat Cosmetics Match events Duos/FFA modes Massive map with distinct store sections Press Kit",
+   "cats": [
+    "멀티플레이어",
+    "PvP",
+    "온라인 PvP",
+    "협동",
+    "온라인 협동",
+    "앱 내 구매",
+    "Steam Cloud",
+    "통계",
+    "Steam 순위표",
+    "가족 공유"
+   ],
+   "genres": [
+    "액션",
+    "대규모 멀티플레이어",
+    "전략"
+   ],
+   "price": 5600,
+   "release": "2023-05-06",
+   "header": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1557990/header.jpg",
+   "ko": "none",
+   "publisher": "DarxDev",
+   "major": false
+  }
+ },
+ {
+  "appid": 2393770,
+  "name": "Bang Average Football – Play, Manage, Create",
+  "url": "https://store.steampowered.com/app/2393770/",
+  "found": "2026-12-16",
+  "tried": "2026-12-16",
+  "why": "정리 대기",
+  "info": {
+   "short": "Celebrate the beautiful game in Bang Average Football, a fast-paced, easy-to-learn arcade football game for 1-4 players. Play with friends in co-op and PvP multiplayer, turn an underdog team into champions as player-manager in Story mode, or design your own teams, leagues, and tournaments.",
+   "text": "Bang Average Football is the ultimate football game for fans of the beautiful (and sometimes not-so-beautiful) game! Featuring fast-paced arcade matches and easy-to-learn mechanics, Bang Average Football is the perfect game for players of all skill levels. Choose from a range of men's and women's teams or design your own. Play with and against friends in local multiplayer or go for glory as both player and football manager in the single-player, RPG Story mode. With simple controls and classic top-down arcade gameplay, Bang Average Football is the ultimate football experience! Story Mode Join a washed-up, rock bottom football club as player… and instantly get promoted to the football manager position! As the player-manager, guide them through the ranks to the coveted top division. Learn how to manage the whole football club: make transfers, upgrade the stadium, secure sponsorships, and engage with fans to maximise the club's all-important Reputation. Visit other towns and football clubs around the country between matches, completing quests for NPCs and undertaking training drills to improve your abilities. Will you become National Champions and conquer the King’s Cup? Tournament Mode Create your own football tournament in a stand-alone mode! Make any combination of groups, divisions, and knockout rounds, using any mix of teams and settings, to construct and conquer your own competitions. Throw all your teams into one giant mega-league or recreate your favourite real-world foot",
+   "cats": [
+    "싱글 플레이어",
+    "멀티플레이어",
+    "PvP",
+    "스크린 공유 및 분할 PvP",
+    "협동",
+    "스크린 공유 및 분할 협동",
+    "공유 및 분할 화면",
+    "Steam 도전 과제",
+    "컨트롤러 완벽 지원",
+    "Steam 창작마당",
+    "카메라 움직임 조정",
+    "색상 대체",
+    "음량 개별 조절",
+    "난이도 조정",
+    "게임패드 권장",
+    "키보드 전용 옵션",
+    "퀵타임 이벤트 없이 플레이 가능",
+    "DUALSHOCK 컨트롤러 지원",
+    "DUALSHOCK 컨트롤러 지원",
+    "DualSense 컨트롤러 지원",
+    "DualSense 컨트롤러 지원",
+    "수시 저장",
+    "Steam Cloud",
+    "Remote Play TV",
+    "Remote Play Together",
+    "가족 공유"
+   ],
+   "genres": [
+    "캐주얼",
+    "인디",
+    "RPG",
+    "스포츠"
+   ],
+   "price": 13500,
+   "finalPrice": 9040,
+   "discount": 33,
+   "release": "2024-05-10",
+   "header": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2393770/abeabef6747f79b173cd98d160257fd4a93698af/header.jpg",
+   "ko": "none",
+   "publisher": "Secret Mode",
+   "major": false,
+   "reviews": 426
+  }
+ },
+ {
+  "appid": 959860,
+  "name": "The Valiant",
+  "url": "https://store.steampowered.com/app/959860/",
+  "found": "2026-12-16",
+  "tried": "2026-12-16",
+  "why": "정리 대기",
+  "info": {
+   "short": "13세기 유럽과 중동을 배경으로 하는 분대 기반 RTS, The Valiant에서 형제애와 구원의 여정에 오르세요. 중세 기사들을 지휘하고 레벨을 높여 장대한 싱글플레이어 캠페인을 헤쳐 나가세요. 온라인 협동 및 경쟁 멀티플레이어 모드에서 자신의 실력을 증명하세요.",
+   "text": "우리는 용맹한 자 The Valiant이며, 우리 형제애의 강인함이 우리의 승리를 보장해 줄 것입니다. 스토리 한때 기사였지만 전쟁의 잔혹성에 환멸을 느끼고 전향한 테오데리히 폰 아켄부르크의 이야기를 따라가 보세요. 그는 15년 전, 과거 동지였던 울리히 폰 그레벨과 함께 고대 유물 조각, 아론의 막대를 우연히 마주친 순간 시작된 사건들로 인해 다시 전장의 부름을 받습니다. 말콤이라는 젊은 수도사가 테오데리히의 문간에 나타나 그 막대에는 필멸자에게 허락되지 않은 힘이 담겨 있다며, 울리히가 나머지 조각을 찾아내 막대를 완성하는 데 혈안이 되어 있다고 말합니다. 막대가 완성된다면 이 세계에 이루 말할 수 없는 악과 고난이 찾아올 게 분명합니다.\n테오데리히는 성물의 나머지 조각을 찾아내어 성물이 울리히의 손에 들어가는 걸 막기 위한 모험을 시작하며, 유럽과 중동 전역을 누비게 됩니다. 그 과정에서 그는 독일 기사단의 경험 많고 연로한 라인하르트 폰 크렘튼부터 야심 찬 어린 용병 그림힐트 아이도트르와 그녀의 까마귀 중대를 비롯한 수많은 전사들을 만납니다. 이들은 각기 나름의 이유로 그의 대의에 합류하지만, 궁극적으로는 서로 긴밀한 결속을 맺어 다가오는 역경과 고난을 극복해 냅니다.\n 든든한 검사부터 빠른 기병에 이르기까지, 광범위한 유닛을 활용한 분대 기반 RTS\n 영웅 분대와 보조 분대를 선택하여 각기 다른 커스텀 영상과 음성 일지, 다양한 난이도의 개성 넘치는 15개 싱글플레이어 임무를 경험하세요.\n 5종 이상의 영웅 분대의 레벨을 높이면서 3가지 기술 트리에서 각기 다양한 고유 지속 스킬 및 사용 스킬을 선택해 보세요. \n 캠페인 전체에 걸쳐 각기 고유한 능력치와 특수 스킬 옵션을 지닌 광범위한 무기 및 방어구를 획득하여 장착하세요.\n 영웅 스킬과 무기/장비를 결합하여 다양한 방식으로 영웅을 성장시켜 보세요.\n 친구들과 함께 플레이어 3인으로 구성되는 \"최후의 생존자\" 협동 모드에서 끝없이 밀려드는 적을 상대하고 경험치를 얻어 기사들의 레벨을 높이고 새로운 스킬과 장식을 잠금 해제하세요.\n 1대1 및 2대2 전투를 지원하는 다수의 PvP 게임 모드를 플레이하며 외형의 변화를 경험하고 등급전에서 특별 보상을 받으세요.",
+   "cats": [
+    "싱글 플레이어",
+    "멀티플레이어",
+    "PvP",
+    "온라인 PvP",
+    "협동",
+    "온라인 협동",
+    "Steam 도전 과제",
+    "컨트롤러 완벽 지원",
+    "Steam Cloud",
+    "가족 공유"
+   ],
+   "genres": [
+    "RPG",
+    "전략"
+   ],
+   "price": 27000,
+   "finalPrice": 6750,
+   "discount": 75,
+   "release": "2022-10-19",
+   "header": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/959860/header.jpg",
+   "ko": "none",
+   "publisher": "THQ Nordic",
+   "major": false,
+   "reviews": 213
+  }
+ },
+ {
+  "appid": 3805420,
+  "name": "A Few Quick Matches",
+  "url": "https://store.steampowered.com/app/3805420/",
+  "found": "2026-12-16",
+  "tried": "2026-12-16",
+  "why": "정리 대기",
+  "info": {
+   "short": "A FEW QUICK MATCHES is a fast-paced, 1-4 player platform fighter that lets you bring old-school stick battles to life! play with your friends locally, or challenge players online in this flash-inspired spectacle!",
+   "text": "A fast-paced, easy to play, tiny platform fighter for 1-4 players , built to honor the era where stick fights ruled the internet!  STYLE ON EVERYONE!  We wanted A FEW QUICK MATCHES to feel like an old-school stick fight, which means flashy animations and impactful moments! To attain this feel, we made it so that most successful hits can be cancelled into air dashes, meaning your follow-up routes are nearly infinite. Deep-diving into this combo system is incredibly rewarding, and landing a well-executed chain of attacks feels uniquely satisfying. While this mechanic is not necessary to enjoy your battles, those who choose to embrace it will push the game to its limits! \n FIGHT ANYONE! We designed our game with online play in mind. A FEW QUICK MATCHES harnesses the amazing magic of ROLLBACK NETCODE to ensure smooth, lag-free battles across the internet. Host lobbies to challenge your friends, or hop into quickplay to match up with any player in your region.",
+   "cats": [
+    "싱글 플레이어",
+    "멀티플레이어",
+    "PvP",
+    "온라인 PvP",
+    "스크린 공유 및 분할 PvP",
+    "협동",
+    "스크린 공유 및 분할 협동",
+    "공유 및 분할 화면",
+    "컨트롤러 완벽 지원",
+    "음량 개별 조절",
+    "키보드 전용 옵션",
+    "퀵타임 이벤트 없이 플레이 가능",
+    "스테레오 사운드",
+    "Remote Play Together",
+    "가족 공유"
+   ],
+   "genres": [
+    "액션",
+    "캐주얼",
+    "인디"
+   ],
+   "price": 7800,
+   "finalPrice": 5540,
+   "discount": 29,
+   "release": "2025-08-05",
+   "header": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3805420/e9539da940a8ded032a35d95950d2f82c547a806/header.jpg",
+   "ko": "none",
+   "publisher": "Studio Bidou",
+   "major": false,
+   "reviews": 2523
+  }
+ },
+ {
+  "appid": 5043380,
+  "name": "Warlords of Archaios Online",
+  "url": "https://store.steampowered.com/app/5043380/",
+  "found": "2026-12-16",
+  "tried": "2026-12-16",
+  "why": "정리 대기",
+  "info": {
+   "short": "픽셀 아트 판타지 RTS에서 왕국, 오크, 언데드, 엘프를 지휘하세요. 기지를 건설하고 자원을 모으며 군주를 육성하고 장비를 갖춰 야영지를 정복하세요. 무작위 지도에서 낮과 밤, 변화하는 날씨와 자연재해에 맞서 혼자 또는 온라인으로 싸우세요.",
+   "text": "진영을 선택하세요 왕국, 오크, 언데드, 엘프 중에서 선택하세요. 진영마다 고유한 유닛, 군주, 건물, 기술과 신의 권능이 있습니다. 기지를 건설하고 건물에 병력을 주둔시키며 업그레이드를 연구하세요. 금, 목재, 식량과 신의 은총을 모으세요. 군대를 구성하세요 전사, 영웅, 비행 유닛, 드래곤과 마법사를 훈련하고 투석기를 생산하세요. 도적을 물리쳐 보물과 아이템, 전략적 요충지를 확보하세요. 타일 기반 이동을 활용해 적의 길을 막거나 포위할 수 있습니다. 진영별 음악과 함께 모든 유닛 및 거의 모든 건물에 음성이 제공됩니다. 경기 리플레이를 저장하고 공유하세요. 전설적인 군주를 육성하세요 레벨이 오를 때 능력을 선택하고 도적에게서 얻은 전리품으로 군주를 무장시키세요. 기지의 상점이나 지도 중앙의 떠돌이 상인에게서 아이템을 사고팔 수 있습니다. 변화하는 세계 전장의 안개에 덮인 무작위 지도를 탐험하며 낮과 밤의 변화를 경험하세요. 환경에 따라 비, 모래폭풍, 오로라가 나타나고 거대한 회오리바람, 산불, 파괴적인 유성 같은 자연재해가 발생합니다. 혼자 또는 온라인으로 싸우세요 컴퓨터 상대와 대결하거나 친구와 협력 또는 경쟁하고, 실력이 비슷한 플레이어와 순위전을 벌이세요. 동기화가 어긋난 뒤에도 경기에 다시 참가할 수 있습니다. 오랜 공백 후에는 실력 평점이 조정됩니다. 문자·음성 채팅, 신호와 도발로 소통하고, 필요하면 끄거나 음소거하세요. Archaios를 테이블 위로 Warlords of Archaios는 무료 미니어처 테이블탑 전쟁 게임이기도 합니다. 공식 웹사이트에서 모든 미니어처 모델 파일과 규칙을 무료로 다운로드하세요. 군대를 출력하고 미니어처를 도색해 Archaios를 게임 테이블로 옮겨 보세요.",
+   "cats": [
+    "싱글 플레이어",
+    "멀티플레이어",
+    "PvP",
+    "온라인 PvP",
+    "LAN PvP",
+    "협동",
+    "온라인 협동",
+    "LAN 협동",
+    "Steam 도전 과제",
+    "Steam Cloud",
+    "가족 공유"
+   ],
+   "genres": [
+    "인디",
+    "전략"
+   ],
+   "price": 20170,
+   "release": "2026-12-14",
+   "header": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5043380/44686eda6ef403593b7d2773a03f530fffb7955a/header.jpg",
+   "ko": "text",
+   "publisher": "Dario Koen",
+   "major": false
+  }
+ },
+ {
+  "appid": 3032020,
+  "name": "Cast & Spell",
+  "url": "https://store.steampowered.com/app/3032020/",
+  "found": "2026-12-16",
+  "tried": "2026-12-16",
+  "why": "정리 대기",
+  "info": {
+   "short": "“Cast & Spell\"은 마법사들이 원소 마법을 사용하여 전투를 벌이는 멀티플레이어 게임입니다. PvP 결투에서 싸우거나 친구들과 팀을 이루어 몬스터를 물리치세요. 다양한 게임 모드에서 다양한 요소를 마스터하고 전투를 즐겨보세요.",
+   "text": "3단계 주문 시전! 각 주문은 주문 유형, 주문 요소, 주문 자체의 3단계로 선택됩니다. 각 원소에는 서로 약점이 있습니다. 강력한 마법사가 되고 싶다면 주문을 현명하게 선택하세요! \n 35개 이상의 독특한 주문! \n 게임 정보 “ Cast & Spell \"은 플레이어가 강력한 마법사가 되어 자연의 원소를 사용하여 상대를 제압하는 장대한 전투를 벌이는 짜릿한 멀티플레이어 게임입니다. 불, 서리, 돌, 번개, 물, 생명의 힘을 조종하여 다양한 주문을 시전하여 적을 제압하고 스릴 넘치는 전투를 펼칠 수 있는 세계로 들어가 보세요. “ Cast & Spell \"에서는 다른 플레이어와 치열한 PvP 결투를 벌이며 전략과 다양한 원소 조합의 숙달을 통해 승리를 쟁취할 수 있습니다. 팀워크를 선호하시나요? 친구들과 힘을 합쳐 다양한 환경에서 괴물 무리와 맞서 싸우는 협동 PvE 모드를 즐겨보세요. 빠르게 진행되는 전투부터 전술적인 생존 도전까지, 모든 종류의 마법사를 위한 모드가 준비되어 있습니다.",
+   "cats": [
+    "멀티플레이어",
+    "PvP",
+    "온라인 PvP",
+    "협동",
+    "온라인 협동",
+    "Steam 도전 과제",
+    "가족 공유"
+   ],
+   "genres": [
+    "액션",
+    "인디",
+    "대규모 멀티플레이어"
+   ],
+   "price": 5600,
+   "release": "2025-06-28",
+   "header": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3032020/header.jpg",
+   "ko": "text",
+   "publisher": "Hosthood Studio",
+   "major": false
+  }
+ },
+ {
+  "appid": 5510860,
+  "name": "Siberian Prison Builder",
+  "url": "https://store.steampowered.com/app/5510860/",
+  "found": "2026-12-16",
+  "tried": "2026-12-16",
+  "why": "정리 대기",
+  "info": {
+   "short": "얼어붙은 타이가에 소련 노동 수용소를 짓고 운영하세요. 감방동을 설계하고 난로를 지피며 죄수들을 먹이세요. 눈보라와 폭동, 화재와 탈출 시도 속에서도 철조망을 지켜야 합니다. 아니면 칼날을 손에 넣고 직접 탈출하세요.",
+   "text": "이곳의 겨울은 끝나지 않습니다. 타이가 한복판의 노동 수용소를 운영하세요. 직접 짓고 직원을 고용해 죄수들을 먹이고 따뜻하게 지내게 해야 합니다. 죄수들을 지나치게 몰아붙이면 반격이 돌아옵니다.\n죄수들은 칼날을 밀수하고 도구를 훔치며 갱단을 만듭니다. 싸움이 구경꾼을 모으고, 구경꾼은 폭동으로 번집니다. 경비원은 곤봉과 소총, 기관단총으로 무장합니다. 수색하고, 사슬로 묶고, 구타하거나 처형하세요. 그 결과가 수용소에 남기는 흔적도 감당해야 합니다.\n첫 번째 적은 추위입니다. 난로에는 장작이 필요하고, 눈보라는 도로를 막고 전력선을 끊어 탐조등까지 꺼뜨립니다. 난로를 지나치게 세게 때면 감방동 전체가 불길에 휩싸일 수 있습니다.\n탈출 모드에서는 죄수 한 명이 되어 플레이합니다. 무기를 훔치고 갱단을 모아 철조망을 넘고 숲으로 달아나세요. 감시탑에 들키기 전에 빠져나와야 합니다. 소장으로 플레이할 때는 원하는 경비원을 직접 조종해 일을 처리할 수도 있습니다.\n감방동, 식당, 작업장을 원하는 크기로 지정하면 내부가 자동으로 채워집니다. 일꾼들이 숲을 벌목하고 벽돌을 나르며 한 장씩 벽을 쌓습니다. 전기와 수도를 연결하고 직원을 고용해 죄수들의 하루 일과를 시간대별로 계획하세요.\n밤에는 감방을 잠그고 감시탑을 지키며 탐조등으로 마당을 비추세요. 무장 경비는 철조망을 넘다 붙잡힌 사람을 사격합니다.\n한 수용소에서 최대 8명이 온라인 멀티플레이를 즐길 수 있습니다. 소장들은 함께 수용소를 운영하고, 탈출범들은 빠져나가려는 죄수를 플레이합니다. 원할 때 언제든 진영을 바꾸세요.\n 선명한 픽셀 아트풍 로우 폴리 3D 그래픽, 낮과 밤의 변화, 쌓이고 흩날리는 눈\n 내부가 자동으로 배치되는 건물 15종: 독방동부터 소각로까지\n 최저 보안부터 사형수까지, 죄수 등급 6종\n 각자 맡은 일이 있는 직원: 경비원, 무장 경비, 요리사, 일꾼, 의사, 청소부, 서기, 소장\n 프로젝트 16개로 구성된 연구 트리\n 서로 영향을 주고받는 욕구, 긴장, 밀수품, 질병, 갱단\n 날씨, 정전, 화재와 함께 호출할 수 있는 소방대와 구급차\n 안내 튜토리얼, Steam 도전 과제, Steam 클라우드 저장",
+   "cats": [
+    "싱글 플레이어",
+    "멀티플레이어",
+    "PvP",
+    "온라인 PvP",
+    "협동",
+    "온라인 협동",
+    "Steam 도전 과제",
+    "컨트롤러 완벽 지원",
+    "Steam 창작마당",
+    "텍스트 크기 조정",
+    "카메라 움직임 조정",
+    "#category_contrast_controls",
+    "음량 개별 조절",
+    "난이도 조정",
+    "퀵타임 이벤트 없이 플레이 가능",
+    "DUALSHOCK 컨트롤러 지원",
+    "DUALSHOCK 컨트롤러 지원",
+    "DualSense 컨트롤러 지원",
+    "DualSense 컨트롤러 지원",
+    "수시 저장",
+    "Steam Input API 지원",
+    "스테레오 사운드",
+    "Steam Cloud",
+    "통계",
+    "Steam 순위표",
+    "가족 공유"
+   ],
+   "genres": [
+    "시뮬레이션"
+   ],
+   "price": 19000,
+   "finalPrice": 17100,
+   "discount": 10,
+   "release": "2026-12-09",
+   "header": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5510860/8c7d44f0cd26a048d8882592266de8f5b1576f13/header.jpg",
+   "ko": "text",
+   "publisher": "Rogue History",
+   "major": false
+  }
+ },
+ {
+  "appid": 1338490,
+  "name": "AFTERBLAST",
+  "url": "https://store.steampowered.com/app/1338490/",
+  "found": "2026-12-16",
+  "tried": "2026-12-16",
+  "why": "정리 대기",
+  "info": {
+   "short": "AFTERBLAST는 도전적인 FPS 로그라이트 액션 게임입니다. 혼자서 또는 협동 모드로 플레이하세요. 무작위로 생성되는 던전을 탐험하며 역동적인 게임 플레이를 경험할 수 있습니다. 강력한 능력과 무기를 얻어 행성을 구할 방법을 찾으세요. 신들에 맞서 몬스터 무리를 물리치세요.",
+   "text": "디스코드에 참여하고 Patreon에서 저희를 후원해 주세요! \n 게임 정보 당신은 창조주로부터 불멸의 축복을 받은 후, 고향 행성을 구하기 위해 악신의 영역으로 순간이동했습니다. 마법의 힘이 담긴 장비를 찾아 여정을 따라 몰려오는 몬스터 무리를 처치하세요. 악의 세력을 무찌르고 진정한 갓 헌터가 될 수 있을까요? 솔로 또는 협동 모든 적을 혼자 또는 협동 모드로 처치하고, 빌드와 전략을 동기화하며, 전리품을 공유해 악신들이 선택을 후회하게 만드세요! 2개의 게임이 하나로 첫 번째 포털은 행성 깊숙이로 안내하며, 마침내 그곳의 신을 찾아 쓰러뜨리게 됩니다. 다른 모드에서는 거대한 오픈 맵에서 전투를 벌이며 적의 침략군이 세계에 도달하지 못하도록 가능한 한 오래 버티세요. 난이도 & 보스 거대한 보스를 처치하세요! 획득한 보스의 영혼은 난이도를 높이고 새로운 적, 도전과제, 무기, 아이템을 해금합니다. 갈고리 마무리 & 무기 체인 훅을 사용해 더 빠르게 이동하고 체력이 낮은 적에게 마무리 일격을 날리며, 각 플레이에서 고유한 능력을 가진 강력한 무기를 찾아보세요. 적의 파괴 가능한 부위를 공격해 전투 중 그들을 약화시키세요. 상자 & 아이템 강력한 마법 상자를 찾아 다양한 업그레이드, 특전, 아이템, 무기를 획득하세요.. 업그레이드 & 동료 여정에서 당신을 돕는 작은 동료들을 구출하세요! 전투 중 모은 크리스탈로 영구적인 업그레이드를 하세요! 개발자 노트: 여러분이 정말 재미있게 즐기시길 바랍니다 💗",
+   "cats": [
+    "싱글 플레이어",
+    "멀티플레이어",
+    "협동",
+    "온라인 협동",
+    "Steam 도전 과제",
+    "컨트롤러 완벽 지원",
+    "Steam Cloud",
+    "Steam 순위표",
+    "가족 공유"
+   ],
+   "genres": [
+    "액션",
+    "인디",
+    "앞서 해보기"
+   ],
+   "price": 16500,
+   "release": "2025-11-26",
+   "header": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1338490/dbd4f76ecdbb095512424baba26806e55f4c769d/header.jpg",
+   "ko": "text",
+   "publisher": "Lumino Games",
+   "major": false,
+   "reviews": 232
+  }
+ },
+ {
+  "appid": 1889930,
+  "name": "Baldur's Gate: Dark Alliance II",
+  "url": "https://store.steampowered.com/app/1889930/",
+  "found": "2026-12-16",
+  "tried": "2026-12-16",
+  "why": "정리 대기",
+  "info": {
+   "short": "An old-school hack-and-slash action RPG awaits! Pick one of five heroes, defeat monstrous enemies with weapons and spells, loot treasure and level up in this classic D&D fantasy adventure.",
+   "text": "Unspeakable evil has returned to the legendary city of Baldur's Gate in this dungeon-crawling, action RPG fantasy classic. A call for adventurers echoes through the embattled land. Cunning warriors and bold magic users are desperately needed to reclaim Baldur's Gate from a dark sorcery that threatens all in its path.\n• Five new heroes with new class feats and abilities\n• Hack your way or cast powerful spells through over 80 perilous levels\n• Hidden areas, secret characters, and hundreds of items to discover, customize, and use\n• Forge unique magical weapons and armor to maximize the damage you inflict in battle\n• Conquer hordes of beasts and armies of Hobgoblins, Ghouls, Golems and dreaded Dragons\n• Compelling single or two-player cooperative modes of play",
+   "cats": [
+    "싱글 플레이어",
+    "멀티플레이어",
+    "협동",
+    "스크린 공유 및 분할 협동",
+    "공유 및 분할 화면",
+    "Steam 도전 과제",
+    "컨트롤러 완벽 지원",
+    "DUALSHOCK 컨트롤러 지원",
+    "DUALSHOCK 컨트롤러 지원",
+    "DualSense 컨트롤러 지원",
+    "DualSense 컨트롤러 지원",
+    "Steam Cloud",
+    "Remote Play Together",
+    "가족 공유"
+   ],
+   "genres": [
+    "액션",
+    "RPG"
+   ],
+   "price": 42000,
+   "release": "2022-07-20",
+   "header": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1889930/header.jpg",
+   "ko": "none",
+   "publisher": "Interplay Entertainment Corp.",
+   "major": false,
+   "reviews": 653
+  }
+ },
+ {
+  "appid": 544550,
+  "name": "Stationeers",
+  "url": "https://store.steampowered.com/app/544550/",
+  "found": "2026-12-16",
+  "tried": "2026-12-16",
+  "why": "정리 대기",
+  "info": {
+   "short": "Stationeers puts you in control of the construction and management of a space station to run by yourself or online with your friends. Complex atmospheric, electrical, manufacturing, agriculture, and gravitational systems require your thought and management at all times!",
+   "text": "Stationeers puts you in control of the construction and management of a space station to run by yourself in single player, or online multiplayer with your friends. Complex atmospheric, electrical, manufacturing, medical, agriculture, and gravitational systems require your thought and management at all times! Stationeers is designed for hardcore players who want a game that is systems oriented. Full utilization and optimization of these complex systems will only come from great knowledge and practice. The game presents a variety of science-based survival problems that you must address. Resource and time pressures will drive your initial designs, but the demands of a thriving station will guide you later.  Features Construction system rewards well-designed architectural, atmospheric, and electrical plans. Atmospherics system for temperature, pressure, combustion, gas mixtures, water, and fire. Physics on dynamic items in the world such as wall fatigue and explosive decompression. Dangerous environments to explore & develop including exotic planets, and asteroid belts. Deformable voxel terrain on worlds and asteroids that enhances mining and exploration. Construct complex factories using machines, conveyors, and computers. Ubiquitous logic system to automate every aspect of your base. Write programs using Integrated circuits & assembly code to automate your systems. Farm livestock and grow plants as a integral part of the station’s ecosystem. Many aspects of the game offer full ",
+   "cats": [
+    "싱글 플레이어",
+    "멀티플레이어",
+    "협동",
+    "온라인 협동",
+    "LAN 협동",
+    "Steam 도전 과제",
+    "Steam 창작마당",
+    "컨트롤러 일부 지원",
+    "Steam Cloud",
+    "통계",
+    "가족 공유"
+   ],
+   "genres": [
+    "액션",
+    "인디",
+    "시뮬레이션",
+    "앞서 해보기"
+   ],
+   "price": 37500,
+   "finalPrice": 28120,
+   "discount": 25,
+   "release": "2017-12-12",
+   "header": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/544550/header.jpg",
+   "ko": "text",
+   "publisher": "RocketWerkz",
+   "major": false,
+   "reviews": 8750
+  }
+ },
+ {
+  "appid": 1937230,
+  "name": "《Shatter》 섀터: 리마스터 디럭스",
+  "url": "https://store.steampowered.com/app/1937230/",
+  "found": "2026-12-16",
+  "tried": "2026-12-16",
+  "why": "정리 대기",
+  "info": {
+   "short": "장르를 다시 정의하고, 수상 경력에 빛나는 고전 게임을 다시 체험하세요. 게임 《Shatter》가 현대적 UI와 다양한 비주얼 개선과 함께 120fps에서 실행되는 놀라운 4K 해상도로 돌아옵니다. 5.1 서라운드 사운드로 리믹스와 리마스터된, 호평을 받은 오리지널 사운드트랙을 다시 경험하세요.",
+   "text": "장르를 다시 정의하고, 수상 경력에 빛나는 고전 게임을 다시 체험하세요. 게임 《Shatter》가 현대적 UI와 다양한 비주얼 개선과 함께 120fps에서 실행되는 놀라운 4K 해상도로 돌아옵니다.\n5.1 서라운드 사운드로 리믹스와 리마스터된, 호평을 받은 오리지널 사운드트랙을 다시 경험하세요. 《Shatter》 섀터: 리마스터 디럭스는 벽돌 깨기 액션을 여러분께 다시 선사합니다. 개성 넘치는 10개의 세계를 여행하고 10개의 독특한 보스와 싸우세요. 놀라운 물리 효과, 파워업 및 스페셜 공격으로 가득합니다. 혁신적인 \"흡수 후 날리기\" 시스템으로 필드를 장악하고, 게임을 유리하게 이끌어 궁극의 능력인 조각 폭풍을 충전하세요.\n 특징: 개성 넘치는 10개의 세계에서 표현되는 활기찬 3D 스타일.\n 공격을 조준할 때 더 많은 통제력을 가져오는 \"흡수 후 날리기\" 시스템.\n 진행하면서 새로운 도전을 제시하는 71개의 강렬한 레벨.\n 벽돌 깨기 스킬을 극한으로 끌고 갈 10가지의 놀라운 보스 배틀.\n 5개의 게임 모드 포함:\n 스토리: 71개의 흥미로운 레벨을 통해 《Shatter》 섀터: 리마스터 디럭스 경험 전체를 탐색하세요.\n 무한: 최고 점수를 향해 가능한 한 오래 살아남으세요.\n 보스 러시: 궁극의 챌린지에서 10명의 보스 모두를 순서대로 상대하세요.\n 타임 어택: 제한된 시간 동안 가장 높은 점수를 획득하세요.\n 로컬 협동: 최고 점수를 향해 친구와 함께 즐기기도 하고 경쟁도 해보세요.\n 글로벌 순위표가 제공되어 내 최고 점수를 전 세계 최고의 벽돌 깨기 플레이어들의 기록과 함께 확인할 수 있습니다.\n 일렉트로부터 글램 락까지 다양한 장르를 적절하게 믹스하고, 높은 평가를 받은 오리지널 사운드트랙은 고전 비디오 게임에서 영감을 받았으며 현대에 맞게 재창조되었습니다.",
+   "cats": [
+    "싱글 플레이어",
+    "멀티플레이어",
+    "협동",
+    "스크린 공유 및 분할 협동",
+    "공유 및 분할 화면",
+    "Steam 도전 과제",
+    "컨트롤러 완벽 지원",
+    "DUALSHOCK 컨트롤러 지원",
+    "DUALSHOCK 컨트롤러 지원",
+    "DualSense 컨트롤러 지원",
+    "DualSense 컨트롤러 지원",
+    "Steam Cloud",
+    "Steam 순위표",
+    "Remote Play Together",
+    "가족 공유"
+   ],
+   "genres": [
+    "캐주얼"
+   ],
+   "price": 10500,
+   "finalPrice": 1050,
+   "discount": 90,
+   "release": "2022-11-01",
+   "header": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1937230/header.jpg",
+   "ko": "text",
+   "publisher": "PikPok",
+   "major": false
+  }
+ },
+ {
+  "appid": 3317170,
+  "name": "Neon Knives",
+  "url": "https://store.steampowered.com/app/3317170/",
+  "found": "2026-12-16",
+  "tried": "2026-12-16",
+  "why": "정리 대기",
+  "info": {
+   "short": "Two of you do not belong. Neon Knives is an award-winning couch multiplayer game of stealth and deception. Blend into the crowd, hunt down your opponent, and take them out—all while being hunted yourself. Trust no one.",
+   "text": "TWO OF YOU DO NOT BELONG Blend into the crowd, act natural, and hunt down the other player in Neon Knives , an award-winning same-screen couch multiplayer game where you’re both the hunter and the hunted. BATTLEGROUNDS BUILT FOR STEALTH AND TRICKERY Every level offers unique ways to outwit your rival. Sneak unseen between trees, turn tumbleweeds into a distraction, or vanish behind a massive snail just going about its day. CHOOSE YOUR PLAY STYLE Sneak through the crowd, bait your mark, attack anything that moves, or take a peek at your buddy’s controls. Each style has its own way to leave chaos and suspicion in your wake. TWO PLAYERS, ONE CONTROLLER Team up to take each other out, as you and your buddy share a single controller or keyboard. Also supports two separate controllers.",
+   "cats": [
+    "멀티플레이어",
+    "PvP",
+    "스크린 공유 및 분할 PvP",
+    "협동",
+    "스크린 공유 및 분할 협동",
+    "공유 및 분할 화면",
+    "Steam 도전 과제",
+    "컨트롤러 완벽 지원",
+    "DUALSHOCK 컨트롤러 지원",
+    "DUALSHOCK 컨트롤러 지원",
+    "DualSense 컨트롤러 지원",
+    "DualSense 컨트롤러 지원",
+    "Remote Play Together",
+    "가족 공유"
+   ],
+   "genres": [
+    "액션",
+    "캐주얼",
+    "인디"
+   ],
+   "price": 11000,
+   "finalPrice": 2200,
+   "discount": 80,
+   "release": "2025-02-03",
+   "header": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3317170/header.jpg",
+   "ko": "none",
+   "publisher": "Cookiecrayon",
+   "major": false
+  }
+ },
+ {
+  "appid": 2109370,
+  "name": "The Great War: Western Front™",
+  "url": "https://store.steampowered.com/app/2109370/",
+  "found": "2026-12-16",
+  "tried": "2026-12-16",
+  "why": "정리 대기",
+  "info": {
+   "short": "그레잇 워: 웨스턴 프론트는 제1차 세계 대전을 배경으로 한 최고의 전략 게임입니다. 1914년부터 1919년까지 그 유명한 서부 전선을 책임지며, 실시간 전략 경험과 함께 역사를 뒤바꾸는 주인공이 되어 보세요. 진영을 선택하고 병력을 지휘하여 승리를 쟁취하세요.",
+   "text": "빅토리 에디션 \n빅토리 에디션 구성:\n그레잇 워: 웨스턴 프론트 정식 버전 게임 다운로드\n디지털 필드 가이드 (디지털 다운로드)\nFrank Klepacki의 31개 트랙이 수록된 오리지널 사운드트랙 (디지털 다운로드)\n벽지 5개 (디지털 다운로드) \n 게임 정보 그레잇 워: 웨스턴 프론트는 Command & Conquer™ Remastered & Star Wars™: Empire at War를 제작한 Petroglyph에서 내놓은 완전한 제1차 세계 대전 전략 게임입니다. 1914년부터 1919년까지 서부 전선을 중심으로 실시간 전략 경험과 함께 역사를 뒤바꾸는 주인공이 되어 보세요.\n진영을 선택하고 병력을 지휘하여 승리를 쟁취하세요. 참혹한 현장이 실시간으로 펼쳐지는 전투에서 군대를 이끌고 턴 기반 전략 게임플레이인 만큼 신중한 선택이 결과를 좌우합니다. 참호를 정교하게 만들고, 독가스와 탱크 같은 새로운 기술을 연구하고, 승패를 좌지우지하는 중요한 결정을 내리세요. 지휘관이 되어 역사를 재현하거나, 역사를 새로 써 보세요. 두 가지 역할의 지휘관 작전 지휘관과 야전 지휘관의 두 가지 역할을 동시에 수행해 차원이 다른 수준의 전략전을 경험해 보세요.\n작전 지휘관으로서 병력을 배치하고, 기술 연구는 물론, 서부 전선에서 자원을 어떻게 분배할지 등 한 끗 차이로 승리가 결정되는 턴 기반의 대규모 전략을 즐겨 보세요. 여기서 끝이 아닙니다. 야전 지휘관이 되어 역동적인 실시간 전투에서 부대를 지휘해 적을 격퇴하고, 참호를 짓고, 보병을 돌격시켜 공격해보세요. 자유롭게 전투를 지휘하며 역사를 만들어 갈 수 있습니다. 살아 숨 쉬는 세계 서부 전선을 밀어붙이는 동안에도 과거에 벌어진 전투로 생긴 흉터와 참상이 여전히 서려 있는 전장을 다시 마주하게 될 겁니다. 여러분이 터뜨린 폭탄으로 거대한 분화구가 생기고 울창했던 대지가 수렁으로 변할 겁니다. \n적을 향해 조금씩 전진하며, 지형을 기반으로 복귀했을 때도 남아있을 법한 복잡한 참호망을 구축하세요. 몇 달 이상이 걸리는 전투에서 날씨 변화도 중요한 역할을 합니다. 눈과 비 같이 계절에 따라 날씨가 변하게 되고, 결국 포격 성능과 부대 이동 등에 영향을 주게 됩니다. 승리를 확보하려면, 여러 요인을 고려해 전략을 신중하게 세워야 합니다. 역사적 고증 제1차 세계 대전의 엄숙함과 치열했던 상황을 그대로 담은 역사 전략 게임을 즐겨 보세요. 런던의 제국 전쟁 박물관과 협력해 전문 지식을 토대로 역사적으로 중대했던 순간을 생생하게 그려냈습니다.\n당시의 사실적인 보병과 무기, 포, 탱크 등을 선택해 제1차 세계 대전의 지휘관으로서 전술을 신중하게 구사하고 서부 전선에 병력을 배치하세요. 직접 선택하는 진영 협상국 또는 동맹국 중 한쪽으로 플레이해 전술적, 전략적 결정을 내려 전투뿐만 아니라 중대한 전쟁에서 승리하세요. 두 진영 모두 고유의 능력과 게임 플레이 스타일이 있으니 직접 플레이해 보세요. 제한 없는 다회차 플레이 크고 작은 결정들로 인해 전쟁의 결과가 바뀌기 때문에 모든 게임 플레이가 똑같이 흘",
+   "cats": [
+    "싱글 플레이어",
+    "멀티플레이어",
+    "PvP",
+    "온라인 PvP",
+    "Steam 도전 과제",
+    "Steam 트레이딩 카드",
+    "Steam 창작마당",
+    "Steam Cloud",
+    "가족 공유"
+   ],
+   "genres": [
+    "전략"
+   ],
+   "price": 37500,
+   "finalPrice": 5620,
+   "discount": 85,
+   "release": "2023-03-30",
+   "header": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2109370/header.jpg",
+   "ko": "none",
+   "publisher": "Frontier Foundry",
+   "major": false,
+   "reviews": 2777
+  }
+ },
+ {
+  "appid": 1604240,
+  "name": "Sumotori Dreams Classic",
+  "url": "https://store.steampowered.com/app/1604240/",
+  "found": "2026-12-16",
+  "tried": "2026-12-16",
+  "why": "정리 대기",
+  "info": {
+   "short": "Heavy headed blocky guys sumo wrestle and tumble around.",
+   "text": "Sumotori Dreams Classic is an old, popular, joke sumo wrestling game, which has come to Steam.\nControl your unstable caracters, which have their own mind, try to push over your opponent, the first one falling or leaving the circle will lose.\nPlay against a friend sharing keyboard and screen or play against AI. Add up to 4 characters and watch them keep falling over and breaking objects even after the match has ended.",
+   "cats": [
+    "싱글 플레이어",
+    "멀티플레이어",
+    "PvP",
+    "스크린 공유 및 분할 PvP",
+    "공유 및 분할 화면",
+    "Remote Play Together",
+    "가족 공유"
+   ],
+   "genres": [
+    "스포츠"
+   ],
+   "price": 5500,
+   "release": "2021-05-03",
+   "header": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1604240/header.jpg",
+   "ko": "none",
+   "publisher": "Gravitysensation",
+   "major": false,
+   "reviews": 274
   }
  }
 ]
