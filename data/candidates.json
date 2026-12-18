@@ -136,7 +136,7 @@
   "name": "월드 리그 베이스볼",
   "url": "https://store.steampowered.com/app/2322520/",
   "found": "2026-10-31",
-  "tried": "2026-12-12",
+  "tried": "2026-12-19",
   "why": "출시 전 또는 가격 없음",
   "info": {
    "short": "박진감 넘치는 야구 경기를 캐주얼한 그래픽으로 즐겨보세요! 간단한 조작만으로 누구나 쉽게 야구의 묘미를 느낄 수 있습니다.",
@@ -239,7 +239,7 @@
   "name": "Injustice™ 3",
   "url": "https://store.steampowered.com/app/4266320/",
   "found": "2026-12-12",
-  "tried": "2026-12-12",
+  "tried": "2026-12-19",
   "why": "출시 전 또는 가격 없음",
   "info": {
    "short": "슈퍼맨이 세상을 더 꽉 쥐어오자, 배트맨은 최후의 수단으로 히어로와 빌런들을 모읍니다. 그의 계획은 이들을 통해 전 동료들에게 실수를 만회할 기회를 주고, 그들이 세계정부에 맞서 싸우게 하기 위합니다.",
@@ -279,7 +279,7 @@
   "name": "Lords of the Fallen II",
   "url": "https://store.steampowered.com/app/4767480/",
   "found": "2026-12-12",
-  "tried": "2026-12-12",
+  "tried": "2026-12-19",
   "why": "출시 전 또는 가격 없음",
   "info": {
    "short": "Lords of the Fallen II는 잔혹한 소울라이크 전투와 근간부터 분열된 세계가 만나는 다크 판타지 액션 RPG입니다. 산산조각 난 왕국을 가로지르는 장대한 모험 속에서 어둠과 맞서 싸우세요. 하나의 세계. 두 개의 영역. 자비 따윈 기대하지 마세요.",
@@ -379,6 +379,417 @@
    "ko": "text",
    "publisher": "Focus Entertainment",
    "major": false
+  }
+ },
+ {
+  "appid": 5558940,
+  "name": "Blood Rails",
+  "url": "https://store.steampowered.com/app/5558940/",
+  "found": "2026-12-19",
+  "tried": "2026-12-19",
+  "why": "정리 대기",
+  "info": {
+   "short": "장갑 열차, 죽은 대륙을 가로지르는 직선 철로, 그리고 결코 추격을 멈추지 않는 죽은 자들의 무리. 열차를 요새로 바꾸고, 버려진 마을을 뒤지며, 다음 1킬로미터가 위험을 감수할 가치가 있는지 결정하세요.",
+   "text": "세상은 끝났다. 하지만 철로는 끝나지 않았다. Blood Rails는 직접 장갑을 두르고, 수리하고, 집으로 바꿔 나가는 열차를 무대로 한 1인칭 생존 게임으로, 혼자서도, 최대 5인 협동으로도 즐길 수 있습니다. 앞에는 숲과 평원, 사막과 잊힌 마을을 가로지르며 끝없이 뻗은 직선 철로가 있습니다. 뒤에서는 죽은 자들이 달리고, 뛰어오르고, 객차에 매달립니다. 멈추면 대가를 치릅니다. 계속 나아가도 마찬가지입니다. 열차가 곧 집이다 기관차의 레버를 잡고 속도를 조절하며 연료 한 방울까지 아껴 쓰세요. 역에 도착할 때마다 새 객차를 사서 그 위에 하나씩 지어 올리세요. 바리케이드, 벽과 문, 침실, 작업장, 발전기, 조명과 탐조등까지. 평판차에 중기관총을 설치하고, 이 대륙에서 유일하게 움직이는 요새를 만드세요. 관성과 브레이크, 실제로 작동하는 계기판을 갖춘 운전실 레버로 열차를 직접 운전 달리는 객차 위를 걷고, 건설하고, 싸우기 열차 확장: 객차가 늘어날수록 살아갈 공간도, 지켜낼 공간도 넓어집니다 1킬로미터마다 대가가 따른다 더 멀리 갈수록 더 좋고 희귀한 자원을 얻지만, 연료가 줄어들고 열차는 더 큰 위험에 노출됩니다. 버려진 마을에 열차를 세우고 내려서 집집마다, 서랍 하나하나까지 뒤져 식량과 약, 탄약과 부품을 찾으세요. 하지만 잊지 마세요. 총성, 돌아가는 엔진, 철로에서 치워 내는 장애물, 그 모든 것이 소리를 내고, 소리는 죽은 자들을 불러들입니다. 죽은 자들은 포기하지 않는다 죽은 자들은 여러 모습으로 찾아오며, 저마다 다른 대응이 필요합니다. 배회자 : 무리 지어 떠돌며 작은 소리에도 몰려든다 질주자 : 열차를 쫓아와 뛰어올라 객차에 매달린다 등반자 : 객차 옆면을 타고 지붕까지 기어오른다. 어둠을 좋아한다 거한 : 육중한 몸으로 바리케이드를 부순다 포복자 : 집 안에 숨어 기다린다 권총, 볼트액션 소총, 산탄총, 마체테로 맞서세요. 총성이 너무 많은 적을 불러올 것 같다면 조용한 근접전을 택하세요. 건너야 할 죽은 대륙 철로는 울창한 숲, 무리가 지평선 위로 모습을 드러내는 탁 트인 평원, 그리고 모래폭풍이 휩쓰는 사막을 가로지릅니다. 그 길 위에서 성벽으로 둘러싸인 안전 지대만이 빛과 음악, 거래가 남아 있는 유일한 곳입니다. 전리품을 팔고, 리벳으로 값을 치르고, 열차를 수리하고, 다음 객차를 손에 넣으세요. 먼 역일수록 더 풍요롭고, 그곳에 닿기 위한 대가도 커집니다. 밤은 죽은 자들의 것 어둠이 내리면 죽은 자들은 더 많이 나타나고 시야는 좁아집니다. 열차의 불빛은 방어 수단이 되고, 손전등은 미끼가 되며, 다음 1킬로미터는 그 어느 때보다 멀게 느껴집니다.",
+   "cats": [
+    "싱글 플레이어",
+    "멀티플레이어",
+    "협동",
+    "온라인 협동",
+    "Steam 도전 과제",
+    "텍스트 크기 조정",
+    "음량 개별 조절",
+    "#category_playable_at_your_own_pace",
+    "퀵타임 이벤트 없이 플레이 가능",
+    "DUALSHOCK 컨트롤러 지원",
+    "DUALSHOCK 컨트롤러 지원",
+    "DualSense 컨트롤러 지원",
+    "DualSense 컨트롤러 지원",
+    "수시 저장",
+    "스테레오 사운드",
+    "자막 옵션",
+    "컨트롤러 일부 지원",
+    "Steam Cloud",
+    "통계",
+    "가족 공유"
+   ],
+   "genres": [
+    "액션",
+    "어드벤처",
+    "인디",
+    "전략",
+    "앞서 해보기"
+   ],
+   "price": 14500,
+   "finalPrice": 11600,
+   "discount": 20,
+   "release": "2026-12-17",
+   "header": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5558940/eadb5a303de0391483e67186406936e4e3b7abc8/header.jpg",
+   "ko": "text",
+   "publisher": "PlayerNexus",
+   "major": false
+  }
+ },
+ {
+  "appid": 4134940,
+  "name": "The New Year's School",
+  "url": "https://store.steampowered.com/app/4134940/",
+  "found": "2026-12-19",
+  "tried": "2026-12-19",
+  "why": "정리 대기",
+  "info": {
+   "short": "세계 최초의 협동 생존 퀴즈! 픽셀 아트로 구현된 이 공포 JRPG에서 도전적인 질문들에 맞서고 친구들과 함께 7가지 지식 영역을 생존하세요!",
+   "text": "《THE NEW YEAR'S SCHOOL》의 서바이벌 퀴즈를 경험해 보세요! 세계 최초의 협동 서바이벌 퀴즈 게임. 7개 과목, 700개 이상의 문제 에 도전하고 초자연적인 학교에서 새해를 맞이하며 살아남으세요. 시간은 제한되어 있습니다.\n여러분의 답이 중요합니다.\n그리고 모든 선택은 팀을 생존에 한 걸음 더 가까이 이끌거나… 파멸로 몰아넣습니다. 최대 4명이 온라인으로 함께 플레이 하며 다음 과목의 예측 불가능한 문제에 도전하세요: 지리 • 생물 • 역사 • 수학 • 화학 • 체육 • 일반 상식 게임 모드 \n1~4명 이 함께 플레이할 수 있습니다. 캐릭터를 선택하고 친구들과 협력하며 각 캐릭터의 고유 능력 을 활용해 마지막 교실까지 도달하세요! 하지만 살아남기 위해서는 정답을 아는 것만으로는 부족합니다. ⏱️ 시간과의 싸움 — 모든 문제에는 제한 시간이 있습니다. 시간이 끝나면 팀 전체가 탈락합니다 . ❌ 오답 — 틀렸나요? 당신의 캐릭터가 탈락합니다. 최소 한 명의 플레이어가 살아 있는 한 게임은 계속됩니다. 👻 유령 — 여러분이 문제를 푸는 동안 유령이 학교 안에서 플레이어들을 추격합니다. 유령에게 잡히면 끝입니다. 빠르게 생각하세요. 협력하세요. 그리고 시험에서 살아남으세요. \n2~4명 이 플레이할 수 있으며, 여기서는 모두가 경쟁자입니다! 누가 가장 똑똑하고… 가장 빠를까요? 친구들과 경쟁하며 가장 짧은 시간 안에 가장 많은 문제를 맞힌 사람 이 누구인지 증명하세요. 마지막에 정상에 오를 수 있는 플레이어는 단 한 명뿐입니다. \n모든 게임을 새로운 지식으로 바꿔 보세요. 협동 모드와 대전 모드 에서 맞힌 문제들은 복습할 수 있도록 저장되어 다시 연습할 수 있습니다. 실력을 향상시키고 각 과목을 마스터하여 글로벌 리더보드 에 도전하세요. 전 세계 플레이어들과 누가 가장 짧은 시간 안에 가장 많은 문제를 맞힐 수 있는지 경쟁해 보세요. 응원해 주셔서 감사합니다! **《The New Year's School》**은 MonkiFlip Studios 의 첫 번째 게임이며, 여러분의 응원은 이 세계를 계속 확장해 나가는 데 큰 힘이 됩니다.\n 여러분의 의견을 들려주세요.\n친구들을 초대하세요.\n 우리와 함께 The New Year's School의 세계를 만들어 가세요!",
+   "cats": [
+    "싱글 플레이어",
+    "멀티플레이어",
+    "PvP",
+    "온라인 PvP",
+    "협동",
+    "온라인 협동",
+    "Steam 도전 과제",
+    "색상 대체",
+    "스테레오 사운드",
+    "서라운드 사운드",
+    "Steam Cloud",
+    "가족 공유"
+   ],
+   "genres": [
+    "캐주얼",
+    "인디",
+    "전략",
+    "앞서 해보기"
+   ],
+   "price": 9800,
+   "finalPrice": 5880,
+   "discount": 40,
+   "release": "2026-12-17",
+   "header": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4134940/5467e8255933672d9d315b3051fbb2326c47807a/header.jpg",
+   "ko": "text",
+   "publisher": "MonkiFlip Studios",
+   "major": false
+  }
+ },
+ {
+  "appid": 2104750,
+  "name": "아케이드 파티",
+  "url": "https://store.steampowered.com/app/2104750/",
+  "found": "2026-12-19",
+  "tried": "2026-12-19",
+  "why": "정리 대기",
+  "info": {
+   "short": "아케이드 게임의 세상으로 모험을 떠날 시간입니다! 정체불명의 게임 콘솔이 여러분의 사랑하는 스트리머를 납치하였습니다. 친구들과 파티를 맺으세요. 당신의 게임 실력을 총동원하여 길을 가로막고 있는 여러가지 게임들을 클리어하세요.",
+   "text": "업데이트 로드맵 \n 멀티 플레이 기능에 대한 중요 공지 로컬 멀티플레이 플레이어 한 명은 키보드로 참가 할 수 있지만, 추가 플레이어가 참가하기 위해서는 게임패드가 반드시 필요 합니다. \n 게임 정보 'Arcade Party'는 온라인 또는 로컬 플레이로 최대 4명의 친구들과 수 많은 미니 게임을 함께 즐길 수 있는 협동 파티 게임(Party-Game)입니다. 납치당한 친구들을 구하기 위해 강력한 적들을 상대해라! \n미니게임을 클리어 해 당신의 앞을 막아서는 아케이드 머신들을 무찌르세요. 머신들마다 다양한 능력을 가지고 있으니 주의하셔야 합니다! 레이싱, 퍼즐, 액션 등 다양한 장르의 미니게임이 24종 이상! \n고전 명작 아케이드에서 영감을 받은 다양한 미니게임을 즐겨보세요! 여러분의 순발력, 기억력, 전략과 컨트롤을 총동원하셔야 합니다!\n(미니게임 수는 앞서해보기 기준이며, 정식판에는 더 많은 미니게임이 추가됩니다) 친구들과 모여있을 때는 로컬로! 멀리 있을 때는 온라인으로! \n싱글 플레이를 포함해 로컬 멀티플레이, 온라인 멀티플레이 모두를 지원합니다! 어떤 상황에서든 즐겁게 플레이 하실 수 있습니다. 다양한 의상 조합을 통해 당신만의 캐릭터를 만드세요! \n게임을 플레이해서 얻은 코인을 통해 100종 이상의 의상과 악세서리 등 꾸미기 아이템들을 얻을 수 있습니다. 원하는 대로 조합해 이쁜 캐릭터를 만들고 친구들에게 자랑해보세요!",
+   "cats": [
+    "싱글 플레이어",
+    "멀티플레이어",
+    "협동",
+    "온라인 협동",
+    "스크린 공유 및 분할 협동",
+    "공유 및 분할 화면",
+    "Steam 도전 과제",
+    "컨트롤러 완벽 지원",
+    "Steam Cloud",
+    "Remote Play Together",
+    "가족 공유"
+   ],
+   "genres": [
+    "액션",
+    "캐주얼",
+    "인디",
+    "전략",
+    "앞서 해보기"
+   ],
+   "price": 16500,
+   "finalPrice": 8250,
+   "discount": 50,
+   "release": "2023-02-22",
+   "header": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2104750/header.jpg",
+   "ko": "audio",
+   "publisher": "OddOneGames",
+   "major": false
+  }
+ },
+ {
+  "appid": 2951600,
+  "name": "Chefs Arena",
+  "url": "https://store.steampowered.com/app/2951600/",
+  "found": "2026-12-19",
+  "tried": "2026-12-19",
+  "why": "정리 대기",
+  "info": {
+   "short": "Chefs Arena(셰프스 아레나)는 경쟁 중심의 파티 게임으로 친구나 가족, 온라인 플레이어들과 함께 플레이할 수 있습니다. 온갖 요상한 재료로 요리를 만들고, 몬스터와 싸우세요. 상대를 방해해도 좋고, 재료를 훔쳐도 좋습니다. 수단 방법 가리지 말고 끝없는 굶주림에 시달리는 왕께 식사를 대접하세요.",
+   "text": "Chefs Arena(셰프스 아레나) 는 다른 플레이어와 팀을 짜 맛있는 요리를 만들고 왕의 식탁에 내어 점수를 쌓는 협동 게임입니다. 주말에 모여 한 판 하기 딱이죠! 직접 사냥한 재료로 요리를 준비해도  좋고, 요리가 적성에 맞지 않는다면 상대 팀의 음식을 슬쩍해도 됩니다. 다른 팀이 착착 요리하는 모습이 마음에 안 든다고요? 그럼 망치면 되죠. 예를 들면… 버섯 수프에 냅다 당근을 넣어버린다든가? 온라인/오프라인 상관 없이 1대1 혹은 2대2로 플레이할 수 있습니다. 2대2인 경우 게임 내내 계속될 환장의 콤비는 덤이죠. 같이 할 친구가 없다고요? 걱정 마세요, 대신 함께 해줄 봇들이 기다리고 있으니까요!  왕께 요리를 대접해 점수를 쌓고, 그 김에 겸사겸사 상대도 때려 눕히세요. 이 곳에서는 먼저 잡아먹지 않으면 결국 잡아먹힙니다. 상대를 걷어차고, 요리하며 전략을 세워 승리로 나아가세요!  주방의 서커스 각 경기 마다 최대 세 가지의 다른 요리 가 지정되며, 조리법마다 희귀도와 얻을 수 있는 점수가 다릅니다. 상대 팀과 싸우면서 재료를 사냥하고, 트릭 샷을 성공해 관중들의 열광을 이끌어내세요! 훌륭한 셰프에게는 우아한 기교가 필요한 법이죠. 경기장 입장! 던전에서의 저녁 식사, 좋아하시나요? 아니면 만개한 벚꽃 아래 피크닉 ? 뭉게구름 속에서 먹는 점심 은요? 각 경기장에는 저마다의 고유한 구성과 특별한 특징이 있으며, 요리를 더 빠르게 나르거나 상대 팀원들을 단번에 쓸어버릴 수 있는 방법이 존재합니다. 경기장에 들어서면 그 곳에 서식하는 생물들을 주의하세요. 까딱하면 밥 차리다가 밥 되는 수가 있습니다. 단순한 플레이, 그렇지 못한 전략 셰프스 아레나의 기본 조작법은 상당히 단순합니다. 덕분에 가족들이나 친구들과 함께 하기 딱 좋죠. 재료를 던지고 공중에서 낚아챈다거나 하는 고급 기술을 연습하고 구사해 실력을 과시해보세요. 혹은 머리를 굴려 상대 팀의 소중한 재료를 빼앗아 와서 상대를 흔들 수도 있고요. 특징 섬세하게 구현된 경기장 : 각 경기장에는 고유한 특징, 기믹, 특별한 적이나 재료 중 최소 한 가지 이상이 존재 합니다. 가끔은 이 모든 게 담겨 있기도 하고요. 모든 셰프들은 각자의 애착 주방을 갖게 될 거고, 더 많은 주방이 추가될 예정입니다!  더욱 발달한 팀 플레이 방식 : 이 곳에서만 접할 수 있는 깊이 있는 플레이 방식은 플레이어들의 불타는 승부욕을 이끌어냅니다. 상대를 방해하거나 요리를 빼앗고, 덫을 놓으세요. 왕과 그의 관중들 : 왕께서는 오직 최고급 음식만으로 배를 채우기 위해 온 왕국을 여행하고 계십니다. 왕의 신임을 받는 하인은 요리 토너먼트의 사회자로 활동하고 있으며, 심지어는 가짜 관중을 만들어 세워두기까지 했죠. 이 관중들은 셰프의 행동을 보며 야유를 퍼붓기도, 뜨겁게 환호하기도 한답니다. 개판 오 분 전의 주방 : 이 놈의 주방은 도저히 깨끗하게 유지되지를 않습니다! 주변에 죄다 흩뿌려진 재료들이며 화구가 터지는 바람에 새까맣게 타버린 구역, 사방 천지에 나뒹구는 몬스터의 잔해까지… 셰프들이 바",
+   "cats": [
+    "싱글 플레이어",
+    "멀티플레이어",
+    "PvP",
+    "온라인 PvP",
+    "스크린 공유 및 분할 PvP",
+    "협동",
+    "온라인 협동",
+    "스크린 공유 및 분할 협동",
+    "공유 및 분할 화면",
+    "Steam 도전 과제",
+    "컨트롤러 완벽 지원",
+    "게임패드 권장",
+    "Steam Cloud",
+    "Remote Play Together",
+    "가족 공유"
+   ],
+   "genres": [
+    "캐주얼"
+   ],
+   "price": 21000,
+   "finalPrice": 13650,
+   "discount": 35,
+   "release": "2026-10-26",
+   "header": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2951600/a0681f81fa1589a6f22b6873d7972a2df5a9e478/header.jpg",
+   "ko": "text",
+   "publisher": "GatorsBytes",
+   "major": false
+  }
+ },
+ {
+  "appid": 5584180,
+  "name": "Christmas Castle Tidy Up Together",
+  "url": "https://store.steampowered.com/app/5584180/",
+  "found": "2026-12-19",
+  "tried": "2026-12-19",
+  "why": "정리 대기",
+  "info": {
+   "short": "크리스마스를 맞이한 성 안에서 왕국 곳곳에 흩어진 보물들을 정리해 보세요. 동전 바구니를 채우고, 술잔과 보석을 분류하며, 물건을 차곡차곡 정리할 때마다 새로운 능력을 잠금 해제할 수 있습니다. 혼자서 즐기거나 온라인 협동 모드를 통해 최대 3명의 친구와 함께, 원하는 속도로 자유롭게 플레이해 보세요.",
+   "text": "크리스마스 트리에 불이 켜지고, 로파이(lo-fi)풍 크리스마스 음악이 흐르는 가운데, 왕국의 보물 1만여 점이 성 곳곳에 흩어져 있습니다. 계단에 놓인 동전부터 정리하거나, 원하는 진열대부터 차근차근 채워보세요. 모든 보물을 제자리로 돌려놓으세요 금화와 은화를 각각의 바구니에 담아보세요. 동전이 차곡차곡 쌓여가는 모습을 지켜보는 재미가 쏠쏠합니다. 금잔과 은잔은 전용 선반에 올리고, 접시는 차곡차곡 쌓고, 반지와 보석은 분류하며, 검과 방패는 다시 제자리에 걸어두세요. 이 어질러진 공간 어딘가에 왕관도 숨겨져 있습니다. 진열대를 채우고 새로운 능력을 잠금 해제하세요 선반 하나나 동전 바구니 하나를 완전히 채우면 무작위 업그레이드를 획득할 수 있습니다. 접시 5개나 동전 30개를 한꺼번에 옮길 수 있게 되거나, 이동 속도가 빨라지기도 하고, 수집 버튼을 길게 눌러 주변의 동전을 한꺼번에 쓸어 담는 능력을 얻을 수도 있습니다. 협동 모드에서는 팀원 모두가 함께 업그레이드 혜택을 누릴 수 있습니다. 친구들을 초대해 함께 정리하세요 혼자서 정리할 수도 있고, 최대 3명의 Steam 친구를 초대해 함께 보물 창고를 정리할 수도 있습니다. 특정 보물이나 선반을 팀원에게 표시(핑)로 알려주고, 근거리 음성 채팅으로 대화하며, 진행 상황을 저장해 두었다가 나중에 다시 이어서 정리할 수 있습니다. 정리하는 중간중간 친구와 가위바위보를 하거나, 작은 기차에 올라타 크리스마스 트리 주위를 한 바퀴 돌아보는 건 어떨까요?",
+   "cats": [
+    "싱글 플레이어",
+    "멀티플레이어",
+    "협동",
+    "온라인 협동",
+    "Steam 도전 과제",
+    "Steam Cloud",
+    "가족 공유"
+   ],
+   "genres": [
+    "캐주얼",
+    "RPG",
+    "시뮬레이션"
+   ],
+   "price": 5600,
+   "finalPrice": 3920,
+   "discount": 30,
+   "release": "2026-12-14",
+   "header": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5584180/7c652367c1af746fb25131fa7b0d3490e09ae9af/header.jpg",
+   "ko": "text",
+   "publisher": "Phat Phrog Studios",
+   "major": false
+  }
+ },
+ {
+  "appid": 5116420,
+  "name": "Dirty Derby",
+  "url": "https://store.steampowered.com/app/5116420/",
+  "found": "2026-12-19",
+  "tried": "2026-12-19",
+  "why": "정리 대기",
+  "info": {
+   "short": "Dirty Derby는 2~4인이 즐기는 멀티플레이어 파티 게임입니다. 판마다 다르게 출전하는 동물들의 특성을 파악하고, 당신에게 떨어진 의뢰대로 순위를 만들어내세요. 장비를 들고 트랙에 직접 뛰어드세요. 방해되는 사람은 때려눕혀도 좋습니다. 오직 결과만이 남는 이곳에서, 다른 사람을 제치고 능력을 인정받으세요.",
+   "text": "Dirty Derby에 오신 여러분 환영합니다! Dirty Derby에서는 여러분들이 아는것과 다른 특별한 경주가 이루어집니다. 1. 우선 매 라운드마다 무작위 동물들이 출전하게 됩니다. 2. 의뢰를 받아서 처리하세요. 3. 순위를 조작하기 위한 어떠한 방법이든 모두 허용됩니다.  가장 많은 돈을 벌어 다른 플레이어들을 제치고 최고의 브로커가 되보세요. \n1등을 제외한 나머지는 다음 경주에 직접 출전하게 될지도 모릅니다.. 다음은 Dirty Derby에 대한 간단한 정보입니다. 2~4인용 멀티플레이어 게임입니다. 다양한 레이싱 맵이 준비 되어있습니다. 23종 이상의 동물중 랜덤으로 9마리가 등장합니다.",
+   "cats": [
+    "멀티플레이어",
+    "PvP",
+    "온라인 PvP",
+    "협동",
+    "온라인 협동",
+    "Steam 도전 과제",
+    "가족 공유"
+   ],
+   "genres": [
+    "액션",
+    "캐주얼",
+    "인디"
+   ],
+   "price": 6700,
+   "finalPrice": 5360,
+   "discount": 20,
+   "release": "2026-12-17",
+   "header": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5116420/127fc8febfb14f6cd7f7ae0e32e4b644d60d3daa/header.jpg",
+   "ko": "text",
+   "publisher": "Jebi Studio",
+   "major": false
+  }
+ },
+ {
+  "appid": 3621200,
+  "name": "테이블풋볼 대폭주",
+  "url": "https://store.steampowered.com/app/3621200/",
+  "found": "2026-12-19",
+  "tried": "2026-12-19",
+  "why": "정리 대기",
+  "info": {
+   "short": "친구들과 함께 초고속 테이블풋볼 대결을 즐겨보세요! 이 게임은 물리 기반의 멀티 난투 게임으로, 다양하고 재미있는 아이템을 사용해 상대를 제압하고 진정한 테이블풋볼 챔피언이 되어보세요!",
+   "text": "테이블풋볼이 이렇게 재미있었던 적이 있었나! 테이블풋볼 대폭주는 로컬 멀티플레이 파티 게임으로, 다양한 경기장에서 빠른 템포의 테이블풋볼 대전을 펼치고 각종 기능성 아이템을 활용해 승리를 쟁취하며 챔피언에 도전할 수 있습니다! 게임 특징 다양한 강화 아이템으로 매판 예측 불가능한 재미 제공 최대 4인 로컬 멀티플레이 지원 아케이드 모드에서 강력한 상대에게 도전 플레이하며 새로운 캐릭터와 아이템 해금 개성 넘치는 다양한 경기장에서 대결 똑같은 경기는 없다 수십 가지 공과 강화 효과 조합으로 평범한 테이블풋볼 경기를 완전한 혼돈의 파티로 바꿔 보세요. 날아가며 점점 커지는 거대 공, 예측할 수 없는 사각 공, 선수를 불태우는 파이어볼, 폭발하는 폭탄 공, 미끄러운 아이스볼, 거대한 행성 공, 그리고 테이블풋볼의 규칙을 완전히 뒤엎는 코코넛과 게 공까지 등장합니다. 조작 방법 경기의 모든 것을 직접 조작하세요! 테이블풋볼 대폭주는 컨트롤러의 스틱과 트리거를 사용해 이동, 슈팅, 회전을 마음껏 조작하며 승리를 향해 나아갈 수 있습니다! 개발자 소개 테이블풋볼 대폭주는 Nano Knight Studio에서 개발했으며, 친구들과 함께 즐길 수 있는 재미있는 경험을 만드는 데 전념하는 인디 게임 스튜디오입니다.",
+   "cats": [
+    "싱글 플레이어",
+    "멀티플레이어",
+    "PvP",
+    "스크린 공유 및 분할 PvP",
+    "협동",
+    "스크린 공유 및 분할 협동",
+    "공유 및 분할 화면",
+    "Steam 도전 과제",
+    "컨트롤러 완벽 지원",
+    "카메라 움직임 조정",
+    "음량 개별 조절",
+    "게임패드 권장",
+    "키보드 전용 옵션",
+    "퀵타임 이벤트 없이 플레이 가능",
+    "DUALSHOCK 컨트롤러 지원",
+    "DUALSHOCK 컨트롤러 지원",
+    "DualSense 컨트롤러 지원",
+    "DualSense 컨트롤러 지원",
+    "스테레오 사운드",
+    "Remote Play Together",
+    "가족 공유"
+   ],
+   "genres": [
+    "캐주얼",
+    "인디",
+    "스포츠"
+   ],
+   "price": 10500,
+   "finalPrice": 8400,
+   "discount": 20,
+   "release": "2026-07-16",
+   "header": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3621200/6eb18b269e97e1d20e62baf9df6aeaf39355a9de/header.jpg",
+   "ko": "text",
+   "publisher": "Nuntius Games",
+   "major": false,
+   "reviews": 102
+  }
+ },
+ {
+  "appid": 2241570,
+  "name": "Legend of Edda: Pegasus",
+  "url": "https://store.steampowered.com/app/2241570/",
+  "found": "2026-12-19",
+  "tried": "2026-12-19",
+  "why": "정리 대기",
+  "info": {
+   "short": "A free-to-play MMORPG inspired by classic games and the epic world of Greek mythology. Choose between Olympus and the Titans, evolve your class, battle powerful monsters, and collect unique gear. Team up with friends, compete in PvP and the Colosseum, and fight for glory in massive Sacred Wars.",
+   "text": "NOW LIVE - THE OFFICIAL SERVER IS OPEN Legend of Edda: Pegasus launched on Friday 11 December 2026 . The official server is open, and the game is free to play.\n Fresh start: every character was wiped for the launch, so everyone begins together at level 1\n Your account, your Drachma purchases and your battle pass carried over\n Log in during the launch weekend (until Sunday 13 December, 23:59 BRT ) for the Pegasus Pioneer title and the Pioneer's Pegasus mount\n Battle pass Season 1, Ash and Ember, is running now \n Legend of Edda: Pegasus is a free-to-play PC MMORPG set in the Heroic Age of Greek mythology, with the gods of Olympus and the Titans at war. Choose a side, evolve your class, and venture into a world full of magic and challenges.\n DYNAMIC CHARACTER CLASSES \nBegin as a Fighter, Rogue or Mage and keep branching.\n Branch into Warrior, Swordsman, Assassin, Archer, Cleric or Wizard\n Go on into named specialisations such as Templar, Sniper, Arcanist and Necromancer\n Every class has its own Tome of Power identity bonuses\n A sidearm slot lets you swap weapons mid-fight to fire six weapon-gated skills\n An elemental attack and defence layer runs through every hit, skill and piece of gear BEASTS, DUNGEONS AND THE COLOSSEUM \nFight monsters for the gear only they drop.\n Daily dungeons across difficulty tiers\n Multi-stage mission dungeons with switches, waves and bosses\n Raids, with party bots so a short group can still enter\n Duels anywhere in the field, and organised PvP in the C",
+   "cats": [
+    "멀티플레이어",
+    "MMO",
+    "PvP",
+    "온라인 PvP",
+    "협동",
+    "온라인 협동",
+    "Steam 도전 과제",
+    "컨트롤러 완벽 지원",
+    "앱 내 구매",
+    "Steam Input API 지원",
+    "Remote Play 휴대전화",
+    "Remote Play 태블릿",
+    "가족 공유"
+   ],
+   "genres": [
+    "인디",
+    "대규모 멀티플레이어",
+    "RPG",
+    "무료 플레이"
+   ],
+   "price": 0,
+   "release": "2023-07-22",
+   "header": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2241570/908b6d7f32e472571867ecd66df0300f251aba6a/header.jpg",
+   "ko": "none",
+   "publisher": "IndigoWare",
+   "major": false
+  }
+ },
+ {
+  "appid": 3581600,
+  "name": "페이트 워",
+  "url": "https://store.steampowered.com/app/3581600/",
+  "found": "2026-12-19",
+  "tried": "2026-12-19",
+  "why": "정리 대기",
+  "info": {
+   "short": "2025년 기대작! 사계절과 밤낮이 교차하는 아름다운 세계. 부족을 이끌고 지혜와 전략으로 생존하며 사라진 신들의 비밀을 파헤치세요.",
+   "text": "미지의 신화 세계, 천재지변과 몬스터가 대지를 휩씁니다. 생존자들은 최후의 피난처인 성역으로 피신해, 라그나로크 때 사라진 신들을 깨워 그 힘을 되찾으려 합니다. 혹독한 추위 속, 마침내 외딴 섬에서 문명의 불씨가 피어오릅니다. 하지만 굶주린 몬스터들이 어둠에 물든 채 야생을 배회하고, 다른 시대에서 온 사악한 영혼들이 불길한 음모를 꾸미고 있습니다. 경쟁 부족들 또한 정복의 야망을 드러내고 있죠… 부족의 족장으로서, 이 위기에 맞서 어떻게 부족을 생존으로 이끄시겠습니까? 게임 특징: [나만의 도시 건설, 손쉬운 경영] 직관적인 경영 시뮬레이션: 외딴 섬에 번영하는 정착지를 건설하세요. 주민들의 일상, 업무, 관계를 쉽게 관리하며 세대를 잇는 그들의 이야기를 경험해 보세요. [가로 모드, 세로 모드 자유로운 선택] 자유로운 화면 전환: 세로 모드로 가볍게, 가로 모드로 깊이 있게! 원하는 방식으로 플레이하세요. [현실적인 환경, 깊이 있는 전략] 살아 숨 쉬는 환경, 깊이 있는 전략: 계절과 밤낮의 변화는 부족 발전의 핵심! 자연의 흐름을 읽고 작은 기회를 큰 승리로 만드세요. [자유로운 부대 이동, 다채로운 전술 전투] 자유로운 부대 이동, 다채로운 전술: 지휘관과 부관이 함께 전투에 참가합니다. 4가지 병종을 전략적으로 운용하여 전세를 뒤집고 승리를 쟁취하세요. [거래와 경매, 빠른 성장] 거래와 경매로 쾌속 성장: 부족 던전 드랍 아이템의 공정한 입찰! 전략 게임에서 RPG 레이드 같은 짜릿함을 느껴보세요. [개성 넘치는 외형, 끝없는 꾸미기] 개성 넘치는 외형, 무한한 커스터마이징: 영토 스킨, 영웅 스킨, 채팅창, 프로필로 나만의 특별한 부족을 뽐내보세요. [로그라이크 방식, 무한한 탐험] 로그라이크로 즐기는 무한 탐험: 오픈 월드 방식의 독창적인 로그라이크 플레이! 자원 수집부터 부족 강화까지, 매 순간 새로운 설렘을 경험하세요.",
+   "cats": [
+    "멀티플레이어",
+    "MMO",
+    "PvP",
+    "온라인 PvP",
+    "협동",
+    "온라인 협동",
+    "앱 내 구매",
+    "가족 공유"
+   ],
+   "genres": [
+    "대규모 멀티플레이어",
+    "RPG",
+    "전략",
+    "무료 플레이"
+   ],
+   "price": 0,
+   "release": "2025-08-04",
+   "header": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3581600/268f63b0122832aba97daebb1ae4d6c6f6a39e33/header.jpg",
+   "ko": "text",
+   "publisher": "IGG SINGAPORE PTE. LTD.",
+   "major": false
+  }
+ },
+ {
+  "appid": 321360,
+  "name": "Primal Carnage: Extinction",
+  "url": "https://store.steampowered.com/app/321360/",
+  "found": "2026-12-19",
+  "tried": "2026-12-19",
+  "why": "정리 대기",
+  "info": {
+   "short": "Hunt humans, slay dinosaurs. Choose your side in chaotic prehistoric PvP... newly updated with more dinosaurs, more weaponry, new game mechanics, expanded lore and more! Think fast, or you're extinct.",
+   "text": "최신 업데이트 Primal Carnage: Extinction has been upgraded with the FREE Evolved Edition update! Featuring new dinosaurs, new game mechanics, new music, expanded lore, overhauled HUD, new visual effects and more... \n 게임 정보 Resurrected from extinction on a remote island chain, dinosaurs have escaped to wreak chaos! An elite mercenary team is now sent to eliminate the primal threat... ROAR POWER! Take control of 12 deadly dinosaur classes , from sneaky Spitters to towering Tyrants, all of them ruthless and very hungry. Each species has unique traits and attacks, so unleash your Roar Ability to gain a tactical advantage! NOT JUST A WALK IN THE PARK. The mercenary team uses an arsenal of devastating weaponry and gadgets to send these bloodthirsty beasts back to the Cretaceous. Select from five distinct human classes, each with their own special utilities. Watch your back, or you're extinct! CHOOSE YOUR MISSION Fight to the top of the food chain in all out prehistoric warfare! Work together to reach rescue, or ensure the humans never leave the island! Go challenge yourself to a never-ending onslaught of AI dinosaurs in co-op. Stalk the humans as an invisible raptor, or band together to take it down. Steal eggs from dinosaur nests or protect your unhatched babies!  66 MILLION YEARS OF FASHION Deck out your dinos with model mutations, bling out your guns, or drive your enemies mad with taunts! Unlock skins and more as free drops, buy or sell on Steam Marketplace, and earn Extinction Point",
+   "cats": [
+    "싱글 플레이어",
+    "멀티플레이어",
+    "PvP",
+    "온라인 PvP",
+    "LAN PvP",
+    "협동",
+    "온라인 협동",
+    "Steam 도전 과제",
+    "컨트롤러 완벽 지원",
+    "Steam 트레이딩 카드",
+    "Steam 창작마당",
+    "앱 내 구매",
+    "카메라 움직임 조정",
+    "음량 개별 조절",
+    "퀵타임 이벤트 없이 플레이 가능",
+    "DUALSHOCK 컨트롤러 지원",
+    "DUALSHOCK 컨트롤러 지원",
+    "DualSense 컨트롤러 지원",
+    "스테레오 사운드",
+    "서라운드 사운드",
+    "Steam Cloud",
+    "통계",
+    "Steam 순위표",
+    "레벨 에디터 포함",
+    "Remote Play TV"
+   ],
+   "genres": [
+    "액션",
+    "인디"
+   ],
+   "price": 14000,
+   "finalPrice": 1400,
+   "discount": 90,
+   "release": "2015-04-03",
+   "header": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/321360/5a5826c2eb54c22e19000df7a8a34fa40d6d946c/header.jpg",
+   "ko": "none",
+   "publisher": "Circle Five Publishing",
+   "major": false,
+   "reviews": 8374
   }
  }
 ]
