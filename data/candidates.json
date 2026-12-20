@@ -4,7 +4,7 @@
   "name": "콜 오브 듀티®",
   "url": "https://store.steampowered.com/app/1938090/",
   "found": "2026-10-26",
-  "tried": "2026-12-14",
+  "tried": "2026-12-21",
   "why": "출시 전 또는 가격 없음",
   "info": {
    "short": "《決勝時刻®》體驗支援《現代戰爭® 4》、《黑色行動 7》和《決勝時刻®：現代戰域™》。",
@@ -43,7 +43,7 @@
    "ko": "audio",
    "publisher": "Activision",
    "major": true,
-   "reviews": 440484
+   "reviews": 441415
   }
  },
  {
@@ -315,7 +315,7 @@
   "name": "PENGULP",
   "url": "https://store.steampowered.com/app/5496430/",
   "found": "2026-12-14",
-  "tried": "2026-12-14",
+  "tried": "2026-12-21",
   "why": "출시 전 또는 가격 없음",
   "info": {
    "short": "펭귄 팀과 물범 팀으로 나눠서 하는 얼음땡입니다. 한 방에 20명까지 들어올 수 있고, 물범한테 먹힌 뒤에도 배 속에서 계속 말할 수 있습니다.",
@@ -379,6 +379,433 @@
    "ko": "text",
    "publisher": "Focus Entertainment",
    "major": false
+  }
+ },
+ {
+  "appid": 3448000,
+  "name": "Planted!",
+  "url": "https://store.steampowered.com/app/3448000/",
+  "found": "2026-12-21",
+  "tried": "2026-12-21",
+  "why": "정리 대기",
+  "info": {
+   "short": "심었노라. 자랐노라. 던졌노라. Planted!는 최대 4인까지 즐길 수 있는 혼란스러운 격투 게임으로 정원이 곧 투기장이며, 작물은 무기, 수확할 때마다 원한 하나가 사라집니다.",
+   "text": "Controller Please note: Planted currently requires a controller to play. Keyboard and Mouse support is on the way and we'll update our descriptions accordingly when ready! \n 게임 정보 지금은 익스트림 원예가 경기 종목입니다. 고맙단 인사는 됐어요. Planted!는 원예 전투 파티 게임으로 정원이 곧 투기장, 작물은 무기입니다. 이곳에서 \"작물 돌보기\"와 \"상대에게 던지기\" 사이의 거리감은 생각보다 좁습니다. 심기 밭을 점령하고, 작물을 심고, 라이벌보다 먼저 말뚝을 박아 영토를 지키세요. 여러분이 심는 모든 씨앗은 중대한 결과를 낳기에 꾸준한 수확으로 안전하게 플레이하거나, 하이 리스크 하이 리턴의 도박으로 모든 것을 바꿔버리세요... 아니면 친구가 열심히 일하도록 내버려 두고 결과물만 훔쳐도 되지만요. 기르기 전략적으로 비료를 주고 엄청난 작물을 길러 최대한 많이 수확하되, 등 뒤를 조심하세요! 뒤에 있던 게 친구였나요? 아마 여러분의 밭을 노리고 있을 겁니다. 작물이 커다랄 수록 여러분의 뒤를 노리는 눈길도 매서워지니, 영리하고, 빠르게 키우며 절대 방심하지 마세요. 던지기 작물을 발사해 득점하세요... 잡초 폭탄에 불을 붙이고, 감자 포탑의 공격과 순수한 작물의 혼란 속을 버티며 말이죠. 언제든 이용 가능한 12가지 업그레이드와 사방에서 벌어지는 아수라장으로 여러분의 정원은 절대 옛날 모습 그대로이지 않을 겁니다. 특징 최대 4인 플레이 — 온라인, 오프라인, 화면 분할, 봇, 크로스 플레이 지원 8개의 다양한 지형 — 모든 지형엔 고유한 반전과 재난... 그리고 혼란이 함께합니다 12가지 업그레이드 — 그대로 두기엔 정원은 안전하지 않은 곳이니까요! 싱글 캠페인 — 외로운 원예사들을 위해 직접 만들어낸 스토리 모드 이색적인 캐릭터 — 어울리지 않을 것 같은 12명의 캐릭터 중 하나를 선택하세요",
+   "cats": [
+    "싱글 플레이어",
+    "멀티플레이어",
+    "PvP",
+    "온라인 PvP",
+    "스크린 공유 및 분할 PvP",
+    "협동",
+    "온라인 협동",
+    "스크린 공유 및 분할 협동",
+    "공유 및 분할 화면",
+    "크로스 플랫폼 멀티플레이어",
+    "Steam 도전 과제",
+    "컨트롤러 완벽 지원",
+    "DUALSHOCK 컨트롤러 지원",
+    "DUALSHOCK 컨트롤러 지원",
+    "DualSense 컨트롤러 지원",
+    "DualSense 컨트롤러 지원",
+    "Remote Play Together",
+    "가족 공유"
+   ],
+   "genres": [
+    "액션",
+    "캐주얼",
+    "인디"
+   ],
+   "price": 21000,
+   "finalPrice": 13860,
+   "discount": 34,
+   "release": "2026-11-09",
+   "header": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3448000/227fa3eb0e6b161970d6c54292882ca379c75f0d/header.jpg",
+   "ko": "text",
+   "publisher": "Curveball Games",
+   "major": false
+  }
+ },
+ {
+  "appid": 2595530,
+  "name": "The Masquerade",
+  "url": "https://store.steampowered.com/app/2595530/",
+  "found": "2026-12-21",
+  "tried": "2026-12-21",
+  "why": "정리 대기",
+  "info": {
+   "short": "당신과 친구들은 죽으러 초대받았습니다! The Masquerade는 2~8명이 즐길 수 있는 머더 파티 게임으로, 플레이어는 동시에 목표이자 사냥꾼입니다. NPC로 위장해 사냥꾼에게서 숨으면서 충분한 단서를 모아 목표를 밝혀내고 제거하세요.",
+   "text": "The Masquerade 는 2~8명이 즐길 수 있는 머더 파티 게임입니다. 모든 플레이어는 동시에 목표이자 사냥꾼입니다. NPC에 섞여 의심을 피하면서 단서를 모아 목표를 밝혀내고, 사냥꾼에게 잡히기 전에 제거하세요. 목표: 라운드가 끝나기 전에 가능한 많은 동전을 모으세요. 목표나 사냥꾼을 제거하면 동전을 얻을 수 있습니다. NPC에 섞여 의심을 피하세요. 맵을 탐험하고 치명적인 무기를 장착하세요; 석궁, 다이너마이트, 단검… 선택은 당신에게 달려 있습니다! 군중 속에서 목표를 식별하고, 몰래 접근해 사냥꾼이 먼저 공격하기 전에 공격하세요. 저택의 비밀과 숨겨진 방을 밝혀내세요. Features 맞춤형 게임: 지도, 점수 규칙, 타이머를 조정하여 그룹 스타일에 맞게 게임을 설정하세요. 친구와 함께 플레이: 개인 서버를 호스팅하고 긴장감 넘치고 재미있는 매치를 함께 즐기세요. 2개의 맵: 저택(The Manor) & 정원(The Garden) 2개의 게임 모드: 스탠다드(모두 대 모두) & 팀 대 팀 코스메틱: 8개의 잠금 해제 가능한 마스크 & 8개의 잠금 해제 가능한 얼굴",
+   "cats": [
+    "멀티플레이어",
+    "PvP",
+    "온라인 PvP",
+    "협동",
+    "온라인 협동",
+    "Steam 도전 과제",
+    "가족 공유"
+   ],
+   "genres": [
+    "액션",
+    "캐주얼",
+    "인디"
+   ],
+   "price": 5600,
+   "finalPrice": 3360,
+   "discount": 40,
+   "release": "2025-09-22",
+   "header": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2595530/a145c737363583ac13d1008049f901de6caf2861/header.jpg",
+   "ko": "none",
+   "publisher": "Chewa",
+   "major": false
+  }
+ },
+ {
+  "appid": 5711280,
+  "name": "Vampire Party",
+  "url": "https://store.steampowered.com/app/5711280/",
+  "found": "2026-12-21",
+  "tried": "2026-12-21",
+  "why": "정리 대기",
+  "info": {
+   "short": "In Vampire Party, accidents happen while up to 4 players throw rocks at each other.",
+   "text": "Remember those 4-player party games from 30 years ago? What do you mean you were barely born?! Learn something old, come play Vampire Party!\nPlaying Vampire Party is easy:\n1) Grab a rock and throw it (at someone else).\n2) Grab a missile and throw it (at someone else).\n3) Choose your special weapon and throw it (at someone else).\n4) Choose someone else and throw them as your special weapon. Huh?\n But I have no couch. Worry not: \"Couch\" is just a game genre, more famously known as Couch-like. But I have no controllers. Look, we support up to 2 people on the same keyboard, but beyond that you'll need a couple of controllers. But I have no friends. Of course you do. The whole Steam community, in all of its friendliness, is here for you! Alternatively, you can use our Discord to find other players to play online with. Can I play alone? How do you think we tested this most of the time? Of course you can, but it's always funnier with friends. Is there any in-game chat? No, you'll have to use external apps if you want to chat with other players. What's the main difference between Vampire Party and Vampire Survivors? Party is stupid from the get-go. How long to beat the game? Very little, it should take 2-3 hours to try out all the content available. The skill ceiling is low and the game is meant to be just a little time-waster to play with friends. Are there coffins? You bet. Are there vampires?",
+   "cats": [
+    "싱글 플레이어",
+    "멀티플레이어",
+    "PvP",
+    "온라인 PvP",
+    "스크린 공유 및 분할 PvP",
+    "협동",
+    "온라인 협동",
+    "스크린 공유 및 분할 협동",
+    "공유 및 분할 화면",
+    "Steam 도전 과제",
+    "컨트롤러 완벽 지원",
+    "음량 개별 조절",
+    "난이도 조정",
+    "게임패드 권장",
+    "키보드 전용 옵션",
+    "#category_playable_at_your_own_pace",
+    "퀵타임 이벤트 없이 플레이 가능",
+    "DUALSHOCK 컨트롤러 지원",
+    "DUALSHOCK 컨트롤러 지원",
+    "DualSense 컨트롤러 지원",
+    "DualSense 컨트롤러 지원",
+    "Steam Cloud",
+    "Remote Play Together",
+    "가족 공유"
+   ],
+   "genres": [
+    "액션",
+    "캐주얼"
+   ],
+   "price": 1700,
+   "release": "2026-12-18",
+   "header": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5711280/621a051d00730c1833ef5745e105aeb2fa2803b2/header.jpg",
+   "ko": "none",
+   "publisher": "poncle",
+   "major": false
+  }
+ },
+ {
+  "appid": 239090,
+  "name": "Samurai GUNN",
+  "url": "https://store.steampowered.com/app/239090/",
+  "found": "2026-12-21",
+  "tried": "2026-12-21",
+  "why": "정리 대기",
+  "info": {
+   "short": "Samurai GUNN is a lightning-fast Bushido brawler for 2 to 4 players. Each samurai is armed with a sword and gunn, with only 3 bullets to a life. Strategy and quick reflexes are the key to deflecting bullets and sending your opponents’ heads rolling.",
+   "text": "Samurai GUNN is a lightning-fast Bushido brawler for two to four players. Each samurai is armed with a sword and gunn, with only 3 bullets to a life. Strategy and quick reflexes are the key to deflecting bullets and sending your opponents’ heads rolling.\n SIMPLE AND DEEP Jump. Slash. Shoot. There are only three buttons in this game. Everything dies in one hit. You and your friends can learn how to play it in 10 seconds.\nBut you can keep playing it for years because of the incredible depth baked into the simple mechanics. Deflect your enemy's bullets back at them. Play dead to lie in wait for a surprise attack. Knock your opponent into the lake so their waterlogged gun is too wet to fire. Hold down the slash button to change stances, giving you a slight advantage based on whether you are above or below your opponent.\n AIR CONTROL Slash your sword immediately after jumping, and your momentum will launch you across the screen. Your timing will determine the speed, allowing for nuanced air control during combat.",
+   "cats": [
+    "싱글 플레이어",
+    "멀티플레이어",
+    "PvP",
+    "스크린 공유 및 분할 PvP",
+    "협동",
+    "스크린 공유 및 분할 협동",
+    "공유 및 분할 화면",
+    "Steam 도전 과제",
+    "DUALSHOCK 컨트롤러 지원",
+    "DUALSHOCK 컨트롤러 지원",
+    "DualSense 컨트롤러 지원",
+    "DualSense 컨트롤러 지원",
+    "컨트롤러 일부 지원",
+    "통계",
+    "Remote Play Together",
+    "가족 공유"
+   ],
+   "genres": [
+    "액션",
+    "인디"
+   ],
+   "price": 5600,
+   "finalPrice": 900,
+   "discount": 84,
+   "release": "2013-12-10",
+   "header": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/239090/header.jpg",
+   "ko": "none",
+   "publisher": "SCRAMBLER",
+   "major": false,
+   "reviews": 356
+  }
+ },
+ {
+  "appid": 672680,
+  "name": "Supremacy: Call of War 1942",
+  "url": "https://store.steampowered.com/app/672680/",
+  "found": "2026-12-21",
+  "tried": "2026-12-21",
+  "why": "정리 대기",
+  "info": {
+   "short": "Take over the control of one of the mighty nations during the times of World War 2 in this persisting long-term strategy game. Conquer provinces, forge alliances and build up your economy in real-time. Research top secret weapons of World War 2 and become the one true superpower!",
+   "text": "The 2nd World War: Tank clashes, Naval battles, Air combat. In Call of War you rewrite the course of history! \nTake over the control of one of the mighty nations during the times of World War 2 in this unique long-term strategy game. Conquer provinces, forge alliances and build up your economy in real-time during week-long game rounds in a persisting world. Research top secret weapons of World War 2 and become the one true superpower! Intelligent alliances or ruthless expansion, wunderwaffen or mass assault? It is up to you which way you choose! \nFor fans of realistic grand-strategy titles Call of War offers a huge gameplay environment, many different functions and units to choose from. Jump into matches, battle it out over weeks and become the rank leader in this addictive WW2 game. This all combined with real-time movement speed of units, provides a unique immersive feeling of being in real command.\nAs a player of Call of War you assume leadership over a country and try to achieve world domination. Strategic planning, tactical troop maneuvers and smart diplomacy play a key role in winning a game of Call of War.\nCall of War is played in game rounds that can span up to multiple weeks of real time. Game rounds either end after a fixed time duration or when a player or coalition accumulated enough Victory Points. This means that at one point a game round will certainly end in victory or defeat for each player. No matter how they end, you can always play and join new game rounds",
+   "cats": [
+    "멀티플레이어",
+    "MMO",
+    "PvP",
+    "온라인 PvP",
+    "협동",
+    "온라인 협동",
+    "크로스 플랫폼 멀티플레이어",
+    "Steam 도전 과제",
+    "Steam 트레이딩 카드",
+    "앱 내 구매",
+    "통계",
+    "가족 공유"
+   ],
+   "genres": [
+    "대규모 멀티플레이어",
+    "시뮬레이션",
+    "전략",
+    "무료 플레이"
+   ],
+   "price": 0,
+   "release": "2017-10-21",
+   "header": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/672680/692332dc6ec975b27c7540316543db8d66b6f408/header.jpg",
+   "ko": "none",
+   "publisher": "Bytro Labs GmbH",
+   "major": false
+  }
+ },
+ {
+  "appid": 1919470,
+  "name": "Atari 50: The Anniversary Celebration",
+  "url": "https://store.steampowered.com/app/1919470/",
+  "found": "2026-12-21",
+  "tried": "2026-12-21",
+  "why": "정리 대기",
+  "info": {
+   "short": "Atari 50: The Anniversary Celebration takes players on an interactive journey through 50 years of video games via interviews with designers, developers and industry leaders, documentary footage, product design documents, high-res original artwork, and a curated list of more than 90 playable games.",
+   "text": "Join the celebration! Atari 50: The Anniversary Celebration takes you on an interactive journey through 50 years of video games.\nAt the heart of Atari 50 are the Interactive Timelines, which combine historical trivia, digital artifacts, over 60 minutes of new interviews, documentary footage, and playable games into one cohesive experience. When you encounter a game in the Timelines, you can immediately play it without losing your place.\nThe massive selection of over 100 games spans seven different platforms: Arcade, 2600, 5200, 7800, Atari 8-bit computers, and, for the first time ever on modern consoles, Atari Lynx and Jaguar! Play the classics like Tempest 2000, Asteroids, and Yars' Revenge, or dive into some deeper cuts.\nBehind every game are the stories of Atari, what was happening at the company, and what went into the creation of the games and the hardware on which they ran, all told by the people who were there.\n Also includes six new games: \n Swordquest: AirWorld – Yes, you read that right: After nearly 40 years of waiting, the team at Digital Eclipse has created a new entry in the legendary Swordquest series, inspired by the design concepts of original Swordquest creator Tod Frye. Who will be the first to solve its mysteries – and finally complete the quest? Haunted Houses – The original “survival horror” game for the Atari 2600 gets a modern 3D voxel-based sequel, featuring more houses, more spooky situations, and more urns. VCTR-SCTR – This mashup celebration of the",
+   "cats": [
+    "싱글 플레이어",
+    "멀티플레이어",
+    "PvP",
+    "스크린 공유 및 분할 PvP",
+    "협동",
+    "스크린 공유 및 분할 협동",
+    "공유 및 분할 화면",
+    "Steam 도전 과제",
+    "Steam 트레이딩 카드",
+    "컨트롤러 일부 지원",
+    "Steam Cloud",
+    "Remote Play Together",
+    "가족 공유"
+   ],
+   "genres": [
+    "액션",
+    "어드벤처",
+    "캐주얼"
+   ],
+   "price": 41000,
+   "finalPrice": 12300,
+   "discount": 70,
+   "release": "2022-11-11",
+   "header": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1919470/4e2c25546ffd700beedb7d88a0b7c08c86bc935f/header.jpg",
+   "ko": "none",
+   "publisher": "Atari",
+   "major": false,
+   "reviews": 480
+  }
+ },
+ {
+  "appid": 715400,
+  "name": "Frozen Flame",
+  "url": "https://store.steampowered.com/app/715400/",
+  "found": "2026-12-21",
+  "tried": "2026-12-21",
+  "why": "정리 대기",
+  "info": {
+   "short": "A challenging exploration and survival adventure, set in the dying world of Dragons. Only those who harness the power of Frozen Flame have the means to survive the harsh conditions of the realm and able to muster the strength to cleanse it for good.",
+   "text": "Frozen Flame is a Survival RPG set in the vast world of Arсana, an ancient land once governed by the Dragons. Addled by the curse, it now beckons for souls capable of harnessing the powers of the primeval magic. Those who seek to govern over these lands will have to amass power and allies to bring the fight to the Ice Citadel, home of the Faceless that spreads rot over the realm.\nTailored for those who love to explore, Frozen Flame offers so much more than just an open world full of beautiful vistas and ancient ruins riddled with monsters. With a fully-developed progression system, it’s up to you to choose your own path and endure the harsh world full of mystery, threatening enemies, and gigantic creatures guarding the secrets of this world.\nRecruit allies, build your keep, gear up with dozens of craftable options and get exploring in search of ancient artifacts left by the ancients. No journey is like any other in this realm: bound by magic, the shape of the world is unique for every playthrough, with islands, floating in the air, changing the layout in an unpredictable way. Spread the wings given to you by the power of Frozen Flame and explore the ever-changing landscape in search of ancient treasure. Shape the Destiny of the World \nLooming over the horizon, with its massive silhouette dominating the landscape, stands the Ice Citadel. It now captured by the Faceless – a being of immense power, blighting the lands of Arсana. His power grows ever stronger, sending waves of de",
+   "cats": [
+    "싱글 플레이어",
+    "멀티플레이어",
+    "협동",
+    "온라인 협동",
+    "Steam 도전 과제",
+    "컨트롤러 일부 지원",
+    "Steam Cloud",
+    "가족 공유"
+   ],
+   "genres": [
+    "액션",
+    "어드벤처",
+    "RPG",
+    "앞서 해보기"
+   ],
+   "price": 17000,
+   "finalPrice": 13600,
+   "discount": 20,
+   "release": "2022-11-17",
+   "header": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/715400/357d04afa70dc8c10db526f354aca22ee33b0fc3/header.jpg",
+   "ko": "none",
+   "publisher": "Misterial Games",
+   "major": false,
+   "reviews": 2243
+  }
+ },
+ {
+  "appid": 1963420,
+  "name": "Hispania",
+  "url": "https://store.steampowered.com/app/1963420/",
+  "found": "2026-12-21",
+  "tried": "2026-12-21",
+  "why": "정리 대기",
+  "info": {
+   "short": "히스패니아는 히스패닉 반도의 2천 년 역사를 폭넓게 묘사한 유명한 역사 보드 게임을 컴퓨터로 각색한 게임입니다.",
+   "text": "히스파니아는 히스패닉 반도의 2천 년 역사를 폭넓게 묘사하는 유명한 역사 보드 게임을 컴퓨터로 각색한 게임입니다. 이 게임은 기원전 240년대 카르타고의 침략으로 시작하여 13세기 레콘키스타의 주요 사건까지 켈트족, 카르타고, 로마, 반달족, 비시고트족, 우마이야, 카스티야 및 기타 여러 국가와 부족 간의 수많은 투쟁을 통해 시대를 이어갑니다. 히스파니아에서는 플레이어가 이 장대한 역사를 재창조하여 어떤 경우에는 중요한 전투를 재연하고 어떤 경우에는 역사의 흐름을 바꿀 수 있습니다. 게임 규칙은 플레이어가 역사적으로 비현실적인 행동을 하지 못하도록 제한하지만, 플레이어는 스페인의 초기 역사를 중요한 방식으로 자유롭게 변경하여 수많은 흥미로운 “만약?” 시나리오를 만들 수 있습니다. 카르타고가 로마에 패배하지 않았다면, 또는 쇠락한 비시고트 왕국이 서기 709년 무슬림의 침략을 견뎌냈다면 어땠을까요? 아니면 위대한 알 안달루스 국가가 분열에서 살아남아 12세기에 기독교의 공세를 견딜 수 있을 만큼 재결합했다면요? PC와 Mac에서 솔로 또는 멀티플레이어 게임에서 AI와 대결하거나 다른 플레이어와 대결할 수 있습니다. 이 게임에는 다양한 길이의 4가지 시나리오가 있습니다: - 렉스 히스파니아에 : 기원전 2세기부터 서기 13세기까지의 전체 캠페인 - 푸로르 바바로룸 : 6세기 게르만족의 한반도 침략으로 시작되는 캠페인 - 알-안달루스 : 8세기 초 무슬림 정복과 함께 시작된 캠페인 - 레콘키스타 : 12세기에 북부의 기독교 왕국들이 남쪽으로 이동하기 시작하면서 시작된 캠페인. 히스파니아는 인베이젼 엔진을 사용하여 오리지널 보드게임의 간단하고 빠르며 매우 인터랙티브한 규칙을 충실히 재현했습니다. 인구 증가나 전투에서 수많은 주사위를 굴리는 등 실제 버전의 모든 까다로운 요소는 엔진이 간단하고 우아하게 대신하여 게임 경험을 더 빠르게 만들고 플레이어가 메커니즘이 아닌 전략에 집중할 수 있도록 합니다. 이 버전은 더 많은 시나리오를 제공하며, 추후 새로운 캐릭터, 더 많은 턴의 게임 플레이, 고전적인 중세풍 또는 현대적인 3D 환경, 더 많은 유닛과 리더가 포함된 DLC가 출시될 예정입니다. 더 깊이 있고 도전적인 경험을 원하는 분들을 위한 변형 규칙 세트도 추후 추가 콘텐츠로 제공될 예정입니다. 플레이어 수 : 1~4명, 멀티플레이 가능. 시나리오 수 : 3개, 그리고 25턴의 대규모 캠페인. 언어 : 기본 버전은 영어, 프랑스어, 스페인어, 포르투갈어입니다. 독일어, 러시아어, 이탈리아어 곧 출시 예정, 중국어 예정",
+   "cats": [
+    "싱글 플레이어",
+    "멀티플레이어",
+    "PvP",
+    "Remote Play Together",
+    "가족 공유"
+   ],
+   "genres": [
+    "전략"
+   ],
+   "price": 32000,
+   "finalPrice": 16000,
+   "discount": 50,
+   "release": "2025-01-30",
+   "header": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1963420/header.jpg",
+   "ko": "none",
+   "publisher": "Avalon Digital",
+   "major": false
+  }
+ },
+ {
+  "appid": 311310,
+  "name": "Naval Action",
+  "url": "https://store.steampowered.com/app/311310/",
+  "found": "2026-12-21",
+  "tried": "2026-12-21",
+  "why": "정리 대기",
+  "info": {
+   "short": "Or were you deaf or were you blind when you left your two fine legs behind, Or was it sailing on the sea when you got the cannonball to your knee, I too was young and I was slim and I had a leg for every limb, But now I’ve got no legs at all, they were both shot away by a cannonball.",
+   "text": "Admiral John Byng who spent his life sailing the seas for the British Navy, died in 1757, by bullets on the deck of HMS Monarch. Admiral Horatio Nelson, carrying on with the utmost duty, fell similarly to a French musket shot in 1805. \nNow it is YOUR  turn to sail the seas of the Age of Sail. \nBut it would be wise to approach the subject cautiously: practice, improve your skill and your ship and connections with allies. Then you can commandeer best vessels: crush your enemies, see them driven before you and hear lamentations of their women in global chat.   ....................................................................................................................................................... Naval Action is a hardcore, realistic, and beautifully detailed naval combat game immersing players into the experience of the most beautiful period of naval history - when sailing ships ruled the seas. Age of sail combat is a personal affair with no dirty tricks, corner camping, or hiding in bushes: you see the enemy from 20km and so do they. Just like in boxing you have to get close; and use all your tactical knowledge of wind, your ship to slug it out face to face. Broadside weight matters, but even a smaller vessel can overcome the superior enemy by focusing on the enemy weak spots. No game has come closer to the replication of the Age of Sail sailing mechanics and combat. Thats why Naval action was named one best releases from early access in 2019 by Valve! Here is wha",
+   "cats": [
+    "멀티플레이어",
+    "MMO",
+    "PvP",
+    "온라인 PvP",
+    "협동",
+    "온라인 협동",
+    "가족 공유"
+   ],
+   "genres": [
+    "인디",
+    "대규모 멀티플레이어",
+    "레이싱",
+    "시뮬레이션"
+   ],
+   "price": 20500,
+   "release": "2019-06-13",
+   "header": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/311310/header.jpg",
+   "ko": "text",
+   "publisher": "Bermuda Computer Club",
+   "major": false,
+   "reviews": 10238
+  }
+ },
+ {
+  "appid": 24200,
+  "name": "DC Universe™ Online",
+  "url": "https://store.steampowered.com/app/24200/",
+  "found": "2026-12-21",
+  "tried": "2026-12-21",
+  "why": "정리 대기",
+  "info": {
+   "short": "DC Universe Online is a Free-to-Play, massive multiplayer online action game set in the popular DC Universe. Become one of a new breed of Heroes or Villains and wield incredible powers as you go to war with legendary characters such as Batman, Superman, Lex Luthor and The Joker.",
+   "text": "DC Universe Online is a Free-to-Play, massive multiplayer online action game set in the popular DC Universe. Become one of a new breed of Heroes or Villains and wield incredible powers as you go to war with legendary characters such as Batman, Superman, Lex Luthor and The Joker. All stories are free for all players! Key Features Fast-paced action combat where you control every blow your character strikes. Choose your side – Hero or Villain – and customize your character on its path to becoming a legend in the DC Universe. Fight alongside and against your favorite DC characters including Batman, The Joker, Superman, Wonder Woman, Harley Quinn and many more. Embark on story-driven adventures penned by famous DC Comics writers including Geoff Johns and Marv Wolfman. Explore the DC Universe; walk the darkened streets of Gotham City, investigate the mysteries of the futuristic cityscape of Metropolis, and travel to legendary locations such as Arkham Asylum and the Watchtower.",
+   "cats": [
+    "멀티플레이어",
+    "MMO",
+    "PvP",
+    "온라인 PvP",
+    "협동",
+    "온라인 협동",
+    "크로스 플랫폼 멀티플레이어",
+    "Steam 도전 과제",
+    "컨트롤러 일부 지원"
+   ],
+   "genres": [
+    "액션",
+    "어드벤처",
+    "대규모 멀티플레이어",
+    "RPG",
+    "무료 플레이"
+   ],
+   "price": 0,
+   "release": "2011-11-02",
+   "header": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/24200/a7cb4d4f549431bb0e27d6bfa8b5a9c6766a422b/header.jpg",
+   "ko": "none",
+   "publisher": "Daybreak Game Company",
+   "major": false,
+   "reviews": 215
+  }
+ },
+ {
+  "appid": 598810,
+  "name": "Carcassonne - Tiles & Tactics",
+  "url": "https://store.steampowered.com/app/598810/",
+  "found": "2026-12-21",
+  "tried": "2026-12-21",
+  "why": "정리 대기",
+  "info": {
+   "short": "The official adaptation of the famous board game Carcassonne! A modern classic tile-placement game based on the award winning game in which the players draw and place a tile with a piece of southern French landscape on it. The player can then decide to place one of his followers, called Meeples.",
+   "text": "New version of the muti-awarded game. Now in 3D. Includes improved IA, 3D landscape, new exclusive features.                                                                              \n*** Carcassonne fits that opening game niche that every game group needs. -Tyler Nichols, Board Game Quest\n*** Carcassonne = Great game, great mechanics, great pieces, great fun! -The Board Game Family\n*** Carcassonne's recent Android re-release and its fresh, new features are a joy to experience*** Pocket Gamer\nA TILE PLACEMENT GAME OF CREATING LANDSCAPES, CLAIMING AREAS, AND GAINING POINTS\nCarcassonne is a modern classic tile-placement game based on the award wining game in which the players draw and place a tile with a piece of southern French landscape on it. The tile might feature a city, a road, a cloister, grassland or some combination thereof, and it must be placed adjacent to tiles that have already been played, in such a way that cities are connected to cities, roads to roads, et cetera. The player can then decide to place one of his followers, so called Meeples, on one of the areas on it: on the city as a knight, on the road as a robber, on a cloister as a monk, or on the grass as a farmer. When that area is complete, that meeple scores points for its owner. Each new game is a new experience thanks to the ever-changing landscape.\nENJOY FUN AND TACTICAL GAMEPLAY\nDuring a game of Carcassonne, players are faced with decisions like: \"Is it really worth putting my last meeple there?\" or",
+   "cats": [
+    "싱글 플레이어",
+    "멀티플레이어",
+    "PvP",
+    "온라인 PvP",
+    "스크린 공유 및 분할 PvP",
+    "공유 및 분할 화면",
+    "크로스 플랫폼 멀티플레이어",
+    "앱 내 구매",
+    "Steam 턴 알림",
+    "Remote Play 휴대전화",
+    "Remote Play 태블릿",
+    "Remote Play Together",
+    "가족 공유"
+   ],
+   "genres": [
+    "캐주얼",
+    "전략"
+   ],
+   "price": 11000,
+   "finalPrice": 3300,
+   "discount": 70,
+   "release": "2017-11-29",
+   "header": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/598810/header.jpg",
+   "ko": "none",
+   "publisher": "Twin Sails Interactive",
+   "major": false,
+   "reviews": 2010
   }
  }
 ]
