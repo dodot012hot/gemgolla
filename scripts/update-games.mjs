@@ -13,7 +13,23 @@ const SKIPPED = "data/skipped.json"; // 자동으로 걸러낸 게임 {appid: �
 const RETRY_DAYS = 7; // 출시 전이라 못 넣은 후보는 이 간격으로 다시 확인
 const TAGS = ["party","funny","horror","chill","shooter","survival","puzzle","strategy","deduction","fighting","rpg","story","action","skill"];
 // 새 게임을 찾을 스팀 검색: 온라인 협동(3843)·파티(7178)·멀티플레이어(3859)·PvP(1775) 태그의 인기 신작 → 인기 판매작 순
-const DISCOVER_TAGS = [3843, 7178, 3859, 1775];
+// 그다음 멀티플레이어(3859)와 장르 태그를 둘 다 가진 게임을 장르별로 더 찾음 (장르만 검색하면 싱글 게임이 많이 섞임)
+const DISCOVER_GENRES = [
+  1662, // 생존
+  1667, // 공포
+  745697, // 마피아·추리(Social Deduction)
+  1770, // 보드게임
+  1666, // 카드 게임
+  4136, // 웃긴 게임
+  3968, // 물리
+  3810, // 샌드박스
+  1702, // 제작
+  1774, // 슈터
+  1743, // 격투
+  699, // 레이싱
+  9, // 전략
+];
+const DISCOVER_TAGS = [3843, 7178, 3859, 1775, ...DISCOVER_GENRES.map((t) => `3859,${t}`)];
 const DISCOVER_FILTERS = ["popularnew", "topsellers"];
 const DISCOVER_PAGES = 5; // 페이지당 100개
 
