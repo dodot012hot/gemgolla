@@ -22,6 +22,8 @@ jobs:
     timeout-minutes: 180 # 게임이 늘수록 갱신이 길어짐 (게임당 약 1.6초)
     steps:
       - uses: actions/checkout@v5
+        with:
+          ref: main # 앞 실행을 기다렸다 시작해도 예약된 시점이 아니라 지금의 main을 받도록
 
       - name: 오늘 이미 갱신했는지 확인
         id: today

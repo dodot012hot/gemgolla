@@ -15,3 +15,13 @@
 - 신규 추가 10개 표본 확인: 7개 맞음, 3개 확인 불가(Don't Press This SH*T, Whiskers of Yesterday 등 출처 없음). Just Eat Sushi!(4644090)는 온라인 없이 로컬·Remote Play만이라는 자료가 있어 다음 주 재확인 필요.
 - 인원 정보 없음 10개 재조사: Stellaris(1~32, 개발사 발표), Assetto Corsa(1~16, 505 Games 지원 페이지), Crusader Kings III(1~64, Paradox FAQ) → 기본 목록으로 이동. ARK·Arma 3·Civ V·EU4·EU5·MSFS 2024는 확실한 출처 없어 그대로.
 - 후보 정리 작업 하루 한 번 전환: 예약 작업 변경은 이번 실행에서 승인이 필요해 못 함 → 재훈에게 요청.
+
+## 2026-12-21
+- 통계: stats.json ready=false(D1 미연결) 2주째 → 분석 건너뜀. 수동 "사용 통계 가져오기" 실행은 GitHub 대기열에 걸려 있어 12-20 밤 파일로 판단.
+- 점검: npm test(문장 71/71·데이터 문제 0)·build 통과. "게임 데이터 매일 갱신" 2번 실패(12-20, 12-21 아침 예비 실행). 두 날 모두 앞 실행이 갱신에 성공해 데이터 피해는 없음.
+- 실패 원인: 예비 실행이 앞 실행을 기다린 뒤에도 예약 시점의 옛 커밋을 받아서 "오늘 이미 갱신함"을 못 알아보고 한 시간 다시 돈 뒤 push에서 거절됨 → update-games.yml checkout에 ref: main 한 줄 추가.
+- 게임 수: 2051 → 2174. 남은 후보 21개.
+- 신규 추가 10개 표본: 상점 설명·카테고리와 대조해 8개는 문제 없음(그중 2개는 인원이 안 적혀 있어 "인원 정보 없음" 유지), Touhou Chihaya Battle Festival은 5v5라 최대 6 → 10으로 수정, Defilade(1~6)는 최대 인원 출처를 못 찾아 그대로 둠(다음 주 재확인).
+- 지난주 숙제 Just Eat Sushi!(4644090): 스팀 기능 목록에 온라인 없이 분할 화면·Remote Play만 있음 → 로컬 전용 제외 기준에 따라 목록에서 빼고 skipped.json에 기록.
+- 인원 정보 없음 10개 재조사: WRC 7(최대 8, PS·Xbox 상점과 PC 판매처 일치) → 기본 목록. Night of the Dead(4/10/50으로 엇갈림)·The Bus·Road Redemption(PS4판만 10)·DUSK·Old World·Airships·Perfect Heist 2·FOUNDRY(제한 없음)·DeadPoly(제한 없음)는 확실한 수치가 없어 그대로.
+- 후보 정리 하루 한 번 전환: 이번에도 예약 실행에서는 승인이 필요해 못 함 → 재훈이 직접 바꾸거나 대화로 요청해야 함.
