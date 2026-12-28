@@ -25,3 +25,11 @@
 - 지난주 숙제 Just Eat Sushi!(4644090): 스팀 기능 목록에 온라인 없이 분할 화면·Remote Play만 있음 → 로컬 전용 제외 기준에 따라 목록에서 빼고 skipped.json에 기록.
 - 인원 정보 없음 10개 재조사: WRC 7(최대 8, PS·Xbox 상점과 PC 판매처 일치) → 기본 목록. Night of the Dead(4/10/50으로 엇갈림)·The Bus·Road Redemption(PS4판만 10)·DUSK·Old World·Airships·Perfect Heist 2·FOUNDRY(제한 없음)·DeadPoly(제한 없음)는 확실한 수치가 없어 그대로.
 - 후보 정리 하루 한 번 전환: 이번에도 예약 실행에서는 승인이 필요해 못 함 → 재훈이 직접 바꾸거나 대화로 요청해야 함.
+
+## 2026-12-28
+- 통계: stats.json ready=false(D1 미연결) 3주째 → 분석 건너뜀. 수동 "사용 통계 가져오기"는 16초 만에 성공했지만 결과는 같음.
+- 점검: npm test(문장 71/71·데이터 문제 0)·build 통과. 지난 7일 워크플로 전부 성공(지난주 고친 갱신 중복 실행 재발 없음).
+- 게임 수: 2174 → 2784(+610). 남은 후보 99개(100개 아래로 내려감).
+- 신규 추가 10개 표본: Rock of Ages 2(온라인 4, 2v2)·Moto Racer 4(2~10)·Football, Tactics & Glory(온라인 2)·Call to Arms(협동 8·대전)·FlatOut 4(8)·The Backrooms: Threshold(1~4 협동) 6개 맞음. MudRunner·Long Drive North·Rent A Car Simulator 24·The Coast is Clear는 스팀 페이지를 못 읽어 확인 못 함(다음 주 재확인).
+- 인원 정보 없음 10개 재조사: Software Inc.(최대 4, 스팀 상점 "up to 3 other players")·Craft The World(최대 5, 공식 무료 DLC 페이지) → 기본 목록. Descenders(4)·Liftoff(6)는 콘솔 상점 수치뿐이라 그대로. Golf It!·Deadside·Feed and Grow·Imperator·Sniper Ghost Warrior 3는 확실한 수치 없음. Sniper Ghost Warrior Contracts는 PC판에 멀티가 없을 수 있어 다음 주 확인.
+- 후보 정리 하루 한 번 전환: 조건 충족(후보 99개)했지만 이번에도 예약 실행에서는 승인이 필요해 못 함 → 재훈이 직접 바꾸거나 대화로 요청해야 함.

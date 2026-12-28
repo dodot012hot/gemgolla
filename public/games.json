@@ -19263,15 +19263,14 @@
   {
    "appid": 362620,
    "name": "Software Inc.",
-   "min": 0,
-   "max": 0,
+   "min": 1,
+   "max": 4,
    "mode": "both",
    "len": "long",
    "tags": [
     "strategy"
    ],
    "desc": "직원을 뽑고 사옥을 지어 소프트웨어 회사를 키우는 경영 시뮬레이션",
-   "group": "noinfo",
    "price": 24840,
    "kind": "gem",
    "release": "2015-05-01",
@@ -52502,8 +52501,8 @@
   {
    "appid": 248390,
    "name": "Craft The World",
-   "min": 0,
-   "max": 0,
+   "min": 1,
+   "max": 5,
    "mode": "coop",
    "len": "long",
    "tags": [
@@ -52511,7 +52510,6 @@
     "chill"
    ],
    "desc": "드워프 무리에게 명령해 땅을 파고 요새를 짓는 샌드박스 전략",
-   "group": "noinfo",
    "price": 20500,
    "finalPrice": 3070,
    "discount": 85,
